@@ -1,0 +1,190 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 2795 >>
+stream
+0 0 0 rg
+BT /F2 18.00 Tf 1 0 0 1 54.00 738.00 Tm (Documentation System Audit Private Intake Message) Tj ET
+BT /F2 18.00 Tf 1 0 0 1 66.00 716.00 Tm (v1) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 662.00 Tm (Purpose) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 622.00 Tm (This artifact provides private one-to-one intake message language for Documentation System) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 608.00 Tm (Audit.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 576.00 Tm (This artifact may be used only in private controlled client-facing contexts allowed by) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 562.00 Tm (governance.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 530.00 Tm (This artifact must not be posted publicly.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 498.00 Tm (This artifact is a private operating artifact, not governance, not public marketing, not a) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 484.00 Tm (public service listing, not a proposal, not a contract, not a pricing sheet, and not) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 470.00 Tm (authorization to accept money.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 438.00 Tm (Source artifacts:) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 406.00 Tm (- `docs/engagement/documentation_system_audit_limited_private_client_packet_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 392.00 Tm (- `docs/engagement/documentation_system_audit_private_service_explanation_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 378.00 Tm (- `docs/engagement/documentation_system_audit_client_intake_questionnaire_draft_v1.md`) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 336.00 Tm (Current Use Limits) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 296.00 Tm (- limited private controlled client-facing use is allowed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 282.00 Tm (- quote sharing remains unauthorized unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 268.00 Tm (- paid use remains unauthorized unless later governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 254.00 Tm (- public service listing remains unauthorized) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 240.00 Tm (- public pricing remains unauthorized) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 226.00 Tm (- proposal language remains unauthorized unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 212.00 Tm (- contract language remains unauthorized unless separately governed) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 170.00 Tm (Intake Message) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 130.00 Tm (Hi [recipient name],) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 98.00 Tm (I can start with a private advisory review intake for your [documentation system type]. The) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 84.00 Tm (intake helps confirm scope, access, authority, boundaries, and fit before any Documentation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 70.00 Tm (System Audit review is prepared.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 2959 >>
+stream
+0 0 0 rg
+BT /F1 10.00 Tf 1 0 0 1 54.00 738.00 Tm (The intake is meant to understand how your documentation is organized, where sources of truth) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 724.00 Tm (may be unclear, where documents may overlap or conflict, where navigation may be difficult, and) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 710.00 Tm (where public/private boundaries may need attention.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 678.00 Tm (If you want to continue, please review or complete the intake questionnaire here: [intake) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 664.00 Tm (questionnaire link or attachment].) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 632.00 Tm (Please respond by [response method].) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 600.00 Tm (After I review the intake, the next review step would be [next review step].) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 568.00 Tm (The intake does not guarantee that the review will proceed. Intake review may result in proceed,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 554.00 Tm (pause, stop, or rescope depending on scope fit, authority, access, confidentiality,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 540.00 Tm (public/private boundaries, and whether the request stays within Documentation System Audit) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 526.00 Tm (limits.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 494.00 Tm (This is private advisory intake language only. It does not include prices, rates, fees,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 480.00 Tm (packages, payment terms, guarantees, proposal language, contract language, public claims, public) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 466.00 Tm (marketing language, or authority to accept money.) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 424.00 Tm (Intake Cover Note) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 384.00 Tm (This questionnaire is for private scope review.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 352.00 Tm (Please avoid sharing unnecessary sensitive information. General descriptions are usually better) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 338.00 Tm (than copying confidential material into the intake.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 306.00 Tm (The questionnaire helps identify whether Documentation System Audit fits the request.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 274.00 Tm (The questionnaire may identify stop, pause, or rescope conditions.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 242.00 Tm (Completing the questionnaire does not create a paid engagement, proposal, contract, guarantee,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 228.00 Tm (or authorization to proceed.) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 186.00 Tm (Intake Boundary Reminder) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 146.00 Tm (Documentation System Audit does not include:) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 114.00 Tm (- implementation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 100.00 Tm (- rewriting) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 86.00 Tm (- editing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 72.00 Tm (- migration) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 2840 >>
+stream
+0 0 0 rg
+BT /F1 10.00 Tf 1 0 0 1 64.00 738.00 Tm (- publishing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 724.00 Tm (- automation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 710.00 Tm (- repository restructuring) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 696.00 Tm (- ongoing documentation management) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 682.00 Tm (- managed IT) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 668.00 Tm (- software engineering) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 654.00 Tm (- legal services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 640.00 Tm (- financial services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 626.00 Tm (- cybersecurity services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 612.00 Tm (- HR services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 598.00 Tm (- compliance services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 584.00 Tm (- audit certification services) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 542.00 Tm (Follow-Up Response Template) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 502.00 Tm (Use one of the following private, advisory, non-commercial responses after intake review.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 470.00 Tm (1. Proceed to private review preparation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 438.00 Tm (Hi [recipient name],) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 406.00 Tm (I reviewed the intake at a high level. Based on what you shared, this appears to fit a private) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 392.00 Tm (Documentation System Audit review preparation path. The next private step is to confirm access) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 378.00 Tm (boundaries, exclusions, and materials to review before any advisory findings are prepared.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 346.00 Tm (This does not create quote sharing, paid-use authority, proposal language, or contract) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 332.00 Tm (language.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 300.00 Tm (2. Pause or clarify scope) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 268.00 Tm (Hi [recipient name],) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 236.00 Tm (I reviewed the intake and need to pause before deciding whether this fits Documentation System) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 222.00 Tm (Audit. The main items to clarify are [scope, authority, access, confidentiality, public/private) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 208.00 Tm (boundary, or other clarification item].) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 176.00 Tm (Once clarified, the request may proceed, pause further, stop, or be rescoped.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 144.00 Tm (This remains private advisory intake review only and does not create quote sharing, paid-use) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 130.00 Tm (authority, proposal language, or contract language.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 98.00 Tm (3. Stop or rescope because the request does not fit Documentation System Audit) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 2716 >>
+stream
+0 0 0 rg
+BT /F1 10.00 Tf 1 0 0 1 63.00 738.00 Tm (Hi [recipient name],) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 706.00 Tm (I reviewed the intake and the request does not currently fit Documentation System Audit as) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 692.00 Tm (scoped. The request appears to involve [implementation, rewriting, editing, migration,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 678.00 Tm (publishing, automation, repository restructuring, ongoing documentation management, regulated) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 664.00 Tm (professional services, public release, or other out-of-scope need].) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 632.00 Tm (The request should stop under this service path or be rescoped into a separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 618.00 Tm (service or next step.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 63.00 586.00 Tm (This response is private and advisory only. It does not create quote sharing, paid-use) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 75.00 572.00 Tm (authority, proposal language, or contract language.) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 530.00 Tm (Boundaries to Preserve When Using This) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 490.00 Tm (When using this intake message privately, preserve:) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 458.00 Tm (- private one-to-one context) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 444.00 Tm (- specific known recipient or directly engaged prospect) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 430.00 Tm (- advisory review framing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 416.00 Tm (- no public posting) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 402.00 Tm (- no quote sharing unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 388.00 Tm (- no paid use unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 374.00 Tm (- no proposal or contract framing unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 360.00 Tm (- no public proof, public sample, or public case study language) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 318.00 Tm (Recommended Next Step) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 278.00 Tm (Next recommended artifact is:) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 246.00 Tm (`docs/engagement/documentation_system_audit_private_walkthrough_checklist_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 214.00 Tm (This artifact does not create actual prices, pricing tiers, rates, fees, packages, payment) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 200.00 Tm (terms, quote-sharing authority, paid-use authority, public-use authority, pilot authority,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 186.00 Tm (public representation authority, public/private release authority, or general service) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 172.00 Tm (activation.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Title (Documentation System Audit Private Intake Message V1) /Author (blAIne Professional Services Framework) /Creator (working/export_documentation_system_audit_pdfs.py) /Producer (Python standard library deterministic PDF exporter) /CreationDate (D:20260703000000Z) /ModDate (D:20260703000000Z) >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000141 00000 n 
+0000000238 00000 n 
+0000000340 00000 n 
+0000000435 00000 n 
+0000003281 00000 n 
+0000003427 00000 n 
+0000006437 00000 n 
+0000006583 00000 n 
+0000009475 00000 n 
+0000009623 00000 n 
+0000012391 00000 n 
+0000012539 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R /Info 14 0 R >>
+startxref
+12859
+%%EOF

@@ -1,0 +1,282 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 3251 >>
+stream
+0 0 0 rg
+BT /F2 18.00 Tf 1 0 0 1 54.00 738.00 Tm (Documentation System Audit Private Quote Artifact) Tj ET
+BT /F2 18.00 Tf 1 0 0 1 66.00 716.00 Tm (Template v1) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 662.00 Tm (Purpose) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 622.00 Tm (This artifact provides a private quote artifact template for Documentation System Audit quote) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 608.00 Tm (preparation.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 576.00 Tm (This artifact may be used only for private internal quote artifact preparation under current) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 562.00 Tm (governance.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 530.00 Tm (This artifact does not authorize sharing a quote, accepting money, beginning paid work, creating) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 516.00 Tm (public pricing, creating a proposal, or creating a contract.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 484.00 Tm (This artifact must not be posted publicly.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 452.00 Tm (This is a private operating artifact for quote preparation only. This is not governance, not) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 438.00 Tm (public marketing, not a public service listing, not a proposal, not a contract, not a pricing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 424.00 Tm (sheet, and not authorization to accept money.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 392.00 Tm (This file uses placeholders only.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 360.00 Tm (Source artifacts:) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 328.00 Tm (- `docs/engagement/documentation_system_audit_limited_private_client_packet_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 314.00 Tm (- `docs/engagement/documentation_system_audit_private_service_explanation_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 300.00 Tm (- `docs/engagement/documentation_system_audit_private_intake_message_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 286.00 Tm (- `docs/engagement/documentation_system_audit_private_walkthrough_checklist_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 272.00 Tm (- `docs/engagement/documentation_system_audit_private_summary_deliverable_template_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 258.00 Tm (- `docs/pricing/documentation_system_audit_bounded_private_quote_approval_record_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 244.00 Tm (- `docs/pricing/documentation_system_audit_governed_compensation_limit_approval_record_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 230.00 Tm (- `docs/services/definitions/documentation_system_audit_service_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 216.00 Tm (- `docs/services/service_catalog_v1.md`) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 174.00 Tm (Current Use Limits) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 134.00 Tm (- limited private controlled client-facing use is allowed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 120.00 Tm (- private quote artifact preparation is allowed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 106.00 Tm (- private compensation-limit boundary definition is allowed only for quote preparation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 92.00 Tm (- quote sharing remains unauthorized unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 78.00 Tm (- paid use remains unauthorized unless later governed) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 3237 >>
+stream
+0 0 0 rg
+BT /F1 10.00 Tf 1 0 0 1 64.00 738.00 Tm (- public service listing remains unauthorized) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 724.00 Tm (- public pricing remains unauthorized) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 710.00 Tm (- proposal language remains unauthorized unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 696.00 Tm (- contract language remains unauthorized unless separately governed) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 654.00 Tm (Quote Artifact Header) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 614.00 Tm (- Private recipient or opportunity: [private recipient or opportunity]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 600.00 Tm (- Recipient type: [known contact, directly engaged prospect, or specific requesting) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 76.00 586.00 Tm (organization]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 572.00 Tm (- Documentation system type: [documentation system type]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 558.00 Tm (- Prepared date: [prepared date]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 544.00 Tm (- Prepared by: [prepared by]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 530.00 Tm (- Version: [version]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 516.00 Tm (- Internal/private status: [internal/private status]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 502.00 Tm (- Quote-sharing status: [unauthorized unless separately governed]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 488.00 Tm (- Paid-use status: [unauthorized unless later governed]) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 446.00 Tm (Service Identification) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 406.00 Tm (- Service: Documentation System Audit) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 392.00 Tm (- Service family: Knowledge Architecture & Documentation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 378.00 Tm (- Current maturity: S2  -  Internally Structured) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 364.00 Tm (- General active status: not generally active) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 350.00 Tm (- Public readiness: not public-ready) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 336.00 Tm (- Pricing status: not publicly priced) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 322.00 Tm (- Public listing status: unauthorized) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 280.00 Tm (Scope Summary Placeholder) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 240.00 Tm (- Documentation system reviewed: [documentation system reviewed]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 226.00 Tm (- Scope summary: [scope summary]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 212.00 Tm (- Documentation areas included: [included documentation areas]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 198.00 Tm (- Documentation areas excluded: [excluded documentation areas]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 184.00 Tm (- Review depth: [review depth]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 170.00 Tm (- Access assumptions: [access assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 156.00 Tm (- Confidentiality assumptions: [confidentiality assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 142.00 Tm (- Public/private boundary assumptions: [public/private boundary assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 128.00 Tm (- Deliverable expected: [expected private deliverable]) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 86.00 Tm (Required Inputs Placeholder) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3260 >>
+stream
+0 0 0 rg
+BT /F1 10.00 Tf 1 0 0 1 64.00 738.00 Tm (- Intake questionnaire response: [intake response]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 724.00 Tm (- Document or repository locations: [locations]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 710.00 Tm (- Known source-of-truth candidates: [source-of-truth candidates]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 696.00 Tm (- Known duplicate or conflicting documents: [duplicate or conflicting documents]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 682.00 Tm (- Known public/private boundary concerns: [public/private boundary concerns]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 668.00 Tm (- Known decision records or handoff documents: [decision records or handoff documents]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 654.00 Tm (- Access limitations: [access limitations]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 640.00 Tm (- Confidentiality limitations: [confidentiality limitations]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 626.00 Tm (- Unavailable information: [unavailable information]) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 584.00 Tm (Deliverable Boundary) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 544.00 Tm (The expected deliverable is a private Documentation System Audit Summary Deliverable unless) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 530.00 Tm (separately governed.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 498.00 Tm (The deliverable is advisory only.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 466.00 Tm (The deliverable does not include implementation, rewriting, editing, migration, publishing,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 452.00 Tm (automation, repository restructuring, ongoing management, managed IT, software engineering,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 438.00 Tm (legal services, financial services, cybersecurity services, HR services, compliance services, or) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 424.00 Tm (audit certification services.) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 382.00 Tm (Exclusions) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 342.00 Tm (- implementation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 328.00 Tm (- rewriting) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 314.00 Tm (- editing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 300.00 Tm (- migration) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 286.00 Tm (- publishing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 272.00 Tm (- automation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 258.00 Tm (- repository restructuring) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 244.00 Tm (- ongoing documentation management) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 230.00 Tm (- managed IT) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 216.00 Tm (- software engineering) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 202.00 Tm (- legal services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 188.00 Tm (- financial services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 174.00 Tm (- cybersecurity services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 160.00 Tm (- HR services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 146.00 Tm (- compliance services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 132.00 Tm (- audit certification services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 118.00 Tm (- public posting) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 104.00 Tm (- public proof) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 90.00 Tm (- public sample) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 76.00 Tm (- public case study) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 3361 >>
+stream
+0 0 0 rg
+BT /F1 10.00 Tf 1 0 0 1 64.00 738.00 Tm (- public testimonial) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 724.00 Tm (- proposal language) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 710.00 Tm (- contract language) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 668.00 Tm (Assumptions Placeholder) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 628.00 Tm (- Scope assumptions: [scope assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 614.00 Tm (- Access assumptions: [access assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 600.00 Tm (- Review-time assumptions: [review-time assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 586.00 Tm (- Deliverable assumptions: [deliverable assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 572.00 Tm (- Confidentiality assumptions: [confidentiality assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 558.00 Tm (- Public/private assumptions: [public/private assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 544.00 Tm (- Client response assumptions: [client response assumptions]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 530.00 Tm (- Stop-condition assumptions: [stop-condition assumptions]) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 488.00 Tm (Compensation Boundary Placeholder) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 448.00 Tm (- Compensation boundary: [placeholder only  -  no amount included]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 434.00 Tm (- Compensation basis: [placeholder only  -  no rate, fee, package, payment term, or price) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 76.00 420.00 Tm (included]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 406.00 Tm (- Compensation limit source: [placeholder only  -  governed compensation limit required]) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 392.00 Tm (- Quote sharing status: unauthorized unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 378.00 Tm (- Paid-use status: unauthorized unless later governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 364.00 Tm (- Money acceptance status: unauthorized unless later governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 332.00 Tm (This section does not include any actual price, rate, fee, package, payment term, dollar amount,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 318.00 Tm (range, estimate, or compensation amount.) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 276.00 Tm (Stop Conditions) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 236.00 Tm (- unclear authority) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 222.00 Tm (- unclear confidentiality) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 208.00 Tm (- request exceeds Documentation System Audit scope) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 194.00 Tm (- implementation requested) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 180.00 Tm (- rewriting or editing requested) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 166.00 Tm (- migration, publishing, automation, or restructuring requested) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 152.00 Tm (- ongoing management requested) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 138.00 Tm (- regulated professional advice requested) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 124.00 Tm (- public release requested) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 110.00 Tm (- quote sharing requested without governance) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 96.00 Tm (- paid use requested without governance) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 82.00 Tm (- guarantees expected) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 68.00 Tm (- proposal or contract framing requested without governance) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 3021 >>
+stream
+0 0 0 rg
+BT /F2 14.00 Tf 1 0 0 1 54.00 728.00 Tm (Internal Quote Preparation Checklist) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 688.00 Tm (- [ ] Confirm private recipient or opportunity.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 674.00 Tm (- [ ] Confirm limited private controlled-use context.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 660.00 Tm (- [ ] Confirm intake reviewed.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 646.00 Tm (- [ ] Confirm scope fit.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 632.00 Tm (- [ ] Confirm exclusions.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 618.00 Tm (- [ ] Confirm deliverable boundary.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 604.00 Tm (- [ ] Confirm stop conditions.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 590.00 Tm (- [ ] Confirm compensation boundary remains placeholder-only unless separately governed.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 576.00 Tm (- [ ] Confirm no actual prices are included.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 562.00 Tm (- [ ] Confirm no rates are included.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 548.00 Tm (- [ ] Confirm no fees are included.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 534.00 Tm (- [ ] Confirm no packages are included.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 520.00 Tm (- [ ] Confirm no payment terms are included.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 506.00 Tm (- [ ] Confirm quote sharing remains unauthorized.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 492.00 Tm (- [ ] Confirm paid use remains unauthorized.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 478.00 Tm (- [ ] Confirm no proposal language is included.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 464.00 Tm (- [ ] Confirm no contract language is included.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 450.00 Tm (- [ ] Confirm no public pricing language is included.) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 408.00 Tm (Use Limits) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 368.00 Tm (This template may be used only for private quote artifact preparation.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 336.00 Tm (This template must not be used as:) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 304.00 Tm (- public marketing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 290.00 Tm (- public service listing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 276.00 Tm (- public pricing page) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 262.00 Tm (- public sample) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 248.00 Tm (- public proof artifact) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 234.00 Tm (- public case study) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 220.00 Tm (- public testimonial) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 206.00 Tm (- proposal) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 192.00 Tm (- contract) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 178.00 Tm (- invoice) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 164.00 Tm (- payment request) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 150.00 Tm (- paid engagement approval) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 108.00 Tm (Recommended Next Step) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 68.00 Tm (This completes the practical limited private client packet artifact set for Documentation System) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 927 >>
+stream
+0 0 0 rg
+BT /F1 10.00 Tf 1 0 0 1 66.00 738.00 Tm (Audit.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 706.00 Tm (Recommended next step is a hand-off checkpoint for a new chat.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 674.00 Tm (The next chat should begin by creating a PDF/export workflow for the completed private) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 660.00 Tm (client-use artifacts.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 628.00 Tm (This artifact does not create actual prices, pricing tiers, rates, fees, packages, payment) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 614.00 Tm (terms, quote-sharing authority, paid-use authority, public-use authority, pilot authority,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 600.00 Tm (public representation authority, public/private release authority, public service copy,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 586.00 Tm (marketing copy, proposal language, contract language, or general service activation.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Title (Documentation System Audit Private Quote Artifact Template V1) /Author (blAIne Professional Services Framework) /Creator (working/export_documentation_system_audit_pdfs.py) /Producer (Python standard library deterministic PDF exporter) /CreationDate (D:20260703000000Z) /ModDate (D:20260703000000Z) >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000155 00000 n 
+0000000252 00000 n 
+0000000354 00000 n 
+0000000449 00000 n 
+0000003751 00000 n 
+0000003897 00000 n 
+0000007185 00000 n 
+0000007331 00000 n 
+0000010643 00000 n 
+0000010791 00000 n 
+0000014204 00000 n 
+0000014352 00000 n 
+0000017425 00000 n 
+0000017573 00000 n 
+0000018551 00000 n 
+0000018699 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R /Info 18 0 R >>
+startxref
+19028
+%%EOF

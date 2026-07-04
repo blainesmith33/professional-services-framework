@@ -1,0 +1,158 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 2966 >>
+stream
+0 0 0 rg
+BT /F2 18.00 Tf 1 0 0 1 54.00 738.00 Tm (Documentation System Audit Private Service) Tj ET
+BT /F2 18.00 Tf 1 0 0 1 66.00 716.00 Tm (Explanation v1) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 662.00 Tm (Purpose) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 622.00 Tm (This artifact provides private one-to-one explanation language for Documentation System Audit.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 590.00 Tm (This artifact may be used only in private controlled client-facing contexts allowed by) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 576.00 Tm (governance.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 544.00 Tm (This artifact must not be posted publicly.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 512.00 Tm (This artifact is a private operating artifact, not governance, not public marketing, not a) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 498.00 Tm (public service listing, not a proposal, not a contract, not a pricing sheet, and not) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 484.00 Tm (authorization to accept money.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 452.00 Tm (Source packet:) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 420.00 Tm (- `docs/engagement/documentation_system_audit_limited_private_client_packet_v1.md`) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 378.00 Tm (Current Use Limits) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 338.00 Tm (- limited private controlled client-facing use is allowed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 324.00 Tm (- quote sharing remains unauthorized unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 310.00 Tm (- paid use remains unauthorized unless later governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 296.00 Tm (- public service listing remains unauthorized) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 282.00 Tm (- public pricing remains unauthorized) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 268.00 Tm (- proposal language remains unauthorized unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 254.00 Tm (- contract language remains unauthorized unless separately governed) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 212.00 Tm (Short Private Explanation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 172.00 Tm (I use Documentation System Audit as a private advisory review of how a documentation system is) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 158.00 Tm (organized, where its sources of truth are, where documents overlap or conflict, where) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 144.00 Tm (public/private boundaries may be unclear, and where documentation structure may be making work) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 130.00 Tm (harder than necessary.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 98.00 Tm (I use it to help identify structure, ownership, navigation, and boundary issues that may be) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 84.00 Tm (creating confusion or extra work. The review is advisory and private. It does not include) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 70.00 Tm (implementation, rewriting, editing, migration, publishing, automation, public claims,) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 2708 >>
+stream
+0 0 0 rg
+BT /F1 10.00 Tf 1 0 0 1 66.00 738.00 Tm (guarantees, proposal language, contract language, prices, or permission to accept money.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 706.00 Tm (Documentation System Audit is a private advisory review.) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 664.00 Tm (What I Review) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 624.00 Tm (- source-of-truth structure) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 610.00 Tm (- document relationships) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 596.00 Tm (- duplication and conflict patterns) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 582.00 Tm (- navigation and findability) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 568.00 Tm (- public/private separation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 554.00 Tm (- decision record structure) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 540.00 Tm (- intake and handoff gaps) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 526.00 Tm (- documentation governance boundaries) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 512.00 Tm (- improvement paths) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 470.00 Tm (What This Does Not Include) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 430.00 Tm (- implementation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 416.00 Tm (- rewriting) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 402.00 Tm (- editing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 388.00 Tm (- migration) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 374.00 Tm (- publishing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 360.00 Tm (- automation) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 346.00 Tm (- repository restructuring) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 332.00 Tm (- ongoing documentation management) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 318.00 Tm (- managed IT) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 304.00 Tm (- software engineering) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 290.00 Tm (- legal services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 276.00 Tm (- financial services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 262.00 Tm (- cybersecurity services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 248.00 Tm (- HR services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 234.00 Tm (- compliance services) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 220.00 Tm (- audit certification services) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 178.00 Tm (Private Use Version) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 138.00 Tm (Hi [recipient name],) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 106.00 Tm (I can do a private advisory review of your [documentation system type] to look at how the) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 92.00 Tm (documentation is organized, where the sources of truth are, where documents overlap or conflict,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 78.00 Tm (where public/private boundaries may be unclear, and where the structure may be making work) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3045 >>
+stream
+0 0 0 rg
+BT /F1 10.00 Tf 1 0 0 1 66.00 738.00 Tm (harder than necessary.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 706.00 Tm (This review can look at source-of-truth structure, document relationships, duplication or) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 692.00 Tm (conflict patterns, navigation and findability, public/private separation, decision record) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 678.00 Tm (structure, intake and handoff gaps, documentation governance boundaries, and possible) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 664.00 Tm (improvement paths.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 632.00 Tm (It does not include implementation, rewriting, editing, migration, publishing, automation,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 618.00 Tm (repository restructuring, ongoing documentation management, managed IT, software engineering, or) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 604.00 Tm (regulated professional services.) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 572.00 Tm (If this sounds useful, [intake next step].) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 540.00 Tm (This is private advisory review language only. It does not include prices, rates, fees,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 526.00 Tm (packages, payment terms, guarantees, proposal language, contract language, public claims, public) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 512.00 Tm (marketing language, or authority to accept money.) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 470.00 Tm (Boundaries to Preserve When Using This) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 430.00 Tm (When using this explanation privately, preserve:) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 398.00 Tm (- private one-to-one context) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 384.00 Tm (- specific known recipient or directly engaged prospect) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 370.00 Tm (- advisory review framing) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 356.00 Tm (- no public posting) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 342.00 Tm (- no quote sharing unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 328.00 Tm (- no paid use unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 314.00 Tm (- no proposal or contract framing unless separately governed) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 64.00 300.00 Tm (- no public proof, public sample, or public case study language) Tj ET
+BT /F2 14.00 Tf 1 0 0 1 54.00 258.00 Tm (Recommended Next Step) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 218.00 Tm (Next recommended artifact is:) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 186.00 Tm (`docs/engagement/documentation_system_audit_private_intake_message_v1.md`) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 54.00 154.00 Tm (This artifact does not create actual prices, pricing tiers, rates, fees, packages, payment) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 140.00 Tm (terms, quote-sharing authority, paid-use authority, public-use authority, pilot authority,) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 126.00 Tm (public representation authority, public/private release authority, or general service) Tj ET
+BT /F1 10.00 Tf 1 0 0 1 66.00 112.00 Tm (activation.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Title (Documentation System Audit Private Service Explanation V1) /Author (blAIne Professional Services Framework) /Creator (working/export_documentation_system_audit_pdfs.py) /Producer (Python standard library deterministic PDF exporter) /CreationDate (D:20260703000000Z) /ModDate (D:20260703000000Z) >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000428 00000 n 
+0000003445 00000 n 
+0000003591 00000 n 
+0000006350 00000 n 
+0000006496 00000 n 
+0000009593 00000 n 
+0000009741 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R /Info 12 0 R >>
+startxref
+10066
+%%EOF
