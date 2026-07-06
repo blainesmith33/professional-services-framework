@@ -1,0 +1,1144 @@
+# Professional Services Catalog v12
+
+## Status
+
+Framework catalog artifact.
+
+This document defines the current service catalog for the Professional Services Framework.
+
+It is an internal planning, governance, and service-development index.
+
+It is not a public service listing.
+
+It is not a pricing document.
+
+It is not a marketing document.
+
+It is not a proposal.
+
+It is not a contract.
+
+## Current Remote Checkpoint
+
+Latest known remote main at time of catalog creation:
+
+4f1615a8d75bd87dc6719258863483db0596f11b
+
+## Purpose
+
+The purpose of this catalog is to track candidate and developing services across the Professional Services Framework.
+
+The catalog records:
+
+- service name
+- service family
+- service maturity
+- activation state
+- current package status
+- primary client problem
+- internal readiness
+- public readiness
+- paid-use readiness
+- active boundaries
+- blocking conditions
+- next required artifacts
+
+The catalog exists so service development does not remain scattered across disconnected artifacts.
+
+## Catalog Authority
+
+This catalog may identify candidate services.
+
+This catalog may classify internal readiness.
+
+This catalog may identify missing artifacts.
+
+This catalog may identify blocked or held service paths.
+
+This catalog may recommend next internal development work.
+
+This catalog does not authorize:
+
+- public service listing
+- public marketing
+- public posting
+- paid use
+- pilot use
+- outreach
+- quote sharing
+- pricing
+- pricing tiers
+- rates
+- fees
+- packages
+- payment terms
+- proposal language
+- contract language
+- guarantees
+- claims of certification
+- claims of formal audit authority
+- public proof
+- public samples
+- public case studies
+- public testimonials
+- general service activation
+
+## Maturity States
+
+The following maturity states are used as working catalog classifications.
+
+These states should later be formalized in a dedicated maturity and activation model.
+
+### S0 — Idea
+
+The service exists only as an idea or possible direction.
+
+No service boundary has been defined.
+
+No intake structure exists.
+
+No deliverable structure exists.
+
+No governance review has been completed.
+
+### S1 — Candidate
+
+The service has a plausible client problem and a possible service boundary.
+
+The service is not yet internally structured.
+
+No client-facing package is ready.
+
+### S2 — Internally Structured
+
+The service has internal structure, boundaries, and at least some service-package artifacts.
+
+The service may support private internal preparation.
+
+The service is not automatically public-ready or paid-use authorized.
+
+### S3 — Private Package Draft
+
+The service has a usable private package draft.
+
+The service may have an intake message, explanation, checklist, deliverable template, or related private artifacts.
+
+The service still requires readiness review before use.
+
+### S4 — Private Review Ready
+
+The service has enough internal structure to review for a specific private engagement.
+
+A real use case, recipient, client, or project may still be required before proceeding.
+
+### S5 — Limited Active
+
+The service has passed enough governance review to be used in a constrained private or limited setting.
+
+This state requires explicit approval.
+
+### S6 — Public Ready
+
+The service has been explicitly approved for public listing, public language, and public-facing presentation.
+
+This state requires explicit approval.
+
+## Activation States
+
+The following activation states are used as working catalog classifications.
+
+### Not Assessed
+
+The service has not been evaluated.
+
+### Not Generally Active
+
+The service exists internally but is not active as a general offering.
+
+### Held
+
+The service path or workflow is paused because a required condition is missing.
+
+### Private Preparation
+
+The service is being structured privately.
+
+### Private Review Pending
+
+The service requires review before a private use case can proceed.
+
+### Private Use Authorized
+
+The service has been authorized for a specific private use case.
+
+### Limited Active
+
+The service has been authorized for limited use.
+
+### Public Active
+
+The service has been authorized for public-facing use.
+
+## Service Families
+
+The current service families are:
+
+- Knowledge Architecture & Documentation
+- AI Workflow & Use-Case Review
+- Governance & Boundary Review
+- AI Project Structure Review
+- Local AI & Workstation Readiness
+- Knowledge System Cleanup & Organization
+
+These families are provisional and may be refined by later governance artifacts.
+
+## Current Catalog
+
+### 1. Documentation System Audit
+
+Service family:
+
+Knowledge Architecture & Documentation
+
+Current maturity:
+
+S3 — Private Package Draft
+
+Current activation state:
+
+Limited Private Offer
+
+Current outreach state:
+
+Limited private inquiry only
+
+Primary client problem:
+
+The client has scattered, unclear, fragile, or poorly governed documentation and needs a structured review of what exists, what is missing, what is confusing, and what should be improved.
+
+Current package status:
+
+Core private service artifacts exist.
+
+Known artifacts include:
+
+- docs/engagement/documentation_system_audit_limited_private_client_packet_v1.md
+- docs/engagement/documentation_system_audit_private_service_explanation_v1.md
+- docs/engagement/documentation_system_audit_private_intake_message_v1.md
+- docs/engagement/documentation_system_audit_private_walkthrough_checklist_v1.md
+- docs/engagement/documentation_system_audit_private_summary_deliverable_template_v1.md
+- docs/engagement/documentation_system_audit_private_quote_artifact_template_v1.md
+
+Known PDF export artifacts include:
+
+- working/export_documentation_system_audit_pdfs.py
+- working/documentation_system_audit_pdf_export_workflow_v1.md
+- working/documentation_system_audit_pdf_export_completion_record_v1.md
+
+Known generated PDF outputs include:
+
+- exports/pdf/documentation_system_audit/documentation_system_audit_private_service_explanation_v1.pdf
+- exports/pdf/documentation_system_audit/documentation_system_audit_private_intake_message_v1.pdf
+- exports/pdf/documentation_system_audit/documentation_system_audit_private_walkthrough_checklist_v1.pdf
+- exports/pdf/documentation_system_audit/documentation_system_audit_private_summary_deliverable_template_v1.pdf
+- exports/pdf/documentation_system_audit/documentation_system_audit_private_quote_artifact_template_v1.pdf
+
+Known S3 package alignment artifacts include:
+
+- docs/engagement/documentation_system_audit_service_definition_v1.md
+- docs/governance/documentation_system_audit_boundary_and_prohibition_statement_v1.md
+- docs/governance/documentation_system_audit_package_status_review_v1.md
+- docs/governance/documentation_system_audit_s3_advancement_review_v1.md
+
+Known limited private offer activation artifacts include:
+
+- docs/governance/documentation_system_audit_limited_private_offer_activation_review_v1.md
+- docs/governance/documentation_system_audit_limited_private_offer_activation_record_v1.md
+- docs/engagement/documentation_system_audit_limited_private_offer_description_v1.md
+- docs/engagement/documentation_system_audit_private_inquiry_and_fit_check_v1.md
+- docs/engagement/documentation_system_audit_delivery_operating_flow_v1.md
+
+Known private inquiry packet artifacts include:
+
+- docs/engagement/documentation_system_audit_private_inquiry_message_template_v1.md
+- docs/engagement/documentation_system_audit_private_fit_check_record_template_v1.md
+- docs/engagement/documentation_system_audit_limited_private_offer_response_template_v1.md
+- docs/governance/documentation_system_audit_private_offer_use_boundary_review_v1.md
+
+The private inquiry packet supports controlled private inquiry handling only.
+
+fit check is required before any limited private offer response.
+
+blocked or deferred fit checks must not proceed to offer discussion.
+
+unclear authority blocks or defers the engagement.
+
+Adding private inquiry packet references does not authorize public listing, public use, general activation, broad marketing, cold outreach, public pricing, public quote sharing, public proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, formal audit authority, destructive system changes, file deletion, file movement, file renaming, file archiving, implementation work, or managed service delivery.
+
+Known governance state:
+
+Documentation System Audit has been approved for a Limited Private Offer posture.
+
+The prior outreach hold is not replaced by broad outreach permission.
+
+Outreach state is Limited private inquiry only.
+
+The service may only be discussed privately in a controlled inquiry or fit-check context.
+
+Public readiness:
+
+Not public-ready
+
+The service remains Not public-ready.
+
+Paid-use readiness:
+
+Not generally paid-use authorized
+
+The service remains Not generally paid-use authorized.
+
+Current boundaries:
+
+This service may be discussed privately only in a controlled private inquiry, fit-check, or limited private offer context.
+
+This service may proceed toward limited private delivery only through the Documentation System Audit private inquiry and fit-check process and the Documentation System Audit delivery operating flow.
+
+This service may not be publicly listed.
+
+This service may not be used for public use.
+
+This service may not be treated as generally active.
+
+This service may not be broadly marketed.
+
+This service may not be used for cold outreach.
+
+This service may not publish pricing.
+
+This service may not share public quotes.
+
+This service may not use public proposal language.
+
+This service may not use contract language.
+
+This service may not use public proof.
+
+This service may not use testimonials.
+
+This service may not use case studies.
+
+This service may not provide guarantees.
+
+This service may not claim certification.
+
+This service may not claim formal audit authority.
+
+This service may not authorize destructive system changes.
+
+This service may not authorize file deletion.
+
+This service may not authorize file movement.
+
+This service may not authorize file renaming.
+
+This service may not authorize file archiving.
+
+This service may not authorize implementation work.
+
+This service may not authorize managed service delivery.
+
+Limited Private Offer does not authorize public listing, public use, general activation, broad marketing, cold outreach, public pricing, public quote sharing, public proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, formal audit authority, destructive system changes, file deletion, file movement, file renaming, file archiving, implementation work, or managed service delivery.
+
+Current blockers:
+
+- no public listing approval
+- no public use approval
+- no general activation approval
+- no broad marketing approval
+- no cold outreach approval
+- no public pricing approval
+- no public quote-sharing approval
+- no proposal language approval
+- no contract language approval
+- no public proof approval
+- no testimonial approval
+- no case-study approval
+- no guarantee approval
+- no certification claim approval
+- no formal audit authority
+- no destructive system change approval
+- no file deletion approval
+- no file movement approval
+- no file renaming approval
+- no file archiving approval
+- no implementation authorization
+- no managed service delivery authorization
+
+Next required artifacts:
+
+- catalog v9 alignment review
+- limited private offer follow-up review after any real controlled inquiry, if one occurs
+- public readiness review, if public use is later considered
+- paid-use authorization review, if broader paid use is later considered
+
+### 2. AI Workflow & Use-Case Review
+
+Service family:
+
+AI Workflow & Use-Case Review
+
+Current maturity:
+
+S2 — Internally Structured
+
+Current activation state:
+
+Not generally active
+
+Current outreach state:
+
+Not authorized
+
+Primary client problem:
+
+The client is using or considering AI tools but does not have a clear understanding of where AI is useful, where it creates risk, where workflows need structure, or where human review must remain in control.
+
+Current package status:
+
+Core private package artifacts now exist.
+
+Known AI Workflow S2 package artifacts include:
+
+- docs/engagement/ai_workflow_use_case_review_service_definition_v1.md
+- docs/engagement/ai_workflow_use_case_review_private_service_explanation_v1.md
+- docs/engagement/ai_workflow_use_case_review_private_intake_questionnaire_v1.md
+- docs/engagement/ai_workflow_use_case_review_private_walkthrough_checklist_v1.md
+- docs/engagement/ai_workflow_use_case_review_private_summary_deliverable_template_v1.md
+- docs/governance/ai_workflow_use_case_review_boundary_and_prohibition_statement_v1.md
+- docs/governance/ai_workflow_use_case_review_package_status_review_v1.md
+
+Public readiness:
+
+Not public-ready
+
+The service remains not public-ready.
+
+Paid-use readiness:
+
+Not paid-use authorized
+
+The service remains not paid-use authorized.
+
+Current boundaries:
+
+This service should focus on workflow clarity, use-case fit, review points, risk boundaries, human oversight, documentation gaps, automation boundaries, and practical next steps.
+
+This service must not claim AI safety certification, legal compliance conclusions, medical conclusions, financial conclusions, regulatory conclusions, guaranteed results, guaranteed productivity gains, replacement of professional judgment, certification authority, or formal audit authority.
+
+S2 does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, or formal audit authority.
+
+Current blockers:
+
+- no S3 package review
+- no private engagement authorization
+- no public readiness approval
+- no paid-use approval
+- no outreach authorization
+- no pricing approval
+- no quote-sharing approval
+- no public proof approval
+- no testimonial approval
+- no case-study approval
+- no implementation authorization
+- no automation-action authorization
+
+Next required artifacts:
+
+- later S3 package review after refinement
+- catalog alignment review
+- private review readiness model or S4 readiness template, if future private use is considered
+
+### 3. Governance & Boundary Review
+
+Service family:
+
+Governance & Boundary Review
+
+Current maturity:
+
+S2 — Internally Structured
+
+Current activation state:
+
+Not generally active
+
+Current outreach state:
+
+Not authorized
+
+Primary client problem:
+
+The client has a project, workflow, documentation set, or AI-assisted process where authority, approval, responsibility, stop conditions, or boundaries are unclear.
+
+Current package status:
+
+Core private package artifacts now exist.
+
+Known Governance & Boundary Review S2 package artifacts include:
+
+- docs/engagement/governance_boundary_review_service_definition_v1.md
+- docs/engagement/governance_boundary_review_private_service_explanation_v1.md
+- docs/engagement/governance_boundary_review_private_intake_questionnaire_v1.md
+- docs/engagement/governance_boundary_review_private_walkthrough_checklist_v1.md
+- docs/engagement/governance_boundary_review_private_summary_deliverable_template_v1.md
+- docs/governance/governance_boundary_review_boundary_and_prohibition_statement_v1.md
+- docs/governance/governance_boundary_review_package_status_review_v1.md
+
+Public readiness:
+
+Not public-ready
+
+The service remains not public-ready.
+
+Paid-use readiness:
+
+Not paid-use authorized
+
+The service remains not paid-use authorized.
+
+Current boundaries:
+
+This service should identify unclear authority, missing review gates, approval paths, responsibility boundaries, stop conditions, unsafe workflow assumptions, and places where AI, tools, automations, or processes are being treated as more authoritative than they should be.
+
+This service must not claim legal compliance conclusions, regulatory compliance conclusions, certification, formal audit authority, guaranteed risk elimination, guaranteed safety, guaranteed governance correctness, or replacement of legal, compliance, executive, or professional judgment.
+
+S2 does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, or formal audit authority.
+
+Current blockers:
+
+- no S3 package review
+- no private engagement authorization
+- no public readiness approval
+- no paid-use approval
+- no outreach authorization
+- no pricing approval
+- no quote-sharing approval
+- no public proof approval
+- no testimonial approval
+- no case-study approval
+- no implementation authorization
+- no automation-action authorization
+
+Next required artifacts:
+
+- later S3 package review after refinement
+- catalog alignment review
+- private review readiness model or S4 readiness template, if future private use is considered
+
+### 4. AI Project Structure Review
+
+Service family:
+
+AI Project Structure Review
+
+Current maturity:
+
+S2 — Internally Structured
+
+Current activation state:
+
+Not generally active
+
+Current outreach state:
+
+Not authorized
+
+Primary client problem:
+
+The client has an AI-related project, repository, documentation set, prototype, workflow, or implementation plan that lacks clear structure, reviewability, implementation boundaries, ownership, authority, sequencing, or readiness for next steps.
+
+Current package status:
+
+Core private package artifacts now exist.
+
+Known AI Project Structure Review S2 package artifacts include:
+
+- docs/engagement/ai_project_structure_review_service_definition_v1.md
+- docs/engagement/ai_project_structure_review_private_service_explanation_v1.md
+- docs/engagement/ai_project_structure_review_private_intake_questionnaire_v1.md
+- docs/engagement/ai_project_structure_review_private_walkthrough_checklist_v1.md
+- docs/engagement/ai_project_structure_review_private_summary_deliverable_template_v1.md
+- docs/governance/ai_project_structure_review_boundary_and_prohibition_statement_v1.md
+- docs/governance/ai_project_structure_review_package_status_review_v1.md
+
+Public readiness:
+
+Not public-ready
+
+The service remains not public-ready.
+
+Paid-use readiness:
+
+Not paid-use authorized
+
+The service remains not paid-use authorized.
+
+Current boundaries:
+
+This service should focus on project organization, repository or document structure, stated objectives, implementation sequence, governance or review points, traceability, missing documentation, unclear ownership, unclear authority, unsafe automation assumptions, scope drift, readiness gaps, and next-step structure.
+
+This service must not claim to build the project, guarantee technical success, guarantee launch readiness, certify AI safety, provide legal conclusions, medical conclusions, financial conclusions, regulatory conclusions, formal audit authority, or replacement of engineering, legal, compliance, executive, or professional judgment.
+
+S2 does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, or formal audit authority.
+
+Current blockers:
+
+- no S3 package review
+- no private engagement authorization
+- no public readiness approval
+- no paid-use approval
+- no outreach authorization
+- no pricing approval
+- no quote-sharing approval
+- no public proof approval
+- no testimonial approval
+- no case-study approval
+- no implementation authorization
+- no automation-action authorization
+- no deployment authorization
+
+Next required artifacts:
+
+- later S3 package review after refinement
+- catalog alignment review
+- private review readiness model or S4 readiness template, if future private use is considered
+
+### 5. Knowledge System Cleanup & Architecture Review
+
+Service family:
+
+Knowledge System Cleanup & Organization
+
+Current maturity:
+
+S2 — Internally Structured
+
+Current activation state:
+
+Not generally active
+
+Current outreach state:
+
+Not authorized
+
+Primary client problem:
+
+The client has notes, documents, files, prompts, repositories, research, project materials, or knowledge systems that have become difficult to navigate, trust, reuse, maintain, or act on.
+
+Current package status:
+
+Core private package artifacts now exist.
+
+Known Knowledge System Cleanup & Architecture Review S2 package artifacts include:
+
+- docs/engagement/knowledge_system_cleanup_architecture_review_service_definition_v1.md
+- docs/engagement/knowledge_system_cleanup_architecture_review_private_service_explanation_v1.md
+- docs/engagement/knowledge_system_cleanup_architecture_review_private_intake_questionnaire_v1.md
+- docs/engagement/knowledge_system_cleanup_architecture_review_private_walkthrough_checklist_v1.md
+- docs/engagement/knowledge_system_cleanup_architecture_review_private_summary_deliverable_template_v1.md
+- docs/governance/knowledge_system_cleanup_architecture_review_boundary_and_prohibition_statement_v1.md
+- docs/governance/knowledge_system_cleanup_architecture_review_package_status_review_v1.md
+
+Public readiness:
+
+Not public-ready
+
+The service remains not public-ready.
+
+Paid-use readiness:
+
+Not paid-use authorized
+
+The service remains not paid-use authorized.
+
+Current boundaries:
+
+This service should focus on document organization, folder or repository structure, naming patterns, information flow, duplicate or overlapping material, missing indexes or navigation paths, unclear source of authority, stale or conflicting documents, retrieval difficulty, maintenance burden, archive logic, cleanup priorities, and next-step structure.
+
+This service must not claim ownership or control of client data, destructive cleanup authority, file deletion authority, file movement authority, file renaming authority, file archiving authority, guaranteed perfect organization, guaranteed retrieval accuracy, certification of knowledge integrity, legal conclusions, medical conclusions, financial conclusions, regulatory conclusions, formal audit authority, or replacement of client or professional judgment.
+
+S2 does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, formal audit authority, destructive cleanup actions, file deletion, file movement, file renaming, or file archiving.
+
+Current blockers:
+
+- no S3 package review
+- no private engagement authorization
+- no public readiness approval
+- no paid-use approval
+- no outreach authorization
+- no pricing approval
+- no quote-sharing approval
+- no public proof approval
+- no testimonial approval
+- no case-study approval
+- no destructive-action approval
+- no file-operation approval
+- no implementation authorization
+- no automation-action authorization
+
+Next required artifacts:
+
+- later S3 package review after refinement
+- catalog alignment review
+- destructive-action review model, if any cleanup action is later considered
+- private review readiness model or S4 readiness template, if future private use is considered
+
+### 6. Local AI & Workstation Readiness Review
+
+Service family:
+
+Local AI & Workstation Readiness
+
+Current maturity:
+
+S2 — Internally Structured
+
+Current activation state:
+
+Not generally active
+
+Current outreach state:
+
+Not authorized
+
+Primary client problem:
+
+The client is considering local AI tooling, private workstation use, model-running environments, AI-assisted workflows, or workstation-centered AI experimentation and needs a planning-level review of goals, environment suitability, constraints, risks, workflow structure, documentation gaps, human review boundaries, and decisions to make before investing time, money, or trust.
+
+Current package status:
+
+Core private package artifacts now exist.
+
+Known Local AI & Workstation Readiness Review S2 package artifacts include:
+
+- docs/engagement/local_ai_workstation_readiness_review_service_definition_v1.md
+- docs/engagement/local_ai_workstation_readiness_review_private_service_explanation_v1.md
+- docs/engagement/local_ai_workstation_readiness_review_private_intake_questionnaire_v1.md
+- docs/engagement/local_ai_workstation_readiness_review_private_walkthrough_checklist_v1.md
+- docs/engagement/local_ai_workstation_readiness_review_private_summary_deliverable_template_v1.md
+- docs/governance/local_ai_workstation_readiness_review_boundary_and_prohibition_statement_v1.md
+- docs/governance/local_ai_workstation_readiness_review_package_status_review_v1.md
+
+Public readiness:
+
+Not public-ready
+
+The service remains Not public-ready.
+
+Paid-use readiness:
+
+Not paid-use authorized
+
+The service remains Not paid-use authorized.
+
+Current boundaries:
+
+This service should focus on readiness and planning review for local AI tooling, private workstation use, model-running environments, AI-assisted workflows, workstation-centered experimentation, environment constraints, workflow structure, documentation gaps, human review boundaries, data and privacy questions, and decisions to make before investment or setup action.
+
+This service must not claim hardware purchasing authority, hardware sales authority, procurement authority, vendor representation, pricing guarantees, performance guarantees, guaranteed model capability, guaranteed local AI capability, cybersecurity audit claims, legal advice, medical advice, financial advice, regulated compliance advice, production deployment approval, managed IT service authority, system administration authority, remote access control, security hardening certification, or formal audit authority.
+
+S2 does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, formal audit authority, hardware purchasing, software installation, destructive system changes, data deletion, or production deployment approval.
+
+Current blockers:
+
+- no S3 package review
+- no private engagement authorization
+- no public readiness approval
+- no paid-use approval
+- no outreach authorization
+- no pricing approval
+- no quote-sharing approval
+- no public proof approval
+- no testimonial approval
+- no case-study approval
+- no hardware purchasing authorization
+- no software installation authorization
+- no destructive system change authorization
+- no data deletion authorization
+- no production deployment approval
+- no managed IT service authorization
+- no formal audit authority
+
+Next required artifacts:
+
+- later S3 package review after refinement
+- catalog alignment review
+- hardware/software/system-change boundary review, if future private use is considered
+- private review readiness model or S4 readiness template, if future private use is considered
+
+### 7. Local AI Workstation Planning Review
+
+Parent service:
+
+Local AI & Workstation Readiness Review
+
+Service family:
+
+Local AI & Workstation Readiness
+
+Status:
+
+Public-readiness candidate
+
+Current activation state:
+
+Not publicly active
+
+Public readiness:
+
+Candidate only
+
+Paid-use readiness:
+
+Not generally paid-use authorized
+
+Outreach state:
+
+Not authorized
+
+Primary client problem:
+
+The client is considering a local AI workstation and needs hardware planning, workstation class selection, and purchase-decision support before spending money.
+
+The client may need help understanding intended local AI use cases, workload class, VRAM, system RAM, storage, CPU/GPU tradeoffs, desktop versus laptop tradeoffs, prebuilt versus custom build tradeoffs, upgrade paths, budget tiers, local versus cloud or hybrid tradeoffs, and what to avoid overbuying or underbuying.
+
+Current package status:
+
+Public-readiness candidate artifacts exist.
+
+Known Local AI Workstation Planning Review public-readiness candidate artifacts include:
+
+- docs/engagement/local_ai_workstation_planning_review_public_candidate_service_definition_v1.md
+- docs/governance/local_ai_workstation_planning_review_public_readiness_candidate_review_v1.md
+- docs/engagement/local_ai_workstation_planning_review_public_service_description_draft_v1.md
+- docs/engagement/local_ai_workstation_planning_review_public_inquiry_intake_draft_v1.md
+- docs/governance/local_ai_workstation_planning_review_public_boundary_statement_v1.md
+
+Known Local AI Workstation Planning Review public-readiness preparation artifacts include:
+
+- docs/governance/local_ai_workstation_planning_review_public_readiness_preparation_checklist_v1.md
+- docs/governance/local_ai_workstation_planning_review_public_risk_review_v1.md
+- docs/engagement/local_ai_workstation_planning_review_public_page_requirements_v1.md
+- docs/governance/local_ai_workstation_planning_review_public_readiness_preparation_status_review_v1.md
+
+Public-readiness preparation does not approve publication.
+
+Public-readiness preparation does not make the service public-ready.
+
+Public-readiness preparation does not authorize public listing.
+
+Public-readiness preparation does not authorize paid use.
+
+Public-readiness preparation does not authorize pricing.
+
+Public-readiness preparation does not authorize outreach.
+
+Public-readiness preparation does not authorize hardware purchasing, hardware sales, procurement authority, installation, software setup, remote administration, managed IT service delivery, production deployment approval, cybersecurity audit claims, warranty responsibility, repair responsibility, guarantees, testimonials, case studies, public proof, proposal language, or contract language.
+
+later public-readiness approval is required before publication.
+
+Current boundaries:
+
+Local AI Workstation Planning Review is a subset candidate of Local AI & Workstation Readiness Review.
+
+The public-facing concept is hardware planning and purchase-decision support for local AI workstations.
+
+The service is not publicly active.
+
+The service is Candidate only.
+
+The service is Not generally paid-use authorized.
+
+Outreach is Not authorized.
+
+publication requires a later public-readiness approval.
+
+Public-readiness candidate does not authorize publication, public listing, public use, broad marketing, cold outreach, paid use, pricing publication, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, formal audit authority, hardware purchasing, hardware sales, procurement authority, installation, software setup, remote administration, managed IT service delivery, production deployment approval, cybersecurity audit claims, warranty responsibility, or repair responsibility.
+
+Current blockers:
+
+- no public-readiness approval
+- no publication approval
+- no public listing approval
+- no public use approval
+- no broad marketing approval
+- no cold outreach approval
+- no paid-use approval
+- no pricing publication approval
+- no quote-sharing approval
+- no proposal language approval
+- no contract language approval
+- no public proof approval
+- no testimonial approval
+- no case-study approval
+- no guarantee approval
+- no certification claim approval
+- no formal audit authority
+- no hardware purchasing authorization
+- no hardware sales authorization
+- no procurement authority
+- no installation authorization
+- no software setup authorization
+- no remote administration authorization
+- no managed IT service delivery authorization
+- no production deployment approval
+- no cybersecurity audit claims authorization
+- no warranty responsibility
+- no repair responsibility
+
+Next required artifacts:
+
+- public-readiness approval review, if publication is later considered
+- paid-use authorization review, if paid use is later considered
+- pricing review, if pricing publication is later considered
+- inquiry handling review, if public inquiry is later considered
+
+## Framework Infrastructure
+
+### Planned Website Onboarding Layer
+
+Infrastructure status:
+
+Planned — Not Implemented
+
+Operational status:
+
+Not currently operational
+
+Function:
+
+target client entry model
+
+Primary client UX:
+
+future website service page and future website onboarding / fit-check form
+
+GitHub role:
+
+transparency/reference layer, not the default onboarding interface
+
+Publication status:
+
+not authorized
+
+Live onboarding status:
+
+not authorized
+
+Intake collection status:
+
+not authorized
+
+Client submission workflow:
+
+not authorized
+
+Service activation effect:
+
+none
+
+Known Planned Website Onboarding Layer artifacts include:
+
+- docs/governance/public_website_onboarding_layer_model_v1.md
+- docs/engagement/public_website_onboarding_flow_v1.md
+- docs/governance/public_website_onboarding_boundary_statement_v1.md
+- docs/governance/public_website_onboarding_layer_status_review_v1.md
+
+Current infrastructure boundaries:
+
+The Planned Website Onboarding Layer is infrastructure, not a service.
+
+The Planned Website Onboarding Layer is Planned — Not Implemented.
+
+It is not currently operational.
+
+It defines a target client entry model only.
+
+The intended future primary client UX is a future website service page and future website onboarding / fit-check form.
+
+GitHub remains the transparency/reference layer, not the default onboarding interface.
+
+This infrastructure record does not make any service public-ready.
+
+This infrastructure record does not authorize publication.
+
+This infrastructure record does not authorize live onboarding.
+
+This infrastructure record does not authorize intake form collection.
+
+This infrastructure record does not authorize client submission workflow.
+
+This infrastructure record does not authorize paid use.
+
+This infrastructure record does not authorize pricing.
+
+This infrastructure record does not authorize proposal language.
+
+This infrastructure record does not authorize contract language.
+
+This infrastructure record does not authorize public proof, testimonials, or case studies.
+
+This infrastructure record does not authorize formal audit authority.
+
+This infrastructure record does not authorize procurement authority.
+
+This infrastructure record does not authorize installation, implementation, managed service delivery, or production deployment approval.
+
+implementation requires a later website implementation/readiness review.
+
+publication requires later service-specific public-readiness approval.
+
+## Cross-Service Blocking Conditions
+
+The following framework-level blocking conditions apply to all services unless separately resolved:
+
+- no public service catalog authorization
+- no public marketing authorization
+- no pricing authorization
+- no paid-use authorization
+- no proposal language authorization
+- no contract language authorization
+- no public proof authorization
+- no testimonial authorization
+- no guarantee authorization
+- no formal certification claim authorization
+
+## Required Framework-Level Artifacts
+
+The following framework-level artifacts should be created before broad activation:
+
+- docs/governance/service_maturity_and_activation_model_v1.md
+- docs/governance/service_package_required_structure_v1.md
+- docs/engagement/private_engagement_operating_flow_v1.md
+- docs/governance/public_readiness_review_model_v1.md
+- docs/governance/paid_use_authorization_model_v1.md
+
+## Recommended Next Step
+
+The recommended next step after this catalog is created and committed is:
+
+Create the service maturity and activation model.
+
+Proposed artifact:
+
+docs/governance/service_maturity_and_activation_model_v1.md
+
+## Summary
+
+The Professional Services Framework now has an initial service catalog.
+
+Documentation System Audit remains the most developed service.
+
+Documentation System Audit remains S3 — Private Package Draft.
+
+Documentation System Audit is now catalog-aligned to the Limited Private Offer activation state.
+
+Documentation System Audit private inquiry packet references are now recorded.
+
+The private inquiry packet may only be used for controlled private inquiry handling.
+
+fit check is required before any limited private offer response.
+
+blocked or deferred fit checks must not proceed to offer discussion.
+
+unclear authority blocks or defers the engagement.
+
+The service remains Not public-ready.
+
+The service remains Not generally paid-use authorized.
+
+The outreach state is Limited private inquiry only.
+
+Limited Private Offer does not authorize public listing, public use, general activation, broad marketing, cold outreach, public pricing, public quote sharing, public proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, formal audit authority, destructive system changes, file deletion, file movement, file renaming, file archiving, implementation work, or managed service delivery.
+
+AI Workflow & Use-Case Review is now catalog-aligned to S2 — Internally Structured.
+
+This S2 maturity alignment does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, or formal audit authority.
+
+The service remains not public-ready and not paid-use authorized.
+
+Governance & Boundary Review is now catalog-aligned to S2 — Internally Structured.
+
+This S2 maturity alignment does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, or formal audit authority.
+
+The service remains not public-ready and not paid-use authorized.
+
+AI Project Structure Review is now catalog-aligned to S2 — Internally Structured.
+
+This S2 maturity alignment does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, or formal audit authority.
+
+The service remains not public-ready and not paid-use authorized.
+
+Knowledge System Cleanup & Architecture Review is now catalog-aligned to S2 — Internally Structured.
+
+This S2 maturity alignment does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, formal audit authority, destructive cleanup actions, file deletion, file movement, file renaming, or file archiving.
+
+The service remains not public-ready and not paid-use authorized.
+
+Local AI & Workstation Readiness Review is now cataloged as S2 — Internally Structured.
+
+This S2 maturity alignment does not authorize public use, paid use, private engagement delivery, outreach, pricing, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, formal audit authority, hardware purchasing, software installation, destructive system changes, data deletion, or production deployment approval.
+
+The service remains Not generally active, Not public-ready, Not paid-use authorized, and Not authorized for outreach.
+
+Local AI Workstation Planning Review is now cataloged as a Public-readiness candidate subset of Local AI & Workstation Readiness Review.
+
+Local AI Workstation Planning Review is Not publicly active.
+
+Local AI Workstation Planning Review is Candidate only.
+
+Local AI Workstation Planning Review is Not generally paid-use authorized.
+
+Local AI Workstation Planning Review outreach is Not authorized.
+
+Local AI Workstation Planning Review public-readiness preparation artifacts are now recorded.
+
+Public-readiness preparation does not approve publication.
+
+Public-readiness preparation does not make the service public-ready.
+
+Public-readiness preparation does not authorize public listing, paid use, pricing, outreach, hardware purchasing, hardware sales, procurement authority, installation, software setup, remote administration, managed IT service delivery, production deployment approval, cybersecurity audit claims, warranty responsibility, repair responsibility, guarantees, testimonials, case studies, public proof, proposal language, or contract language.
+
+later public-readiness approval is required before publication.
+
+publication requires a later public-readiness approval.
+
+The public-readiness candidate alignment does not authorize publication, public listing, public use, broad marketing, cold outreach, paid use, pricing publication, quote sharing, proposal language, contract language, public proof, testimonials, case studies, guarantees, certification claims, formal audit authority, hardware purchasing, hardware sales, procurement authority, installation, software setup, remote administration, managed IT service delivery, production deployment approval, cybersecurity audit claims, warranty responsibility, or repair responsibility.
+
+Planned Website Onboarding Layer is now recorded as framework infrastructure.
+
+Planned Website Onboarding Layer is Planned — Not Implemented.
+
+Planned Website Onboarding Layer is not currently operational.
+
+It is a target client entry model, not a service.
+
+The intended future client UX is a future website service page and future website onboarding / fit-check form.
+
+GitHub remains the transparency/reference layer, not the default onboarding interface.
+
+service states remain unchanged by this infrastructure record.
+
+This infrastructure record does not authorize publication, live onboarding, intake form collection, client submission workflow, paid use, pricing, proposal language, contract language, public proof, testimonials, case studies, formal audit authority, procurement authority, installation, implementation, managed service delivery, or production deployment approval.
+
+implementation requires a later website implementation/readiness review.
+
+publication requires later service-specific public-readiness approval.
+
+The broader framework should proceed through service cataloging, maturity modeling, package standards, and additional service package development.
+
+No service is public-ready by default.
+
+No service is paid-use authorized by default.
+
+No broad outreach, cold outreach, or outreach outside explicitly approved private inquiry boundaries is authorized by this catalog.
