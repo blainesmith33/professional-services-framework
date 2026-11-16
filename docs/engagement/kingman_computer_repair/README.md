@@ -4,7 +4,8 @@ This collection contains private working and presentation documents prepared for
 
 ## Documents
 
-1. [Practical AI for Computer Repair Businesses — Understanding RAG and LoRA](01_practical_ai_rag_and_lora.md)
+1. [Practical AI for Computer Repair Businesses — Understanding RAG and LoRA](01_practical_ai_rag_and_lora.md) · [PDF](pdf/01_practical_ai_rag_and_lora.pdf)
+2. [The Engineering Corpus — A Source-Grounded Technical Knowledge Foundation](02_engineering_corpus.md) · [PDF](pdf/02_engineering_corpus.pdf)
 
 ## Document status and boundaries
 
