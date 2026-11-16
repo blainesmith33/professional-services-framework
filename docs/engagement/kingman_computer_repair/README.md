@@ -8,6 +8,7 @@ This collection contains private working and presentation documents prepared for
 2. [The Engineering Corpus — A Source-Grounded Technical Knowledge Foundation](02_engineering_corpus.md) · [PDF](pdf/02_engineering_corpus.pdf)
 3. [Personal Engineering Intelligence System — Governed Engineering Work](03_personal_engineering_intelligence_system.md) · [PDF](pdf/03_personal_engineering_intelligence_system.pdf)
 4. [AI Computer Diagnostician — Intelligent Diagnostics and Controlled Remediation](04_ai_computer_diagnostician_and_controlled_remediation.md) · [PDF](pdf/04_ai_computer_diagnostician_and_controlled_remediation.pdf)
+5. [How the Systems Work Together — A Governed Architecture](05_how_the_systems_work_together.md) · [PDF](pdf/05_how_the_systems_work_together.pdf)
 
 ## Document status and boundaries
 
