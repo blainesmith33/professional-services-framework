@@ -1,0 +1,1803 @@
+{
+  "__paginatedConversationPage": {
+    "blockedUrls": [],
+    "cursor": "269b49f2-d17c-436e-80af-963e86334925",
+    "messagesLeafToRoot": [
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "You’re right. We do **not** need to restart Catalog v22 right now. The immediate task is a **new-chat hand-off** that explains the actual state and what remains before the service is ready for LinkedIn.\n\nUse this in the next chat.\n\n```text id=\"ub9a3m\"\nHAND-OFF — Professional Services Framework / blAIne Local AI Workstation Service\n\nRepo:\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nCurrent branch:\nmain\n\nFinal verified state before hand-off:\n- Working tree clean\n- Local HEAD matches remote origin/main\n- Remote main:\n  ba1a17b7d043eac85f566b1da6f60c4ee7cef17e\n\nLatest confirmed commit:\nba1a17b Record Local AI Workstation role-fit build-class profiles\n\nImportant correction:\nCatalog v22 alignment has NOT been created yet.\nThe previous attempt to start v22 was interrupted before file creation.\nA repo check confirmed:\n- repo clean\n- no v22 files exist\n- latest HEAD remains ba1a17b\n- no files were created or modified by the aborted v22 attempt\n\nWhat we accomplished in this workstream:\n\n1. Local AI Workstation Planning Review was moved through public-readiness preparation.\nThe Planning Review service became:\n- PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n\nThis means it can be publicly described and can handle limited fit-check / boundary-screening inquiries.\n\n2. We clarified that the user’s real business direction is broader than a planning review.\nThe user wants to offer blAIne-designed local AI workstations / compute nodes.\nThese are not generic workstation tiers.\nThey are blAIne products.\n\n3. We split the Local AI Workstation area into two separate tracks.\n\nTrack 1: Local AI Workstation Planning Review\n- Existing active track\n- Publication-active with boundary conditions\n- Limited-public-inquiry-active with boundary conditions\n- Limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Can help determine fit, use case, workstation class, constraints, class comparison, and whether a compute-node path may make sense\n\nTrack 2: Local AI Workstation Build Offering\n- Separate candidate track\n- Formal classes recorded\n- Role-fit profiles recorded\n- Not yet authorized\n- Not public-ready\n- Not publication-active\n- Not inquiry-active\n- Not delivery-authorized\n- Not paid-use authorized\n- Not pricing-authorized\n\n4. We formally recorded the blAIne build-class lineup.\n\nFormal blAIne build classes:\n- micro blAIne: single RTX 3090\n- mini blAIne: dual RTX 3090\n- prime blAIne: single RTX 4090\n- pro blAIne: dual RTX 4090\n- core blAIne: single RTX 5090\n- blAIne: dual RTX 5090\n\nProduct-line framing:\n- These are blAIne-designed local AI compute nodes/workstations.\n- They are not generic workstation tiers.\n- They are blAIne products.\n- Each class is designed around a different role, workload profile, and compute class.\n- The line must not be framed as good / better / best.\n- It must be framed as role-fit compute nodes.\n\n5. We recorded the original internal design roles.\n\nOriginal internal roles:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\n6. We recorded the owner-approved role-fit map.\n\nRole-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\n7. We recorded the product-line paths.\n\nProduct-line paths:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\n8. We recorded the six core identities.\n\nCore identities:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nLatest committed role-fit artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nLatest catalog currently committed:\n- docs/services/professional_services_catalog_v21.md\n- docs/governance/professional_services_catalog_v21_alignment_review_v1.md\n\nImportant:\nCatalog v21 does NOT yet include the role-fit profile batch.\nThe role-fit profile batch was committed after v21.\nTherefore the next repository step is Catalog v22 alignment.\n\nCurrent authorization boundaries that must remain preserved:\n- Do not authorize the Build Offering.\n- Do not authorize delivery.\n- Do not authorize paid use.\n- Do not authorize pricing.\n- Do not authorize booking.\n- Do not authorize quotes.\n- Do not authorize proposals.\n- Do not authorize contracts.\n- Do not authorize hardware procurement.\n- Do not authorize hardware purchasing.\n- Do not authorize hardware sales.\n- Do not authorize installation.\n- Do not authorize software setup.\n- Do not authorize remote administration.\n- Do not authorize managed IT.\n- Do not authorize warranty responsibility.\n- Do not authorize repair responsibility.\n- Do not authorize guarantees.\n- Do not authorize public proof.\n- Do not authorize testimonials.\n- Do not authorize case studies.\n- Do not authorize production deployment approval.\n- Do not create pricing.\n- Do not create sales copy.\n- Do not create purchase language.\n- Do not create quote language.\n- Do not create proposal language.\n- Do not create contract language.\n- Do not create warranty language.\n- Do not create procurement terms.\n- Do not create installation/setup/managed IT terms.\n\nWhat still needs to be done before this is ready for LinkedIn:\n\nPhase 1 — Catalog alignment\n1. Create Catalog v22 alignment.\nPurpose:\nRecord the role-fit profile batch in the professional services catalog.\nThis is the immediate next repo step.\n\nFiles to create:\n- docs/services/professional_services_catalog_v22.md\n- docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\nDo not commit/push until reviewed.\n\nPhase 2 — Define workload assumptions before parts\n2. Create class-specific workload assumptions.\nPurpose:\nDefine what each blAIne class is intended to support before selecting parts.\n\nNeeded for each class:\n- intended workload profile\n- expected local AI use cases\n- GPU/VRAM assumptions\n- RAM assumptions\n- storage assumptions\n- CPU assumptions\n- thermal/power assumptions\n- noise/space assumptions\n- single-GPU vs dual-GPU assumptions\n- what it should not be represented as capable of\n- what still needs validation\n\nLikely artifact:\n- docs/governance/local_ai_workstation_build_class_workload_assumptions_review_v1.md\n- docs/engagement/local_ai_workstation_blAIne_build_class_workload_assumptions_v1.md\n- docs/governance/local_ai_workstation_workload_assumption_claim_boundary_v1.md\n\nPhase 3 — Hardware architecture requirements\n3. Define hardware architecture requirements before exact parts.\nPurpose:\nCreate defensible requirements from the workload assumptions.\n\nNeeded:\n- GPU layout expectations\n- CPU class requirements\n- motherboard / PCIe lane requirements\n- RAM floor and recommended RAM\n- NVMe/storage architecture\n- PSU requirements\n- cooling / airflow requirements\n- case/enclosure constraints\n- noise/power/thermal limits\n- expansion requirements\n- Linux/container/local-AI runtime assumptions\n- validation boundary\n\nThis still should not be public sales copy.\n\nPhase 4 — Parts manifests\n4. Define parts for each system.\nThis should come only after workload assumptions and hardware architecture requirements.\n\nNeeded for each class:\n- GPU\n- CPU\n- motherboard\n- RAM\n- NVMe/storage\n- PSU\n- cooling\n- case\n- networking\n- optional accessories\n- substitute/acceptable alternatives\n- unavailable/retired parts handling\n- validation notes\n- supply-risk notes\n\nImportant:\nParts manifests still do not authorize procurement, purchasing, sales, installation, setup, warranty, or delivery.\n\nPhase 5 — Build validation boundary\n5. Define how builds are validated.\nPurpose:\nSay what “validated” means without making guarantees.\n\nNeeded:\n- hardware POST / boot checks\n- GPU detection\n- driver detection\n- memory/storage detection\n- thermal sanity checks\n- basic workload sanity checks\n- what is not guaranteed\n- what is not production certification\n- what remains client responsibility\n\nPhase 6 — Build Offering composition model\n6. Define what the Build Offering actually includes and excludes.\nPurpose:\nConvert the build classes into a service model.\n\nNeeded:\n- what the client receives\n- what the owner does\n- what the owner does not do\n- client responsibilities\n- handoff boundary\n- parts responsibility\n- procurement model\n- delivery boundary\n- setup/software boundary\n- warranty/repair boundary\n- support boundary\n- refusal / deferral / rescope conditions\n\nPhase 7 — LinkedIn readiness\n7. Create LinkedIn-ready service copy only after the above boundaries are defined.\n\nNeeded:\n- LinkedIn service description\n- short post announcing the service\n- DM / inquiry response language\n- fit-check language\n- what is currently available\n- what is not being offered\n- boundary-safe wording around builds\n- no pricing unless separately authorized\n- no quote/proposal/contract language unless separately authorized\n\nPhase 8 — Authorization decisions\n8. Separate authorization reviews must happen later.\n\nPotential future authorization batches:\n- Build Offering public-readiness review\n- Build Offering limited inquiry activation\n- Build Offering delivery-readiness review\n- Paid-use authorization review\n- Pricing authorization review\n- Quote/proposal/contract boundary review\n- Outreach authorization review\n- Website intake/onboarding review, if needed\n\nImmediate next step in the next chat:\nStart with Catalog v22 alignment.\n\nSuggested opening message for next chat:\n“We are continuing the professional-services-framework hand-off. Repo is /run/media/deck/932/blAIne/professional-services-framework/. Latest confirmed remote main is ba1a17b7d043eac85f566b1da6f60c4ee7cef17e. Working tree was clean. We need to create Catalog v22 alignment to record the committed role-fit profile batch. Do not authorize the Build Offering, pricing, delivery, procurement, or sales.”\n\nSuggested Codex prompt for next chat:\n\nCreate the next coherent batch: Catalog v22 alignment.\n\nDo this as a batch, not one file at a time.\n\nCreate:\n1. docs/services/professional_services_catalog_v22.md\n2. docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\nBase v22 on:\n- docs/services/professional_services_catalog_v21.md\n\nRecord the newly committed role-fit profile artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nPurpose:\nAlign the professional services catalog with the owner-approved role-fit interpretation of the formal blAIne local AI workstation build classes.\n\nRequired catalog update:\nRecord the governing sentence:\nThe blAIne workstation line is a family of role-fit local AI compute nodes, designed around different workload positions: backend support, main inference, premium single-GPU development, high-performance dual-GPU work, high-end command use, and flagship orchestration.\n\nRecord that the product line must not be framed as good / better / best.\nRecord that the product line must be framed as role-fit compute nodes.\n\nRecord the role-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nRecord original internal design roles:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\nRecord product-line paths:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\nRecord core identities:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nRequired caution:\nRole-fit use cases are planning hypotheses and product-line positioning.\nThey are not benchmark claims.\nThey are not guaranteed capability claims.\nThey are not guaranteed model support claims.\nThey are not production suitability claims.\nThey are not client outcome claims.\nThey are not public proof claims.\nThey are not sales offers.\nThey are not delivery authorization.\nThey are not paid-use or pricing authorization.\n\nPreserve:\n- Local AI Workstation Planning Review remains PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Planning Review remains LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Planning Review remains limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Local AI Workstation Build Offering remains a separate candidate track\n- Local AI Workstation Build Offering is not yet authorized\n- Formal build classes are recorded\n- Role-fit profiles are recorded\n- Build Offering remains unauthorized\n- Paid use remains unauthorized\n- Pricing remains unauthorized\n- Booking remains unauthorized\n- Quotes remain unauthorized\n- Proposals remain unauthorized\n- Contracts remain unauthorized\n- Broad outreach remains unauthorized\n- Cold outreach remains unauthorized\n- LinkedIn outreach remains unauthorized\n- Website onboarding remains unauthorized\n- Website intake remains unauthorized\n- Website implementation remains unauthorized\n- Hardware procurement, hardware purchasing, hardware sales, installation, software setup, remote administration, managed IT, guarantees, public proof, testimonials, case studies, warranty responsibility, repair responsibility, and production deployment approval remain unauthorized unless separately reviewed and authorized\n\nImportant:\nDo not authorize the Build Offering.\nDo not authorize delivery.\nDo not authorize paid use.\nDo not authorize pricing.\nDo not authorize booking.\nDo not authorize quotes.\nDo not authorize proposals.\nDo not authorize contracts.\nDo not authorize hardware procurement.\nDo not authorize hardware purchasing.\nDo not authorize hardware sales.\nDo not authorize installation.\nDo not authorize software setup.\nDo not authorize remote administration.\nDo not authorize managed IT.\nDo not authorize warranty responsibility.\nDo not authorize repair responsibility.\nDo not authorize guarantees.\nDo not authorize public proof.\nDo not authorize testimonials.\nDo not authorize case studies.\nDo not authorize production deployment approval.\nDo not create pricing.\nDo not create sales copy.\nDo not create purchase language.\nDo not create quote language.\nDo not create proposal language.\nDo not create contract language.\nDo not create warranty language.\nDo not create procurement terms.\nDo not create installation/setup/managed IT terms.\nDo not commit or push.\n\nThe v22 alignment review must state:\n- this is catalog alignment only\n- it records the role-fit build-class profile batch\n- it does not authorize the Build Offering\n- it does not change the Planning Review’s current authorization state\n- it preserves all non-authorization boundaries\n\nAt the end, run one compact verification showing:\n- both v22 files exist\n- v22 references all four role-fit profile artifacts\n- v22 records the governing sentence\n- v22 records the good/better/best rejection\n- v22 records the role-fit map\n- v22 records the product-line paths\n- v22 records all six core identities\n- v22 states role-fit use cases are not guaranteed capability claims\n- v22 states the Build Offering is not authorized\n- v22 preserves current non-authorization boundaries\n- alignment review says catalog-only and non-authorizing\n- git status shows only the two new v22 batch files uncommitted\n```\n\nThat hand-off is sufficient to start the next chat without losing state."
+          ]
+        },
+        "create_time": 1783441235.814823,
+        "end_turn": true,
+        "id": "48ac054b-d10f-4be6-83b3-301d7dc0b694",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "ay6ozb",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "2ac1c165-d83a-4efe-8bf8-697dbb4b47fc",
+          "request_id": "0aa2b897-e79f-4fee-b4e3-eee24f84765b",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b",
+          "working_turn_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441272.329671,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a second",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783441237.928746,
+        "end_turn": false,
+        "id": "2ac1c165-d83a-4efe-8bf8-697dbb4b47fc",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 0,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "b5d27d4c-f51b-47d6-bf98-ebe349bda0b6",
+          "reasoning_end_time": 1783441237.853473,
+          "reasoning_start_time": 1783441236.9046783,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "0aa2b897-e79f-4fee-b4e3-eee24f84765b",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b",
+          "working_turn_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "c8162069-65be-4406-8b2a-c4b317eb6dc4",
+          "thoughts": []
+        },
+        "create_time": 1783441237.626593,
+        "end_turn": false,
+        "id": "b5d27d4c-f51b-47d6-bf98-ebe349bda0b6",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "c8162069-65be-4406-8b2a-c4b317eb6dc4",
+          "reasoning_start_time": 1783441236.9046783,
+          "reasoning_status": "is_reasoning",
+          "request_id": "0aa2b897-e79f-4fee-b4e3-eee24f84765b",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b",
+          "working_turn_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "we're supposed to do a hand-off and state what we HAVE done, and what still needs to be done to make this service ready for linkedin"
+          ]
+        },
+        "create_time": 1783441234.293,
+        "end_turn": null,
+        "id": "4900c67d-091f-4c57-af6b-abb52b1216cf",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "0aa2b897-e79f-4fee-b4e3-eee24f84765b",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b",
+          "working_turn_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441272.327077,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Good. Repo is clean and no v22 files exist, so the interruption did not damage anything.\n\nNow restart the **Catalog v22 alignment** batch from a clean state.\n\nTell Codex:\n\n```text id=\"yqsv29\"\nCreate the next coherent batch: Catalog v22 alignment.\n\nDo this as a batch, not one file at a time.\n\nCreate:\n1. docs/services/professional_services_catalog_v22.md\n2. docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\nBase v22 on:\n- docs/services/professional_services_catalog_v21.md\n\nRecord the newly committed role-fit profile artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nPurpose:\nAlign the professional services catalog with the owner-approved role-fit interpretation of the formal blAIne local AI workstation build classes.\n\nRequired catalog update:\nRecord the governing sentence:\nThe blAIne workstation line is a family of role-fit local AI compute nodes, designed around different workload positions: backend support, main inference, premium single-GPU development, high-performance dual-GPU work, high-end command use, and flagship orchestration.\n\nRecord that the product line must not be framed as good / better / best.\nRecord that the product line must be framed as role-fit compute nodes.\n\nRecord the role-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nRecord original internal design roles:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\nRecord product-line paths:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\nRecord core identities:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nRequired caution:\nRole-fit use cases are planning hypotheses and product-line positioning.\nThey are not benchmark claims.\nThey are not guaranteed capability claims.\nThey are not guaranteed model support claims.\nThey are not production suitability claims.\nThey are not client outcome claims.\nThey are not public proof claims.\nThey are not sales offers.\nThey are not delivery authorization.\nThey are not paid-use or pricing authorization.\n\nPreserve:\n- Local AI Workstation Planning Review remains PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Planning Review remains LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Planning Review remains limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Local AI Workstation Build Offering remains a separate candidate track\n- Local AI Workstation Build Offering is not yet authorized\n- Formal build classes are recorded\n- Role-fit profiles are recorded\n- Build Offering remains unauthorized\n- Paid use remains unauthorized\n- Pricing remains unauthorized\n- Booking remains unauthorized\n- Quotes remain unauthorized\n- Proposals remain unauthorized\n- Contracts remain unauthorized\n- Broad outreach remains unauthorized\n- Cold outreach remains unauthorized\n- LinkedIn outreach remains unauthorized\n- Website onboarding remains unauthorized\n- Website intake remains unauthorized\n- Website implementation remains unauthorized\n- Hardware procurement, hardware purchasing, hardware sales, installation, software setup, remote administration, managed IT, guarantees, public proof, testimonials, case studies, warranty responsibility, repair responsibility, and production deployment approval remain unauthorized unless separately reviewed and authorized\n\nImportant:\nDo not authorize the Build Offering.\nDo not authorize delivery.\nDo not authorize paid use.\nDo not authorize pricing.\nDo not authorize booking.\nDo not authorize quotes.\nDo not authorize proposals.\nDo not authorize contracts.\nDo not authorize hardware procurement.\nDo not authorize hardware purchasing.\nDo not authorize hardware sales.\nDo not authorize installation.\nDo not authorize software setup.\nDo not authorize remote administration.\nDo not authorize managed IT.\nDo not authorize warranty responsibility.\nDo not authorize repair responsibility.\nDo not authorize guarantees.\nDo not authorize public proof.\nDo not authorize testimonials.\nDo not authorize case studies.\nDo not authorize production deployment approval.\nDo not create pricing.\nDo not create sales copy.\nDo not create purchase language.\nDo not create quote language.\nDo not create proposal language.\nDo not create contract language.\nDo not create warranty language.\nDo not create procurement terms.\nDo not create installation/setup/managed IT terms.\nDo not commit or push.\n\nThe v22 alignment review must state:\n- this is catalog alignment only\n- it records the role-fit build-class profile batch\n- it does not authorize the Build Offering\n- it does not change the Planning Review’s current authorization state\n- it preserves all non-authorization boundaries\n\nAt the end, run one compact verification showing:\n- both v22 files exist\n- v22 references all four role-fit profile artifacts\n- v22 records the governing sentence\n- v22 records the good/better/best rejection\n- v22 records the role-fit map\n- v22 records the product-line paths\n- v22 records all six core identities\n- v22 states role-fit use cases are not guaranteed capability claims\n- v22 states the Build Offering is not authorized\n- v22 preserves current non-authorization boundaries\n- alignment review says catalog-only and non-authorizing\n- git status shows only the two new v22 batch files uncommitted\n```\n\nIgnore the stray `/review` text. It was just pasted into Codex accidentally; it is not part of the repository workflow."
+          ]
+        },
+        "create_time": 1783441171.102088,
+        "end_turn": true,
+        "id": "ed011e21-7807-4499-b217-4dc724974fc5",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "r1bc9a",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "9bc7c896-37a7-4d25-8298-64f499b538b1",
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441185.387594,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a few seconds",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783441174.824722,
+        "end_turn": false,
+        "id": "9bc7c896-37a7-4d25-8298-64f499b538b1",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 3,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "7ad5fd39-2bf1-4829-8f71-929d9d9465c9",
+          "reasoning_end_time": 1783441174.7580109,
+          "reasoning_start_time": 1783441171.1581368,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "ddc7f9ca-acf8-4c6f-8c05-5786c2448868",
+          "thoughts": []
+        },
+        "create_time": 1783441173.935201,
+        "end_turn": false,
+        "id": "7ad5fd39-2bf1-4829-8f71-929d9d9465c9",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "ddc7f9ca-acf8-4c6f-8c05-5786c2448868",
+          "reasoning_start_time": 1783441171.1581368,
+          "reasoning_status": "is_reasoning",
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repo_summary": null,
+          "repository": null,
+          "structured_context": null
+        },
+        "create_time": 1783441171.1195147,
+        "end_turn": null,
+        "id": "b86f8c71-f9a4-4ca3-bd5f-24e23ae847d0",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "3a98f196-e03c-45a4-ade2-bfe285e23cca",
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "search_result_groups": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll check the repo state after the interruption. I had only read files before the abort, so I expect no v22 files unless something else created them.\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ printf '\\n== Status after accidental interruption ==\\n'\n  │ … +7 lines\n  └\n    == Status after accidental interruption ==\n    … +8 lines (ctrl + t to view transcript)\n    37d18bd Align catalog with Local AI Workstation build offering scope clarification\n    e15db20 Record Local AI Workstation build offering scope clarification\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Repo is clean after the interruption.\n\n  No v22 files exist yet:\n\n  docs/services/professional_services_catalog_v22.md\n  docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\n  were not found.\n\n  Recent HEAD is still:\n\n  ba1a17b Record Local AI Workstation role-fit build-class profiles\n\n  No files were created or modified before the abort.\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n \n \n› Run /review on my current changes\n \n  gpt-5.5 xhigh · ~"
+          ]
+        },
+        "create_time": 1783441169.451,
+        "end_turn": null,
+        "id": "3a98f196-e03c-45a4-ade2-bfe285e23cca",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441185.386508,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "No harm done. Codex interpreted it as a review-style interruption, not a repo mutation.\n\nAt this point, do **not** continue from that half-started Codex run blindly. First check whether it created any files or left anything dirty.\n\nTell Codex:\n\n```bash id=\"vvfbq8\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nprintf '\\n== Status after accidental interruption ==\\n'\ngit status --short --branch\n\nprintf '\\n== Check for v22 files ==\\n'\nls -1 docs/services/professional_services_catalog_v22.md docs/governance/professional_services_catalog_v22_alignment_review_v1.md 2>/dev/null || true\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 5\n```\n\nThen:\n\n```text id=\"ewh67h\"\nIf status is clean and no v22 files exist:\n- restart the Catalog v22 creation batch normally.\n\nIf v22 files exist and are untracked:\n- inspect them before continuing.\n\nIf files are modified unexpectedly:\n- stop and review before doing anything else.\n```\n\nSince Codex was only reading files before the interruption, odds are the repo is still clean."
+          ]
+        },
+        "create_time": 1783441044.476163,
+        "end_turn": true,
+        "id": "cb905d4b-cb37-4054-afe9-05a642313b87",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "71u1ix",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "tkzlz3",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "b84b10b6-a3ad-412a-a3c3-3fbfafe68613",
+          "request_id": "482be27b-8f16-485f-87be-990417a5e5ac",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "2219e315-366f-4575-b8dd-87cf6336d496",
+          "working_turn_id": "2219e315-366f-4575-b8dd-87cf6336d496"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441086.43791,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll treat this as the next batch request and create the two v22 files without committing or pushing. First I’m reading v21 and the role-fit/governance\n  files so the catalog update follows the existing document shape instead of inventing a new one.\n\n• Running pwd\n  │ git status --short --branch\n  │ git log --oneline --decorate -n 5\n\n✔ You approved codex to run pwd ... this time\n\n• Ran pwd\n  │ git status --short --branch\n  │ git log --oneline --decorate -n 5\n  └ /run/media/deck/932/blAIne/professional-services-framework\n    ## main\n    … +3 lines (ctrl + t to view transcript)\n    37d18bd Align catalog with Local AI Workstation build offering scope clarification\n    e15db20 Record Local AI Workstation build offering scope clarification\n\n✔ You approved codex to run sed -n '1,340p' docs/governance/local_ai_workstation_role_fit_build_class_pro... this time\n\n✔ You approved codex to run sed -n '1,260p' docs/governance/professional_services_catalog_v21_alignment_r... this time\n\n✔ You approved codex to run sed -n '1,260p' docs/services/professional_services_catalog_v21.md this time\n\n• Explored\n  └ Read professional_services_catalog_v21.md, professional_services_catalog_v21_alignment_review_v1.md,\n         local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The v21 review has a clear pattern: catalog alignment only, triggering artifacts, decision, recorded facts, preserved states, non-authorization\n  boundaries, later review. I’m locating the Local AI Workstation section in v21 now so v22 can be a narrow catalog version bump plus the new role-fit\n  content.\n\n• Exploring\n  └ Search Local AI Workstation|Build Offering|formal build|role-fit|role fit|Current Remote Checkpoint in professional_services_catalog_v21.md\n\n• Running wc -l docs/services/professional_services_catalog_v21.md docs/governance/professional_services_catalog_v21_alignment_review_v1.md docs/governance/\n  │ local_ai_workstation_role_fit_build_class_profiles_review_v1.md docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n  │ docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\n✔ You approved codex to run rg -n \"Local AI Workstation|Build Offering|formal build|role-fit|role fit|Cur... this time\n\n• Explored\n  └ Search Local AI Workstation|Build Offering|formal build|role-fit|role fit|Current Remote Checkpoint in professional_services_catalog_v21.md\n\n✔ You approved codex to run sed -n '1,260p' docs/governance/local_ai_workstation_role_fit_claim_boundary_... this time\n\n✔ You approved codex to run sed -n '260,620p' docs/services/professional_services_catalog_v21.md this time\n\n✔ You approved codex to run wc -l docs/services/professional_services_catalog_v21.md docs/governance/prof... this time\n\n• Explored\n  └ Read professional_services_catalog_v21.md, local_ai_workstation_role_fit_claim_boundary_v1.md\n\n• Ran wc -l docs/services/professional_services_catalog_v21.md docs/governance/professional_services_catalog_v21_alignment_review_v1.md docs/governance/\n  │ local_ai_workstation_role_fit_build_class_profiles_review_v1.md docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md docs/\n  │ governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n  └   1896 docs/services/professional_services_catalog_v21.md\n       235 docs/governance/professional_services_catalog_v21_alignment_review_v1.md\n    … +2 lines (ctrl + t to view transcript)\n       264 docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n      3005 total\n\n✔ You approved codex to run sed -n '760,1510p' docs/services/professional_services_catalog_v21.md this time\n\n✔ You approved codex to run sed -n '1,240p' docs/engagement/local_ai_workstation_blAIne_role_fit_build_cl... this time\n\n✔ You approved codex to run sed -n '1,220p' docs/governance/local_ai_workstation_role_fit_build_class_pro... this time\n\n✔ You approved codex to run sed -n '1660,1896p' docs/services/professional_services_catalog_v21.md this time\n\n• Explored\n  └ Read professional_services_catalog_v21.md, local_ai_workstation_role_fit_build_class_profiles_review_v1.md,\n         local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n\n■ Conversation interrupted - tell the model what to do differently. Something went wrong? Hit `/feedback` to report the issue.\n \n \n› Run /review on my current changes\n \n  gpt-5.5 xhigh · ~\n\n\noops. I pasted that into codex, lol"
+          ]
+        },
+        "create_time": 1783441042.941,
+        "end_turn": null,
+        "id": "b84b10b6-a3ad-412a-a3c3-3fbfafe68613",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "482be27b-8f16-485f-87be-990417a5e5ac",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "2219e315-366f-4575-b8dd-87cf6336d496",
+          "working_turn_id": "2219e315-366f-4575-b8dd-87cf6336d496"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441051.391492,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Below is the hand-off for the next chat.\n\n```text id=\"dgd0cj\"\nHAND-OFF — Professional Services Framework / Local AI Workstation Build Offering\n\nRepo:\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nCurrent branch:\nmain\n\nFinal verified state:\n- Working tree clean\n- Local HEAD matches remote origin/main\n- Remote main:\n  ba1a17b7d043eac85f566b1da6f60c4ee7cef17e\n\nLatest commit:\nba1a17b Record Local AI Workstation role-fit build-class profiles\n\nContext:\nWe are building out the user's professional-services framework. The current active area is Local AI Workstation / blAIne local AI compute-node services.\n\nThe user’s actual business intent became clearer during this session:\n- The user does not only want to offer a planning review.\n- The user wants to offer blAIne-designed local AI workstations / compute nodes.\n- These are not generic workstation tiers.\n- They are blAIne products.\n- The Build Offering is now a separate candidate track, distinct from the Planning Review.\n\nCurrent service tracks:\n\n1. Local AI Workstation Planning Review\n- Existing service track\n- PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Can support fit, use case, workstation class, constraints, class comparison, and whether a compute-node path may make sense\n- Does not authorize hardware sales, procurement, build delivery, installation, setup, warranty, repair, managed IT, or production deployment\n\n2. Local AI Workstation Build Offering\n- Separate candidate track\n- Formal build classes recorded\n- Role-fit profiles recorded\n- Not yet authorized\n- Not public-ready\n- Not publication-active\n- Not inquiry-active\n- Not delivery-authorized\n- Not paid-use authorized\n- Not pricing-authorized\n- Not procurement-authorized\n- Not hardware-sales-authorized\n- Not installation-authorized\n- Not setup-authorized\n- Not warranty-authorized\n- Not repair-authorized\n- Not managed-IT-authorized\n- Not production-deployment-authorized\n\nFormal blAIne build classes recorded:\n- micro blAIne: single RTX 3090\n- mini blAIne: dual RTX 3090\n- prime blAIne: single RTX 4090\n- pro blAIne: dual RTX 4090\n- core blAIne: single RTX 5090\n- blAIne: dual RTX 5090\n\nProduct-line framing recorded:\n- These are blAIne-designed local AI compute nodes/workstations.\n- They are not generic workstation tiers.\n- They are blAIne products.\n- Each class is designed around a different role, workload profile, and compute class.\n- The line must not be framed as good / better / best.\n- It must be framed as role-fit compute nodes.\n\nOriginal internal roles recorded:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\nRole-fit map recorded:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nProduct-line paths recorded:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\nCore identities recorded:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nLatest committed artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nLatest catalog:\n- docs/services/professional_services_catalog_v21.md\n- docs/governance/professional_services_catalog_v21_alignment_review_v1.md\n\nImportant: Catalog v21 does NOT yet include the role-fit profile batch.\nThe role-fit batch was committed after v21. Therefore, the next governance step should be Catalog v22 alignment.\n\nCurrent non-authorization boundaries to preserve:\n- Do not authorize the Build Offering.\n- Do not authorize delivery.\n- Do not authorize paid use.\n- Do not authorize pricing.\n- Do not authorize booking.\n- Do not authorize quotes.\n- Do not authorize proposals.\n- Do not authorize contracts.\n- Do not authorize hardware procurement.\n- Do not authorize hardware purchasing.\n- Do not authorize hardware sales.\n- Do not authorize installation.\n- Do not authorize software setup.\n- Do not authorize remote administration.\n- Do not authorize managed IT.\n- Do not authorize warranty responsibility.\n- Do not authorize repair responsibility.\n- Do not authorize guarantees.\n- Do not authorize public proof.\n- Do not authorize testimonials.\n- Do not authorize case studies.\n- Do not authorize production deployment approval.\n- Do not create pricing, sales copy, purchase language, quote language, proposal language, contract language, warranty language, procurement terms, installation/setup/managed IT terms.\n\nStrategic sequencing discussed:\nParts should be defined after role-fit profiles, but not immediately before workload assumptions.\nThe correct sequence is:\n1. Formal build-class lineup — done\n2. Role-fit use-case profiles — done\n3. Catalog v22 alignment — next\n4. Class-specific workload assumptions\n5. Hardware architecture requirements\n6. Parts manifests\n7. Build validation boundary\n8. Build Offering composition model\n9. Build Offering public-readiness review\n10. Later separate authorization for paid use / pricing / quoting / delivery\n\nNext recommended action:\nCreate Catalog v22 alignment to record the newly committed role-fit profile batch in the professional services catalog.\n\nSuggested Codex prompt for next chat:\n\nCreate the next coherent batch: Catalog v22 alignment.\n\nDo this as a batch, not one file at a time.\n\nCreate:\n1. docs/services/professional_services_catalog_v22.md\n2. docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\nBase v22 on:\n- docs/services/professional_services_catalog_v21.md\n\nRecord the newly committed role-fit profile artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nPurpose:\nAlign the professional services catalog with the owner-approved role-fit interpretation of the formal blAIne local AI workstation build classes.\n\nRequired catalog update:\nRecord the governing sentence:\nThe blAIne workstation line is a family of role-fit local AI compute nodes, designed around different workload positions: backend support, main inference, premium single-GPU development, high-performance dual-GPU work, high-end command use, and flagship orchestration.\n\nRecord that the product line must not be framed as good / better / best.\nRecord that the product line must be framed as role-fit compute nodes.\n\nRecord the role-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nRecord original internal design roles:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\nRecord product-line paths:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\nRecord core identities:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nRequired caution:\nRole-fit use cases are planning hypotheses and product-line positioning.\nThey are not benchmark claims.\nThey are not guaranteed capability claims.\nThey are not guaranteed model support claims.\nThey are not production suitability claims.\nThey are not client outcome claims.\nThey are not public proof claims.\nThey are not sales offers.\nThey are not delivery authorization.\nThey are not paid-use or pricing authorization.\n\nPreserve:\n- Local AI Workstation Planning Review remains PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Planning Review remains LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Planning Review remains limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Local AI Workstation Build Offering remains a separate candidate track\n- Local AI Workstation Build Offering is not yet authorized\n- Formal build classes are recorded\n- Role-fit profiles are recorded\n- Build Offering remains unauthorized\n- Paid use remains unauthorized\n- Pricing remains unauthorized\n- Booking remains unauthorized\n- Quotes remain unauthorized\n- Proposals remain unauthorized\n- Contracts remain unauthorized\n- Broad outreach remains unauthorized\n- Cold outreach remains unauthorized\n- LinkedIn outreach remains unauthorized\n- Website onboarding remains unauthorized\n- Website intake remains unauthorized\n- Website implementation remains unauthorized\n- Hardware procurement, hardware purchasing, hardware sales, installation, software setup, remote administration, managed IT, guarantees, public proof, testimonials, case studies, warranty responsibility, repair responsibility, and production deployment approval remain unauthorized unless separately reviewed and authorized\n\nImportant:\nDo not authorize the Build Offering.\nDo not authorize delivery.\nDo not authorize paid use.\nDo not authorize pricing.\nDo not authorize booking.\nDo not authorize quotes.\nDo not authorize proposals.\nDo not authorize contracts.\nDo not authorize hardware procurement.\nDo not authorize hardware purchasing.\nDo not authorize hardware sales.\nDo not authorize installation.\nDo not authorize software setup.\nDo not authorize remote administration.\nDo not authorize managed IT.\nDo not authorize warranty responsibility.\nDo not authorize repair responsibility.\nDo not authorize guarantees.\nDo not authorize public proof.\nDo not authorize testimonials.\nDo not authorize case studies.\nDo not authorize production deployment approval.\nDo not create pricing.\nDo not create sales copy.\nDo not create purchase language.\nDo not create quote language.\nDo not create proposal language.\nDo not create contract language.\nDo not create warranty language.\nDo not create procurement terms.\nDo not create installation/setup/managed IT terms.\nDo not commit or push.\n\nThe v22 alignment review must state:\n- this is catalog alignment only\n- it records the role-fit build-class profile batch\n- it does not authorize the Build Offering\n- it does not change the Planning Review’s current authorization state\n- it preserves all non-authorization boundaries\n\nAt the end, run one compact verification showing:\n- both v22 files exist\n- v22 references all four role-fit profile artifacts\n- v22 records the governing sentence\n- v22 records the good/better/best rejection\n- v22 records the role-fit map\n- v22 records the product-line paths\n- v22 records all six core identities\n- v22 states role-fit use cases are not guaranteed capability claims\n- v22 states the Build Offering is not authorized\n- v22 preserves current non-authorization boundaries\n- alignment review says catalog-only and non-authorizing\n- git status shows only the two new v22 batch files uncommitted\n```\n\nIn the next chat, start with Catalog v22 alignment, then move to **class-specific workload assumptions** before parts manifests."
+          ]
+        },
+        "create_time": 1783440843.143539,
+        "end_turn": true,
+        "id": "925b230f-1f53-48ad-82dc-c7eed3b150bd",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "5o4jtq",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "8dcffda5-ed72-4874-92cf-d3ef2b566193",
+          "request_id": "432decfa-7858-419a-9df8-713b2d614a91",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "bb98713a-0e65-4db6-b64a-c512a120ec05",
+          "working_turn_id": "bb98713a-0e65-4db6-b64a-c512a120ec05"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783440889.531165,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a second",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783440846.958838,
+        "end_turn": false,
+        "id": "8dcffda5-ed72-4874-92cf-d3ef2b566193",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 0,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "c4ae077f-c1bb-45d4-bd8c-5a6fb7c841dd",
+          "reasoning_end_time": 1783440846.9486485,
+          "reasoning_start_time": 1783440846.566395,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "432decfa-7858-419a-9df8-713b2d614a91",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "bb98713a-0e65-4db6-b64a-c512a120ec05",
+          "working_turn_id": "bb98713a-0e65-4db6-b64a-c512a120ec05"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "d2d43982-91c6-4328-87df-79a895c7fc98",
+          "thoughts": []
+        },
+        "create_time": 1783440846.785929,
+        "end_turn": false,
+        "id": "c4ae077f-c1bb-45d4-bd8c-5a6fb7c841dd",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "d2d43982-91c6-4328-87df-79a895c7fc98",
+          "reasoning_start_time": 1783440846.566395,
+          "reasoning_status": "is_reasoning",
+          "request_id": "432decfa-7858-419a-9df8-713b2d614a91",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "bb98713a-0e65-4db6-b64a-c512a120ec05",
+          "working_turn_id": "bb98713a-0e65-4db6-b64a-c512a120ec05"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll run those checks as requested and relay the key output. The remote lookup may need network access, so I’m requesting approval for the command.\n\n✔ You approved codex to run cd /run/media/deck/932/blAIne/professional-services-framework/ ... this time\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ printf '\\n== Repo context ==\\n'\n  │ … +17 lines\n  └ ba1a17b7d043eac85f566b1da6f60c4ee7cef17e    refs/heads/main\n\n    … +77 lines (ctrl + t to view transcript)\n    docs/services/professional_services_catalog_v8.md\n    docs/services/professional_services_catalog_v9.md\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Command completed successfully.\n\n  Repo is clean on main:\n\n  ## main\n\n  Current local HEAD matches remote origin/main:\n\n  ba1a17b7d043eac85f566b1da6f60c4ee7cef17e\n\n  Latest commit:\n\n  ba1a17b Record Local AI Workstation role-fit build-class profiles\n\n  Remote confirmation:\n\n  ba1a17b7d043eac85f566b1da6f60c4ee7cef17e refs/heads/main\n\n  The Local AI Workstation artifacts list was produced successfully, including the latest role-fit files and catalog versions through\n  professional_services_catalog_v21.md.\n\n───────────────────────"
+          ]
+        },
+        "create_time": 1783440841.782,
+        "end_turn": null,
+        "id": "3cf544e2-9835-4455-bdb3-0f01482167ee",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "432decfa-7858-419a-9df8-713b2d614a91",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "bb98713a-0e65-4db6-b64a-c512a120ec05",
+          "working_turn_id": "bb98713a-0e65-4db6-b64a-c512a120ec05"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783440870.228429,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes. For a clean hand-off, we should do three things:\n\n```text id=\"m4b07h\"\n1. Commit/push any remaining work\n2. Confirm final repo state and remote head\n3. Create a hand-off summary for the next chat\n```\n\nCurrent repo is already clean and confirmed at:\n\n```text id=\"xnavk8\"\nba1a17b7d043eac85f566b1da6f60c4ee7cef17e\n```\n\nSo we only need one final local/remote verification, then I’ll create the hand-off text.\n\nTell Codex:\n\n```bash id=\"v1k870\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nprintf '\\n== Repo context ==\\n'\npwd\n\nprintf '\\n== Status ==\\n'\ngit status --short --branch\n\nprintf '\\n== Current HEAD ==\\n'\ngit rev-parse HEAD\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 15\n\nprintf '\\n== Remote confirmation ==\\n'\ngit ls-remote --heads origin main\n\nprintf '\\n== Latest Local AI Workstation artifacts ==\\n'\nls -1 docs/governance/local_ai_workstation_* docs/engagement/local_ai_workstation_* docs/services/professional_services_catalog_v*.md 2>/dev/null | tail -n 80\n```\n\nAfter you paste that output, I’ll write the actual new-chat hand-off with:\n\n```text id=\"yzge6d\"\n- what we accomplished\n- current repo state\n- latest commit\n- current service/governance state\n- formal blAIne build classes\n- role-fit profiles\n- what remains unauthorized\n- exact next recommended step\n- Codex prompt for next chat\n```"
+          ]
+        },
+        "create_time": 1783440787.749105,
+        "end_turn": true,
+        "id": "84282880-fa8d-4af3-b79f-3d15e899168c",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "zzxcg7",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "xev9rz",
+              "preview_language": null,
+              "previewable": false
+            },
+            "2": {
+              "edited": false,
+              "id": "uzugje",
+              "preview_language": null,
+              "previewable": false
+            },
+            "3": {
+              "edited": false,
+              "id": "w4tk8h",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "6321e194-3bcc-469f-8461-382752214cd3",
+          "request_id": "0035f96a-d602-48b4-8a20-4124fc3d785c",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "dde57657-5428-45cc-bdfb-9739c774810a",
+          "working_turn_id": "dde57657-5428-45cc-bdfb-9739c774810a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783440805.079277,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a second",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783440789.466816,
+        "end_turn": false,
+        "id": "6321e194-3bcc-469f-8461-382752214cd3",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 0,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "72a43e44-42e5-493e-a040-b54e45a7dbf7",
+          "reasoning_end_time": 1783440789.4181,
+          "reasoning_start_time": 1783440788.5532455,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "0035f96a-d602-48b4-8a20-4124fc3d785c",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "dde57657-5428-45cc-bdfb-9739c774810a",
+          "working_turn_id": "dde57657-5428-45cc-bdfb-9739c774810a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "9d8c9484-53a6-4fb7-9383-be2ae3f905e5",
+          "thoughts": []
+        },
+        "create_time": 1783440788.714928,
+        "end_turn": false,
+        "id": "72a43e44-42e5-493e-a040-b54e45a7dbf7",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "9d8c9484-53a6-4fb7-9383-be2ae3f905e5",
+          "reasoning_start_time": 1783440788.5532455,
+          "reasoning_status": "is_reasoning",
+          "request_id": "0035f96a-d602-48b4-8a20-4124fc3d785c",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "dde57657-5428-45cc-bdfb-9739c774810a",
+          "working_turn_id": "dde57657-5428-45cc-bdfb-9739c774810a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "ok, lets get the required steps to do a hand-off. "
+          ]
+        },
+        "create_time": 1783440786.286,
+        "end_turn": null,
+        "id": "269b49f2-d17c-436e-80af-963e86334925",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "0035f96a-d602-48b4-8a20-4124fc3d785c",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "dde57657-5428-45cc-bdfb-9739c774810a",
+          "working_turn_id": "dde57657-5428-45cc-bdfb-9739c774810a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783440794.609005,
+        "weight": 1
+      }
+    ],
+    "moderationResults": [],
+    "numTurns": 10,
+    "oldestMessageId": "269b49f2-d17c-436e-80af-963e86334925",
+    "safeUrls": [],
+    "serverCurrentLeafId": "48ac054b-d10f-4be6-83b3-301d7dc0b694"
+  },
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": [],
+  "context_truncation_continuation": null,
+  "conversation_id": "6a4c390b-ae00-83e8-af38-4931fc33f675",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a3d59b656e081919f082764f48f6651",
+  "create_time": 1783380257.917724,
+  "current_node": "48ac054b-d10f-4be6-83b3-301d7dc0b694",
+  "default_model_slug": "gpt-5-5-thinking",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "269b49f2-d17c-436e-80af-963e86334925": {
+      "children": [
+        "72a43e44-42e5-493e-a040-b54e45a7dbf7"
+      ],
+      "id": "269b49f2-d17c-436e-80af-963e86334925",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "ok, lets get the required steps to do a hand-off. "
+          ]
+        },
+        "create_time": 1783440786.286,
+        "end_turn": null,
+        "id": "269b49f2-d17c-436e-80af-963e86334925",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "0035f96a-d602-48b4-8a20-4124fc3d785c",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "dde57657-5428-45cc-bdfb-9739c774810a",
+          "working_turn_id": "dde57657-5428-45cc-bdfb-9739c774810a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783440794.609005,
+        "weight": 1
+      },
+      "parent": "paginated-root:6a4c390b-ae00-83e8-af38-4931fc33f675"
+    },
+    "2ac1c165-d83a-4efe-8bf8-697dbb4b47fc": {
+      "children": [
+        "48ac054b-d10f-4be6-83b3-301d7dc0b694"
+      ],
+      "id": "2ac1c165-d83a-4efe-8bf8-697dbb4b47fc",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a second",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783441237.928746,
+        "end_turn": false,
+        "id": "2ac1c165-d83a-4efe-8bf8-697dbb4b47fc",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 0,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "b5d27d4c-f51b-47d6-bf98-ebe349bda0b6",
+          "reasoning_end_time": 1783441237.853473,
+          "reasoning_start_time": 1783441236.9046783,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "0aa2b897-e79f-4fee-b4e3-eee24f84765b",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b",
+          "working_turn_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "b5d27d4c-f51b-47d6-bf98-ebe349bda0b6"
+    },
+    "3a98f196-e03c-45a4-ade2-bfe285e23cca": {
+      "children": [
+        "b86f8c71-f9a4-4ca3-bd5f-24e23ae847d0"
+      ],
+      "id": "3a98f196-e03c-45a4-ade2-bfe285e23cca",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll check the repo state after the interruption. I had only read files before the abort, so I expect no v22 files unless something else created them.\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ printf '\\n== Status after accidental interruption ==\\n'\n  │ … +7 lines\n  └\n    == Status after accidental interruption ==\n    … +8 lines (ctrl + t to view transcript)\n    37d18bd Align catalog with Local AI Workstation build offering scope clarification\n    e15db20 Record Local AI Workstation build offering scope clarification\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Repo is clean after the interruption.\n\n  No v22 files exist yet:\n\n  docs/services/professional_services_catalog_v22.md\n  docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\n  were not found.\n\n  Recent HEAD is still:\n\n  ba1a17b Record Local AI Workstation role-fit build-class profiles\n\n  No files were created or modified before the abort.\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n \n \n› Run /review on my current changes\n \n  gpt-5.5 xhigh · ~"
+          ]
+        },
+        "create_time": 1783441169.451,
+        "end_turn": null,
+        "id": "3a98f196-e03c-45a4-ade2-bfe285e23cca",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441185.386508,
+        "weight": 1
+      },
+      "parent": "cb905d4b-cb37-4054-afe9-05a642313b87"
+    },
+    "3cf544e2-9835-4455-bdb3-0f01482167ee": {
+      "children": [
+        "c4ae077f-c1bb-45d4-bd8c-5a6fb7c841dd"
+      ],
+      "id": "3cf544e2-9835-4455-bdb3-0f01482167ee",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll run those checks as requested and relay the key output. The remote lookup may need network access, so I’m requesting approval for the command.\n\n✔ You approved codex to run cd /run/media/deck/932/blAIne/professional-services-framework/ ... this time\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ printf '\\n== Repo context ==\\n'\n  │ … +17 lines\n  └ ba1a17b7d043eac85f566b1da6f60c4ee7cef17e    refs/heads/main\n\n    … +77 lines (ctrl + t to view transcript)\n    docs/services/professional_services_catalog_v8.md\n    docs/services/professional_services_catalog_v9.md\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Command completed successfully.\n\n  Repo is clean on main:\n\n  ## main\n\n  Current local HEAD matches remote origin/main:\n\n  ba1a17b7d043eac85f566b1da6f60c4ee7cef17e\n\n  Latest commit:\n\n  ba1a17b Record Local AI Workstation role-fit build-class profiles\n\n  Remote confirmation:\n\n  ba1a17b7d043eac85f566b1da6f60c4ee7cef17e refs/heads/main\n\n  The Local AI Workstation artifacts list was produced successfully, including the latest role-fit files and catalog versions through\n  professional_services_catalog_v21.md.\n\n───────────────────────"
+          ]
+        },
+        "create_time": 1783440841.782,
+        "end_turn": null,
+        "id": "3cf544e2-9835-4455-bdb3-0f01482167ee",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "432decfa-7858-419a-9df8-713b2d614a91",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "bb98713a-0e65-4db6-b64a-c512a120ec05",
+          "working_turn_id": "bb98713a-0e65-4db6-b64a-c512a120ec05"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783440870.228429,
+        "weight": 1
+      },
+      "parent": "84282880-fa8d-4af3-b79f-3d15e899168c"
+    },
+    "48ac054b-d10f-4be6-83b3-301d7dc0b694": {
+      "children": [],
+      "id": "48ac054b-d10f-4be6-83b3-301d7dc0b694",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "You’re right. We do **not** need to restart Catalog v22 right now. The immediate task is a **new-chat hand-off** that explains the actual state and what remains before the service is ready for LinkedIn.\n\nUse this in the next chat.\n\n```text id=\"ub9a3m\"\nHAND-OFF — Professional Services Framework / blAIne Local AI Workstation Service\n\nRepo:\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nCurrent branch:\nmain\n\nFinal verified state before hand-off:\n- Working tree clean\n- Local HEAD matches remote origin/main\n- Remote main:\n  ba1a17b7d043eac85f566b1da6f60c4ee7cef17e\n\nLatest confirmed commit:\nba1a17b Record Local AI Workstation role-fit build-class profiles\n\nImportant correction:\nCatalog v22 alignment has NOT been created yet.\nThe previous attempt to start v22 was interrupted before file creation.\nA repo check confirmed:\n- repo clean\n- no v22 files exist\n- latest HEAD remains ba1a17b\n- no files were created or modified by the aborted v22 attempt\n\nWhat we accomplished in this workstream:\n\n1. Local AI Workstation Planning Review was moved through public-readiness preparation.\nThe Planning Review service became:\n- PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n\nThis means it can be publicly described and can handle limited fit-check / boundary-screening inquiries.\n\n2. We clarified that the user’s real business direction is broader than a planning review.\nThe user wants to offer blAIne-designed local AI workstations / compute nodes.\nThese are not generic workstation tiers.\nThey are blAIne products.\n\n3. We split the Local AI Workstation area into two separate tracks.\n\nTrack 1: Local AI Workstation Planning Review\n- Existing active track\n- Publication-active with boundary conditions\n- Limited-public-inquiry-active with boundary conditions\n- Limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Can help determine fit, use case, workstation class, constraints, class comparison, and whether a compute-node path may make sense\n\nTrack 2: Local AI Workstation Build Offering\n- Separate candidate track\n- Formal classes recorded\n- Role-fit profiles recorded\n- Not yet authorized\n- Not public-ready\n- Not publication-active\n- Not inquiry-active\n- Not delivery-authorized\n- Not paid-use authorized\n- Not pricing-authorized\n\n4. We formally recorded the blAIne build-class lineup.\n\nFormal blAIne build classes:\n- micro blAIne: single RTX 3090\n- mini blAIne: dual RTX 3090\n- prime blAIne: single RTX 4090\n- pro blAIne: dual RTX 4090\n- core blAIne: single RTX 5090\n- blAIne: dual RTX 5090\n\nProduct-line framing:\n- These are blAIne-designed local AI compute nodes/workstations.\n- They are not generic workstation tiers.\n- They are blAIne products.\n- Each class is designed around a different role, workload profile, and compute class.\n- The line must not be framed as good / better / best.\n- It must be framed as role-fit compute nodes.\n\n5. We recorded the original internal design roles.\n\nOriginal internal roles:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\n6. We recorded the owner-approved role-fit map.\n\nRole-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\n7. We recorded the product-line paths.\n\nProduct-line paths:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\n8. We recorded the six core identities.\n\nCore identities:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nLatest committed role-fit artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nLatest catalog currently committed:\n- docs/services/professional_services_catalog_v21.md\n- docs/governance/professional_services_catalog_v21_alignment_review_v1.md\n\nImportant:\nCatalog v21 does NOT yet include the role-fit profile batch.\nThe role-fit profile batch was committed after v21.\nTherefore the next repository step is Catalog v22 alignment.\n\nCurrent authorization boundaries that must remain preserved:\n- Do not authorize the Build Offering.\n- Do not authorize delivery.\n- Do not authorize paid use.\n- Do not authorize pricing.\n- Do not authorize booking.\n- Do not authorize quotes.\n- Do not authorize proposals.\n- Do not authorize contracts.\n- Do not authorize hardware procurement.\n- Do not authorize hardware purchasing.\n- Do not authorize hardware sales.\n- Do not authorize installation.\n- Do not authorize software setup.\n- Do not authorize remote administration.\n- Do not authorize managed IT.\n- Do not authorize warranty responsibility.\n- Do not authorize repair responsibility.\n- Do not authorize guarantees.\n- Do not authorize public proof.\n- Do not authorize testimonials.\n- Do not authorize case studies.\n- Do not authorize production deployment approval.\n- Do not create pricing.\n- Do not create sales copy.\n- Do not create purchase language.\n- Do not create quote language.\n- Do not create proposal language.\n- Do not create contract language.\n- Do not create warranty language.\n- Do not create procurement terms.\n- Do not create installation/setup/managed IT terms.\n\nWhat still needs to be done before this is ready for LinkedIn:\n\nPhase 1 — Catalog alignment\n1. Create Catalog v22 alignment.\nPurpose:\nRecord the role-fit profile batch in the professional services catalog.\nThis is the immediate next repo step.\n\nFiles to create:\n- docs/services/professional_services_catalog_v22.md\n- docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\nDo not commit/push until reviewed.\n\nPhase 2 — Define workload assumptions before parts\n2. Create class-specific workload assumptions.\nPurpose:\nDefine what each blAIne class is intended to support before selecting parts.\n\nNeeded for each class:\n- intended workload profile\n- expected local AI use cases\n- GPU/VRAM assumptions\n- RAM assumptions\n- storage assumptions\n- CPU assumptions\n- thermal/power assumptions\n- noise/space assumptions\n- single-GPU vs dual-GPU assumptions\n- what it should not be represented as capable of\n- what still needs validation\n\nLikely artifact:\n- docs/governance/local_ai_workstation_build_class_workload_assumptions_review_v1.md\n- docs/engagement/local_ai_workstation_blAIne_build_class_workload_assumptions_v1.md\n- docs/governance/local_ai_workstation_workload_assumption_claim_boundary_v1.md\n\nPhase 3 — Hardware architecture requirements\n3. Define hardware architecture requirements before exact parts.\nPurpose:\nCreate defensible requirements from the workload assumptions.\n\nNeeded:\n- GPU layout expectations\n- CPU class requirements\n- motherboard / PCIe lane requirements\n- RAM floor and recommended RAM\n- NVMe/storage architecture\n- PSU requirements\n- cooling / airflow requirements\n- case/enclosure constraints\n- noise/power/thermal limits\n- expansion requirements\n- Linux/container/local-AI runtime assumptions\n- validation boundary\n\nThis still should not be public sales copy.\n\nPhase 4 — Parts manifests\n4. Define parts for each system.\nThis should come only after workload assumptions and hardware architecture requirements.\n\nNeeded for each class:\n- GPU\n- CPU\n- motherboard\n- RAM\n- NVMe/storage\n- PSU\n- cooling\n- case\n- networking\n- optional accessories\n- substitute/acceptable alternatives\n- unavailable/retired parts handling\n- validation notes\n- supply-risk notes\n\nImportant:\nParts manifests still do not authorize procurement, purchasing, sales, installation, setup, warranty, or delivery.\n\nPhase 5 — Build validation boundary\n5. Define how builds are validated.\nPurpose:\nSay what “validated” means without making guarantees.\n\nNeeded:\n- hardware POST / boot checks\n- GPU detection\n- driver detection\n- memory/storage detection\n- thermal sanity checks\n- basic workload sanity checks\n- what is not guaranteed\n- what is not production certification\n- what remains client responsibility\n\nPhase 6 — Build Offering composition model\n6. Define what the Build Offering actually includes and excludes.\nPurpose:\nConvert the build classes into a service model.\n\nNeeded:\n- what the client receives\n- what the owner does\n- what the owner does not do\n- client responsibilities\n- handoff boundary\n- parts responsibility\n- procurement model\n- delivery boundary\n- setup/software boundary\n- warranty/repair boundary\n- support boundary\n- refusal / deferral / rescope conditions\n\nPhase 7 — LinkedIn readiness\n7. Create LinkedIn-ready service copy only after the above boundaries are defined.\n\nNeeded:\n- LinkedIn service description\n- short post announcing the service\n- DM / inquiry response language\n- fit-check language\n- what is currently available\n- what is not being offered\n- boundary-safe wording around builds\n- no pricing unless separately authorized\n- no quote/proposal/contract language unless separately authorized\n\nPhase 8 — Authorization decisions\n8. Separate authorization reviews must happen later.\n\nPotential future authorization batches:\n- Build Offering public-readiness review\n- Build Offering limited inquiry activation\n- Build Offering delivery-readiness review\n- Paid-use authorization review\n- Pricing authorization review\n- Quote/proposal/contract boundary review\n- Outreach authorization review\n- Website intake/onboarding review, if needed\n\nImmediate next step in the next chat:\nStart with Catalog v22 alignment.\n\nSuggested opening message for next chat:\n“We are continuing the professional-services-framework hand-off. Repo is /run/media/deck/932/blAIne/professional-services-framework/. Latest confirmed remote main is ba1a17b7d043eac85f566b1da6f60c4ee7cef17e. Working tree was clean. We need to create Catalog v22 alignment to record the committed role-fit profile batch. Do not authorize the Build Offering, pricing, delivery, procurement, or sales.”\n\nSuggested Codex prompt for next chat:\n\nCreate the next coherent batch: Catalog v22 alignment.\n\nDo this as a batch, not one file at a time.\n\nCreate:\n1. docs/services/professional_services_catalog_v22.md\n2. docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\nBase v22 on:\n- docs/services/professional_services_catalog_v21.md\n\nRecord the newly committed role-fit profile artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nPurpose:\nAlign the professional services catalog with the owner-approved role-fit interpretation of the formal blAIne local AI workstation build classes.\n\nRequired catalog update:\nRecord the governing sentence:\nThe blAIne workstation line is a family of role-fit local AI compute nodes, designed around different workload positions: backend support, main inference, premium single-GPU development, high-performance dual-GPU work, high-end command use, and flagship orchestration.\n\nRecord that the product line must not be framed as good / better / best.\nRecord that the product line must be framed as role-fit compute nodes.\n\nRecord the role-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nRecord original internal design roles:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\nRecord product-line paths:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\nRecord core identities:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nRequired caution:\nRole-fit use cases are planning hypotheses and product-line positioning.\nThey are not benchmark claims.\nThey are not guaranteed capability claims.\nThey are not guaranteed model support claims.\nThey are not production suitability claims.\nThey are not client outcome claims.\nThey are not public proof claims.\nThey are not sales offers.\nThey are not delivery authorization.\nThey are not paid-use or pricing authorization.\n\nPreserve:\n- Local AI Workstation Planning Review remains PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Planning Review remains LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Planning Review remains limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Local AI Workstation Build Offering remains a separate candidate track\n- Local AI Workstation Build Offering is not yet authorized\n- Formal build classes are recorded\n- Role-fit profiles are recorded\n- Build Offering remains unauthorized\n- Paid use remains unauthorized\n- Pricing remains unauthorized\n- Booking remains unauthorized\n- Quotes remain unauthorized\n- Proposals remain unauthorized\n- Contracts remain unauthorized\n- Broad outreach remains unauthorized\n- Cold outreach remains unauthorized\n- LinkedIn outreach remains unauthorized\n- Website onboarding remains unauthorized\n- Website intake remains unauthorized\n- Website implementation remains unauthorized\n- Hardware procurement, hardware purchasing, hardware sales, installation, software setup, remote administration, managed IT, guarantees, public proof, testimonials, case studies, warranty responsibility, repair responsibility, and production deployment approval remain unauthorized unless separately reviewed and authorized\n\nImportant:\nDo not authorize the Build Offering.\nDo not authorize delivery.\nDo not authorize paid use.\nDo not authorize pricing.\nDo not authorize booking.\nDo not authorize quotes.\nDo not authorize proposals.\nDo not authorize contracts.\nDo not authorize hardware procurement.\nDo not authorize hardware purchasing.\nDo not authorize hardware sales.\nDo not authorize installation.\nDo not authorize software setup.\nDo not authorize remote administration.\nDo not authorize managed IT.\nDo not authorize warranty responsibility.\nDo not authorize repair responsibility.\nDo not authorize guarantees.\nDo not authorize public proof.\nDo not authorize testimonials.\nDo not authorize case studies.\nDo not authorize production deployment approval.\nDo not create pricing.\nDo not create sales copy.\nDo not create purchase language.\nDo not create quote language.\nDo not create proposal language.\nDo not create contract language.\nDo not create warranty language.\nDo not create procurement terms.\nDo not create installation/setup/managed IT terms.\nDo not commit or push.\n\nThe v22 alignment review must state:\n- this is catalog alignment only\n- it records the role-fit build-class profile batch\n- it does not authorize the Build Offering\n- it does not change the Planning Review’s current authorization state\n- it preserves all non-authorization boundaries\n\nAt the end, run one compact verification showing:\n- both v22 files exist\n- v22 references all four role-fit profile artifacts\n- v22 records the governing sentence\n- v22 records the good/better/best rejection\n- v22 records the role-fit map\n- v22 records the product-line paths\n- v22 records all six core identities\n- v22 states role-fit use cases are not guaranteed capability claims\n- v22 states the Build Offering is not authorized\n- v22 preserves current non-authorization boundaries\n- alignment review says catalog-only and non-authorizing\n- git status shows only the two new v22 batch files uncommitted\n```\n\nThat hand-off is sufficient to start the next chat without losing state."
+          ]
+        },
+        "create_time": 1783441235.814823,
+        "end_turn": true,
+        "id": "48ac054b-d10f-4be6-83b3-301d7dc0b694",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "ay6ozb",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "2ac1c165-d83a-4efe-8bf8-697dbb4b47fc",
+          "request_id": "0aa2b897-e79f-4fee-b4e3-eee24f84765b",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b",
+          "working_turn_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441272.329671,
+        "weight": 1
+      },
+      "parent": "2ac1c165-d83a-4efe-8bf8-697dbb4b47fc"
+    },
+    "4900c67d-091f-4c57-af6b-abb52b1216cf": {
+      "children": [
+        "b5d27d4c-f51b-47d6-bf98-ebe349bda0b6"
+      ],
+      "id": "4900c67d-091f-4c57-af6b-abb52b1216cf",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "we're supposed to do a hand-off and state what we HAVE done, and what still needs to be done to make this service ready for linkedin"
+          ]
+        },
+        "create_time": 1783441234.293,
+        "end_turn": null,
+        "id": "4900c67d-091f-4c57-af6b-abb52b1216cf",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "0aa2b897-e79f-4fee-b4e3-eee24f84765b",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b",
+          "working_turn_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441272.327077,
+        "weight": 1
+      },
+      "parent": "ed011e21-7807-4499-b217-4dc724974fc5"
+    },
+    "6321e194-3bcc-469f-8461-382752214cd3": {
+      "children": [
+        "84282880-fa8d-4af3-b79f-3d15e899168c"
+      ],
+      "id": "6321e194-3bcc-469f-8461-382752214cd3",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a second",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783440789.466816,
+        "end_turn": false,
+        "id": "6321e194-3bcc-469f-8461-382752214cd3",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 0,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "72a43e44-42e5-493e-a040-b54e45a7dbf7",
+          "reasoning_end_time": 1783440789.4181,
+          "reasoning_start_time": 1783440788.5532455,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "0035f96a-d602-48b4-8a20-4124fc3d785c",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "dde57657-5428-45cc-bdfb-9739c774810a",
+          "working_turn_id": "dde57657-5428-45cc-bdfb-9739c774810a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "72a43e44-42e5-493e-a040-b54e45a7dbf7"
+    },
+    "72a43e44-42e5-493e-a040-b54e45a7dbf7": {
+      "children": [
+        "6321e194-3bcc-469f-8461-382752214cd3"
+      ],
+      "id": "72a43e44-42e5-493e-a040-b54e45a7dbf7",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "9d8c9484-53a6-4fb7-9383-be2ae3f905e5",
+          "thoughts": []
+        },
+        "create_time": 1783440788.714928,
+        "end_turn": false,
+        "id": "72a43e44-42e5-493e-a040-b54e45a7dbf7",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "9d8c9484-53a6-4fb7-9383-be2ae3f905e5",
+          "reasoning_start_time": 1783440788.5532455,
+          "reasoning_status": "is_reasoning",
+          "request_id": "0035f96a-d602-48b4-8a20-4124fc3d785c",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "dde57657-5428-45cc-bdfb-9739c774810a",
+          "working_turn_id": "dde57657-5428-45cc-bdfb-9739c774810a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "269b49f2-d17c-436e-80af-963e86334925"
+    },
+    "7ad5fd39-2bf1-4829-8f71-929d9d9465c9": {
+      "children": [
+        "9bc7c896-37a7-4d25-8298-64f499b538b1"
+      ],
+      "id": "7ad5fd39-2bf1-4829-8f71-929d9d9465c9",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "ddc7f9ca-acf8-4c6f-8c05-5786c2448868",
+          "thoughts": []
+        },
+        "create_time": 1783441173.935201,
+        "end_turn": false,
+        "id": "7ad5fd39-2bf1-4829-8f71-929d9d9465c9",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "ddc7f9ca-acf8-4c6f-8c05-5786c2448868",
+          "reasoning_start_time": 1783441171.1581368,
+          "reasoning_status": "is_reasoning",
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "b86f8c71-f9a4-4ca3-bd5f-24e23ae847d0"
+    },
+    "84282880-fa8d-4af3-b79f-3d15e899168c": {
+      "children": [
+        "3cf544e2-9835-4455-bdb3-0f01482167ee"
+      ],
+      "id": "84282880-fa8d-4af3-b79f-3d15e899168c",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes. For a clean hand-off, we should do three things:\n\n```text id=\"m4b07h\"\n1. Commit/push any remaining work\n2. Confirm final repo state and remote head\n3. Create a hand-off summary for the next chat\n```\n\nCurrent repo is already clean and confirmed at:\n\n```text id=\"xnavk8\"\nba1a17b7d043eac85f566b1da6f60c4ee7cef17e\n```\n\nSo we only need one final local/remote verification, then I’ll create the hand-off text.\n\nTell Codex:\n\n```bash id=\"v1k870\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nprintf '\\n== Repo context ==\\n'\npwd\n\nprintf '\\n== Status ==\\n'\ngit status --short --branch\n\nprintf '\\n== Current HEAD ==\\n'\ngit rev-parse HEAD\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 15\n\nprintf '\\n== Remote confirmation ==\\n'\ngit ls-remote --heads origin main\n\nprintf '\\n== Latest Local AI Workstation artifacts ==\\n'\nls -1 docs/governance/local_ai_workstation_* docs/engagement/local_ai_workstation_* docs/services/professional_services_catalog_v*.md 2>/dev/null | tail -n 80\n```\n\nAfter you paste that output, I’ll write the actual new-chat hand-off with:\n\n```text id=\"yzge6d\"\n- what we accomplished\n- current repo state\n- latest commit\n- current service/governance state\n- formal blAIne build classes\n- role-fit profiles\n- what remains unauthorized\n- exact next recommended step\n- Codex prompt for next chat\n```"
+          ]
+        },
+        "create_time": 1783440787.749105,
+        "end_turn": true,
+        "id": "84282880-fa8d-4af3-b79f-3d15e899168c",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "zzxcg7",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "xev9rz",
+              "preview_language": null,
+              "previewable": false
+            },
+            "2": {
+              "edited": false,
+              "id": "uzugje",
+              "preview_language": null,
+              "previewable": false
+            },
+            "3": {
+              "edited": false,
+              "id": "w4tk8h",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "6321e194-3bcc-469f-8461-382752214cd3",
+          "request_id": "0035f96a-d602-48b4-8a20-4124fc3d785c",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "dde57657-5428-45cc-bdfb-9739c774810a",
+          "working_turn_id": "dde57657-5428-45cc-bdfb-9739c774810a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783440805.079277,
+        "weight": 1
+      },
+      "parent": "6321e194-3bcc-469f-8461-382752214cd3"
+    },
+    "8dcffda5-ed72-4874-92cf-d3ef2b566193": {
+      "children": [
+        "925b230f-1f53-48ad-82dc-c7eed3b150bd"
+      ],
+      "id": "8dcffda5-ed72-4874-92cf-d3ef2b566193",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a second",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783440846.958838,
+        "end_turn": false,
+        "id": "8dcffda5-ed72-4874-92cf-d3ef2b566193",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 0,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "c4ae077f-c1bb-45d4-bd8c-5a6fb7c841dd",
+          "reasoning_end_time": 1783440846.9486485,
+          "reasoning_start_time": 1783440846.566395,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "432decfa-7858-419a-9df8-713b2d614a91",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "bb98713a-0e65-4db6-b64a-c512a120ec05",
+          "working_turn_id": "bb98713a-0e65-4db6-b64a-c512a120ec05"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "c4ae077f-c1bb-45d4-bd8c-5a6fb7c841dd"
+    },
+    "925b230f-1f53-48ad-82dc-c7eed3b150bd": {
+      "children": [
+        "b84b10b6-a3ad-412a-a3c3-3fbfafe68613"
+      ],
+      "id": "925b230f-1f53-48ad-82dc-c7eed3b150bd",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Below is the hand-off for the next chat.\n\n```text id=\"dgd0cj\"\nHAND-OFF — Professional Services Framework / Local AI Workstation Build Offering\n\nRepo:\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nCurrent branch:\nmain\n\nFinal verified state:\n- Working tree clean\n- Local HEAD matches remote origin/main\n- Remote main:\n  ba1a17b7d043eac85f566b1da6f60c4ee7cef17e\n\nLatest commit:\nba1a17b Record Local AI Workstation role-fit build-class profiles\n\nContext:\nWe are building out the user's professional-services framework. The current active area is Local AI Workstation / blAIne local AI compute-node services.\n\nThe user’s actual business intent became clearer during this session:\n- The user does not only want to offer a planning review.\n- The user wants to offer blAIne-designed local AI workstations / compute nodes.\n- These are not generic workstation tiers.\n- They are blAIne products.\n- The Build Offering is now a separate candidate track, distinct from the Planning Review.\n\nCurrent service tracks:\n\n1. Local AI Workstation Planning Review\n- Existing service track\n- PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Can support fit, use case, workstation class, constraints, class comparison, and whether a compute-node path may make sense\n- Does not authorize hardware sales, procurement, build delivery, installation, setup, warranty, repair, managed IT, or production deployment\n\n2. Local AI Workstation Build Offering\n- Separate candidate track\n- Formal build classes recorded\n- Role-fit profiles recorded\n- Not yet authorized\n- Not public-ready\n- Not publication-active\n- Not inquiry-active\n- Not delivery-authorized\n- Not paid-use authorized\n- Not pricing-authorized\n- Not procurement-authorized\n- Not hardware-sales-authorized\n- Not installation-authorized\n- Not setup-authorized\n- Not warranty-authorized\n- Not repair-authorized\n- Not managed-IT-authorized\n- Not production-deployment-authorized\n\nFormal blAIne build classes recorded:\n- micro blAIne: single RTX 3090\n- mini blAIne: dual RTX 3090\n- prime blAIne: single RTX 4090\n- pro blAIne: dual RTX 4090\n- core blAIne: single RTX 5090\n- blAIne: dual RTX 5090\n\nProduct-line framing recorded:\n- These are blAIne-designed local AI compute nodes/workstations.\n- They are not generic workstation tiers.\n- They are blAIne products.\n- Each class is designed around a different role, workload profile, and compute class.\n- The line must not be framed as good / better / best.\n- It must be framed as role-fit compute nodes.\n\nOriginal internal roles recorded:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\nRole-fit map recorded:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nProduct-line paths recorded:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\nCore identities recorded:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nLatest committed artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nLatest catalog:\n- docs/services/professional_services_catalog_v21.md\n- docs/governance/professional_services_catalog_v21_alignment_review_v1.md\n\nImportant: Catalog v21 does NOT yet include the role-fit profile batch.\nThe role-fit batch was committed after v21. Therefore, the next governance step should be Catalog v22 alignment.\n\nCurrent non-authorization boundaries to preserve:\n- Do not authorize the Build Offering.\n- Do not authorize delivery.\n- Do not authorize paid use.\n- Do not authorize pricing.\n- Do not authorize booking.\n- Do not authorize quotes.\n- Do not authorize proposals.\n- Do not authorize contracts.\n- Do not authorize hardware procurement.\n- Do not authorize hardware purchasing.\n- Do not authorize hardware sales.\n- Do not authorize installation.\n- Do not authorize software setup.\n- Do not authorize remote administration.\n- Do not authorize managed IT.\n- Do not authorize warranty responsibility.\n- Do not authorize repair responsibility.\n- Do not authorize guarantees.\n- Do not authorize public proof.\n- Do not authorize testimonials.\n- Do not authorize case studies.\n- Do not authorize production deployment approval.\n- Do not create pricing, sales copy, purchase language, quote language, proposal language, contract language, warranty language, procurement terms, installation/setup/managed IT terms.\n\nStrategic sequencing discussed:\nParts should be defined after role-fit profiles, but not immediately before workload assumptions.\nThe correct sequence is:\n1. Formal build-class lineup — done\n2. Role-fit use-case profiles — done\n3. Catalog v22 alignment — next\n4. Class-specific workload assumptions\n5. Hardware architecture requirements\n6. Parts manifests\n7. Build validation boundary\n8. Build Offering composition model\n9. Build Offering public-readiness review\n10. Later separate authorization for paid use / pricing / quoting / delivery\n\nNext recommended action:\nCreate Catalog v22 alignment to record the newly committed role-fit profile batch in the professional services catalog.\n\nSuggested Codex prompt for next chat:\n\nCreate the next coherent batch: Catalog v22 alignment.\n\nDo this as a batch, not one file at a time.\n\nCreate:\n1. docs/services/professional_services_catalog_v22.md\n2. docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\nBase v22 on:\n- docs/services/professional_services_catalog_v21.md\n\nRecord the newly committed role-fit profile artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nPurpose:\nAlign the professional services catalog with the owner-approved role-fit interpretation of the formal blAIne local AI workstation build classes.\n\nRequired catalog update:\nRecord the governing sentence:\nThe blAIne workstation line is a family of role-fit local AI compute nodes, designed around different workload positions: backend support, main inference, premium single-GPU development, high-performance dual-GPU work, high-end command use, and flagship orchestration.\n\nRecord that the product line must not be framed as good / better / best.\nRecord that the product line must be framed as role-fit compute nodes.\n\nRecord the role-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nRecord original internal design roles:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\nRecord product-line paths:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\nRecord core identities:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nRequired caution:\nRole-fit use cases are planning hypotheses and product-line positioning.\nThey are not benchmark claims.\nThey are not guaranteed capability claims.\nThey are not guaranteed model support claims.\nThey are not production suitability claims.\nThey are not client outcome claims.\nThey are not public proof claims.\nThey are not sales offers.\nThey are not delivery authorization.\nThey are not paid-use or pricing authorization.\n\nPreserve:\n- Local AI Workstation Planning Review remains PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Planning Review remains LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Planning Review remains limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Local AI Workstation Build Offering remains a separate candidate track\n- Local AI Workstation Build Offering is not yet authorized\n- Formal build classes are recorded\n- Role-fit profiles are recorded\n- Build Offering remains unauthorized\n- Paid use remains unauthorized\n- Pricing remains unauthorized\n- Booking remains unauthorized\n- Quotes remain unauthorized\n- Proposals remain unauthorized\n- Contracts remain unauthorized\n- Broad outreach remains unauthorized\n- Cold outreach remains unauthorized\n- LinkedIn outreach remains unauthorized\n- Website onboarding remains unauthorized\n- Website intake remains unauthorized\n- Website implementation remains unauthorized\n- Hardware procurement, hardware purchasing, hardware sales, installation, software setup, remote administration, managed IT, guarantees, public proof, testimonials, case studies, warranty responsibility, repair responsibility, and production deployment approval remain unauthorized unless separately reviewed and authorized\n\nImportant:\nDo not authorize the Build Offering.\nDo not authorize delivery.\nDo not authorize paid use.\nDo not authorize pricing.\nDo not authorize booking.\nDo not authorize quotes.\nDo not authorize proposals.\nDo not authorize contracts.\nDo not authorize hardware procurement.\nDo not authorize hardware purchasing.\nDo not authorize hardware sales.\nDo not authorize installation.\nDo not authorize software setup.\nDo not authorize remote administration.\nDo not authorize managed IT.\nDo not authorize warranty responsibility.\nDo not authorize repair responsibility.\nDo not authorize guarantees.\nDo not authorize public proof.\nDo not authorize testimonials.\nDo not authorize case studies.\nDo not authorize production deployment approval.\nDo not create pricing.\nDo not create sales copy.\nDo not create purchase language.\nDo not create quote language.\nDo not create proposal language.\nDo not create contract language.\nDo not create warranty language.\nDo not create procurement terms.\nDo not create installation/setup/managed IT terms.\nDo not commit or push.\n\nThe v22 alignment review must state:\n- this is catalog alignment only\n- it records the role-fit build-class profile batch\n- it does not authorize the Build Offering\n- it does not change the Planning Review’s current authorization state\n- it preserves all non-authorization boundaries\n\nAt the end, run one compact verification showing:\n- both v22 files exist\n- v22 references all four role-fit profile artifacts\n- v22 records the governing sentence\n- v22 records the good/better/best rejection\n- v22 records the role-fit map\n- v22 records the product-line paths\n- v22 records all six core identities\n- v22 states role-fit use cases are not guaranteed capability claims\n- v22 states the Build Offering is not authorized\n- v22 preserves current non-authorization boundaries\n- alignment review says catalog-only and non-authorizing\n- git status shows only the two new v22 batch files uncommitted\n```\n\nIn the next chat, start with Catalog v22 alignment, then move to **class-specific workload assumptions** before parts manifests."
+          ]
+        },
+        "create_time": 1783440843.143539,
+        "end_turn": true,
+        "id": "925b230f-1f53-48ad-82dc-c7eed3b150bd",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "5o4jtq",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "8dcffda5-ed72-4874-92cf-d3ef2b566193",
+          "request_id": "432decfa-7858-419a-9df8-713b2d614a91",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "bb98713a-0e65-4db6-b64a-c512a120ec05",
+          "working_turn_id": "bb98713a-0e65-4db6-b64a-c512a120ec05"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783440889.531165,
+        "weight": 1
+      },
+      "parent": "8dcffda5-ed72-4874-92cf-d3ef2b566193"
+    },
+    "9bc7c896-37a7-4d25-8298-64f499b538b1": {
+      "children": [
+        "ed011e21-7807-4499-b217-4dc724974fc5"
+      ],
+      "id": "9bc7c896-37a7-4d25-8298-64f499b538b1",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a few seconds",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783441174.824722,
+        "end_turn": false,
+        "id": "9bc7c896-37a7-4d25-8298-64f499b538b1",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 3,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "7ad5fd39-2bf1-4829-8f71-929d9d9465c9",
+          "reasoning_end_time": 1783441174.7580109,
+          "reasoning_start_time": 1783441171.1581368,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "7ad5fd39-2bf1-4829-8f71-929d9d9465c9"
+    },
+    "b5d27d4c-f51b-47d6-bf98-ebe349bda0b6": {
+      "children": [
+        "2ac1c165-d83a-4efe-8bf8-697dbb4b47fc"
+      ],
+      "id": "b5d27d4c-f51b-47d6-bf98-ebe349bda0b6",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "c8162069-65be-4406-8b2a-c4b317eb6dc4",
+          "thoughts": []
+        },
+        "create_time": 1783441237.626593,
+        "end_turn": false,
+        "id": "b5d27d4c-f51b-47d6-bf98-ebe349bda0b6",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "c8162069-65be-4406-8b2a-c4b317eb6dc4",
+          "reasoning_start_time": 1783441236.9046783,
+          "reasoning_status": "is_reasoning",
+          "request_id": "0aa2b897-e79f-4fee-b4e3-eee24f84765b",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b",
+          "working_turn_id": "c924ffa2-8f54-4809-8bb2-6482163eee5b"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "4900c67d-091f-4c57-af6b-abb52b1216cf"
+    },
+    "b84b10b6-a3ad-412a-a3c3-3fbfafe68613": {
+      "children": [
+        "cb905d4b-cb37-4054-afe9-05a642313b87"
+      ],
+      "id": "b84b10b6-a3ad-412a-a3c3-3fbfafe68613",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll treat this as the next batch request and create the two v22 files without committing or pushing. First I’m reading v21 and the role-fit/governance\n  files so the catalog update follows the existing document shape instead of inventing a new one.\n\n• Running pwd\n  │ git status --short --branch\n  │ git log --oneline --decorate -n 5\n\n✔ You approved codex to run pwd ... this time\n\n• Ran pwd\n  │ git status --short --branch\n  │ git log --oneline --decorate -n 5\n  └ /run/media/deck/932/blAIne/professional-services-framework\n    ## main\n    … +3 lines (ctrl + t to view transcript)\n    37d18bd Align catalog with Local AI Workstation build offering scope clarification\n    e15db20 Record Local AI Workstation build offering scope clarification\n\n✔ You approved codex to run sed -n '1,340p' docs/governance/local_ai_workstation_role_fit_build_class_pro... this time\n\n✔ You approved codex to run sed -n '1,260p' docs/governance/professional_services_catalog_v21_alignment_r... this time\n\n✔ You approved codex to run sed -n '1,260p' docs/services/professional_services_catalog_v21.md this time\n\n• Explored\n  └ Read professional_services_catalog_v21.md, professional_services_catalog_v21_alignment_review_v1.md,\n         local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The v21 review has a clear pattern: catalog alignment only, triggering artifacts, decision, recorded facts, preserved states, non-authorization\n  boundaries, later review. I’m locating the Local AI Workstation section in v21 now so v22 can be a narrow catalog version bump plus the new role-fit\n  content.\n\n• Exploring\n  └ Search Local AI Workstation|Build Offering|formal build|role-fit|role fit|Current Remote Checkpoint in professional_services_catalog_v21.md\n\n• Running wc -l docs/services/professional_services_catalog_v21.md docs/governance/professional_services_catalog_v21_alignment_review_v1.md docs/governance/\n  │ local_ai_workstation_role_fit_build_class_profiles_review_v1.md docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n  │ docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\n✔ You approved codex to run rg -n \"Local AI Workstation|Build Offering|formal build|role-fit|role fit|Cur... this time\n\n• Explored\n  └ Search Local AI Workstation|Build Offering|formal build|role-fit|role fit|Current Remote Checkpoint in professional_services_catalog_v21.md\n\n✔ You approved codex to run sed -n '1,260p' docs/governance/local_ai_workstation_role_fit_claim_boundary_... this time\n\n✔ You approved codex to run sed -n '260,620p' docs/services/professional_services_catalog_v21.md this time\n\n✔ You approved codex to run wc -l docs/services/professional_services_catalog_v21.md docs/governance/prof... this time\n\n• Explored\n  └ Read professional_services_catalog_v21.md, local_ai_workstation_role_fit_claim_boundary_v1.md\n\n• Ran wc -l docs/services/professional_services_catalog_v21.md docs/governance/professional_services_catalog_v21_alignment_review_v1.md docs/governance/\n  │ local_ai_workstation_role_fit_build_class_profiles_review_v1.md docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md docs/\n  │ governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n  └   1896 docs/services/professional_services_catalog_v21.md\n       235 docs/governance/professional_services_catalog_v21_alignment_review_v1.md\n    … +2 lines (ctrl + t to view transcript)\n       264 docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n      3005 total\n\n✔ You approved codex to run sed -n '760,1510p' docs/services/professional_services_catalog_v21.md this time\n\n✔ You approved codex to run sed -n '1,240p' docs/engagement/local_ai_workstation_blAIne_role_fit_build_cl... this time\n\n✔ You approved codex to run sed -n '1,220p' docs/governance/local_ai_workstation_role_fit_build_class_pro... this time\n\n✔ You approved codex to run sed -n '1660,1896p' docs/services/professional_services_catalog_v21.md this time\n\n• Explored\n  └ Read professional_services_catalog_v21.md, local_ai_workstation_role_fit_build_class_profiles_review_v1.md,\n         local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n\n■ Conversation interrupted - tell the model what to do differently. Something went wrong? Hit `/feedback` to report the issue.\n \n \n› Run /review on my current changes\n \n  gpt-5.5 xhigh · ~\n\n\noops. I pasted that into codex, lol"
+          ]
+        },
+        "create_time": 1783441042.941,
+        "end_turn": null,
+        "id": "b84b10b6-a3ad-412a-a3c3-3fbfafe68613",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "482be27b-8f16-485f-87be-990417a5e5ac",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "2219e315-366f-4575-b8dd-87cf6336d496",
+          "working_turn_id": "2219e315-366f-4575-b8dd-87cf6336d496"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441051.391492,
+        "weight": 1
+      },
+      "parent": "925b230f-1f53-48ad-82dc-c7eed3b150bd"
+    },
+    "b86f8c71-f9a4-4ca3-bd5f-24e23ae847d0": {
+      "children": [
+        "7ad5fd39-2bf1-4829-8f71-929d9d9465c9"
+      ],
+      "id": "b86f8c71-f9a4-4ca3-bd5f-24e23ae847d0",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repo_summary": null,
+          "repository": null,
+          "structured_context": null
+        },
+        "create_time": 1783441171.1195147,
+        "end_turn": null,
+        "id": "b86f8c71-f9a4-4ca3-bd5f-24e23ae847d0",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "3a98f196-e03c-45a4-ade2-bfe285e23cca",
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "search_result_groups": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "3a98f196-e03c-45a4-ade2-bfe285e23cca"
+    },
+    "c4ae077f-c1bb-45d4-bd8c-5a6fb7c841dd": {
+      "children": [
+        "8dcffda5-ed72-4874-92cf-d3ef2b566193"
+      ],
+      "id": "c4ae077f-c1bb-45d4-bd8c-5a6fb7c841dd",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "d2d43982-91c6-4328-87df-79a895c7fc98",
+          "thoughts": []
+        },
+        "create_time": 1783440846.785929,
+        "end_turn": false,
+        "id": "c4ae077f-c1bb-45d4-bd8c-5a6fb7c841dd",
+        "metadata": {
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "d2d43982-91c6-4328-87df-79a895c7fc98",
+          "reasoning_start_time": 1783440846.566395,
+          "reasoning_status": "is_reasoning",
+          "request_id": "432decfa-7858-419a-9df8-713b2d614a91",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "thinking_effort": "standard",
+          "turn_exchange_id": "bb98713a-0e65-4db6-b64a-c512a120ec05",
+          "working_turn_id": "bb98713a-0e65-4db6-b64a-c512a120ec05"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "3cf544e2-9835-4455-bdb3-0f01482167ee"
+    },
+    "cb905d4b-cb37-4054-afe9-05a642313b87": {
+      "children": [
+        "3a98f196-e03c-45a4-ade2-bfe285e23cca"
+      ],
+      "id": "cb905d4b-cb37-4054-afe9-05a642313b87",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "No harm done. Codex interpreted it as a review-style interruption, not a repo mutation.\n\nAt this point, do **not** continue from that half-started Codex run blindly. First check whether it created any files or left anything dirty.\n\nTell Codex:\n\n```bash id=\"vvfbq8\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nprintf '\\n== Status after accidental interruption ==\\n'\ngit status --short --branch\n\nprintf '\\n== Check for v22 files ==\\n'\nls -1 docs/services/professional_services_catalog_v22.md docs/governance/professional_services_catalog_v22_alignment_review_v1.md 2>/dev/null || true\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 5\n```\n\nThen:\n\n```text id=\"ewh67h\"\nIf status is clean and no v22 files exist:\n- restart the Catalog v22 creation batch normally.\n\nIf v22 files exist and are untracked:\n- inspect them before continuing.\n\nIf files are modified unexpectedly:\n- stop and review before doing anything else.\n```\n\nSince Codex was only reading files before the interruption, odds are the repo is still clean."
+          ]
+        },
+        "create_time": 1783441044.476163,
+        "end_turn": true,
+        "id": "cb905d4b-cb37-4054-afe9-05a642313b87",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "71u1ix",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "tkzlz3",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "b84b10b6-a3ad-412a-a3c3-3fbfafe68613",
+          "request_id": "482be27b-8f16-485f-87be-990417a5e5ac",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "2219e315-366f-4575-b8dd-87cf6336d496",
+          "working_turn_id": "2219e315-366f-4575-b8dd-87cf6336d496"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441086.43791,
+        "weight": 1
+      },
+      "parent": "b84b10b6-a3ad-412a-a3c3-3fbfafe68613"
+    },
+    "ed011e21-7807-4499-b217-4dc724974fc5": {
+      "children": [
+        "4900c67d-091f-4c57-af6b-abb52b1216cf"
+      ],
+      "id": "ed011e21-7807-4499-b217-4dc724974fc5",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Good. Repo is clean and no v22 files exist, so the interruption did not damage anything.\n\nNow restart the **Catalog v22 alignment** batch from a clean state.\n\nTell Codex:\n\n```text id=\"yqsv29\"\nCreate the next coherent batch: Catalog v22 alignment.\n\nDo this as a batch, not one file at a time.\n\nCreate:\n1. docs/services/professional_services_catalog_v22.md\n2. docs/governance/professional_services_catalog_v22_alignment_review_v1.md\n\nBase v22 on:\n- docs/services/professional_services_catalog_v21.md\n\nRecord the newly committed role-fit profile artifacts:\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_review_v1.md\n- docs/governance/local_ai_workstation_role_fit_build_class_profiles_record_v1.md\n- docs/engagement/local_ai_workstation_blAIne_role_fit_build_class_profiles_v1.md\n- docs/governance/local_ai_workstation_role_fit_claim_boundary_v1.md\n\nPurpose:\nAlign the professional services catalog with the owner-approved role-fit interpretation of the formal blAIne local AI workstation build classes.\n\nRequired catalog update:\nRecord the governing sentence:\nThe blAIne workstation line is a family of role-fit local AI compute nodes, designed around different workload positions: backend support, main inference, premium single-GPU development, high-performance dual-GPU work, high-end command use, and flagship orchestration.\n\nRecord that the product line must not be framed as good / better / best.\nRecord that the product line must be framed as role-fit compute nodes.\n\nRecord the role-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nRecord original internal design roles:\n- micro blAIne was originally intended as a LoRA, RAG, or backend/support node.\n- mini blAIne was originally intended as the main inference and multi-model workstation.\n- blAIne was originally intended as the orchestration node.\n\nRecord product-line paths:\n- Specialist path: micro blAIne as backend/support/LoRA/RAG node\n- Single-GPU path: prime blAIne to core blAIne\n- Dual-GPU path: mini blAIne to pro blAIne to blAIne\n- Ecosystem path: micro blAIne plus mini/pro/core plus blAIne, where different nodes may serve different roles\n\nRecord core identities:\n- micro blAIne: focused local AI utility node\n- mini blAIne: serious local inference workstation\n- prime blAIne: premium single-GPU development node\n- pro blAIne: high-performance dual-GPU work node\n- core blAIne: high-end single-GPU command node\n- blAIne: flagship orchestration and infrastructure node\n\nRequired caution:\nRole-fit use cases are planning hypotheses and product-line positioning.\nThey are not benchmark claims.\nThey are not guaranteed capability claims.\nThey are not guaranteed model support claims.\nThey are not production suitability claims.\nThey are not client outcome claims.\nThey are not public proof claims.\nThey are not sales offers.\nThey are not delivery authorization.\nThey are not paid-use or pricing authorization.\n\nPreserve:\n- Local AI Workstation Planning Review remains PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Planning Review remains LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Planning Review remains limited to planning, fit-check, and boundary-screening unless later separately authorized\n- Local AI Workstation Build Offering remains a separate candidate track\n- Local AI Workstation Build Offering is not yet authorized\n- Formal build classes are recorded\n- Role-fit profiles are recorded\n- Build Offering remains unauthorized\n- Paid use remains unauthorized\n- Pricing remains unauthorized\n- Booking remains unauthorized\n- Quotes remain unauthorized\n- Proposals remain unauthorized\n- Contracts remain unauthorized\n- Broad outreach remains unauthorized\n- Cold outreach remains unauthorized\n- LinkedIn outreach remains unauthorized\n- Website onboarding remains unauthorized\n- Website intake remains unauthorized\n- Website implementation remains unauthorized\n- Hardware procurement, hardware purchasing, hardware sales, installation, software setup, remote administration, managed IT, guarantees, public proof, testimonials, case studies, warranty responsibility, repair responsibility, and production deployment approval remain unauthorized unless separately reviewed and authorized\n\nImportant:\nDo not authorize the Build Offering.\nDo not authorize delivery.\nDo not authorize paid use.\nDo not authorize pricing.\nDo not authorize booking.\nDo not authorize quotes.\nDo not authorize proposals.\nDo not authorize contracts.\nDo not authorize hardware procurement.\nDo not authorize hardware purchasing.\nDo not authorize hardware sales.\nDo not authorize installation.\nDo not authorize software setup.\nDo not authorize remote administration.\nDo not authorize managed IT.\nDo not authorize warranty responsibility.\nDo not authorize repair responsibility.\nDo not authorize guarantees.\nDo not authorize public proof.\nDo not authorize testimonials.\nDo not authorize case studies.\nDo not authorize production deployment approval.\nDo not create pricing.\nDo not create sales copy.\nDo not create purchase language.\nDo not create quote language.\nDo not create proposal language.\nDo not create contract language.\nDo not create warranty language.\nDo not create procurement terms.\nDo not create installation/setup/managed IT terms.\nDo not commit or push.\n\nThe v22 alignment review must state:\n- this is catalog alignment only\n- it records the role-fit build-class profile batch\n- it does not authorize the Build Offering\n- it does not change the Planning Review’s current authorization state\n- it preserves all non-authorization boundaries\n\nAt the end, run one compact verification showing:\n- both v22 files exist\n- v22 references all four role-fit profile artifacts\n- v22 records the governing sentence\n- v22 records the good/better/best rejection\n- v22 records the role-fit map\n- v22 records the product-line paths\n- v22 records all six core identities\n- v22 states role-fit use cases are not guaranteed capability claims\n- v22 states the Build Offering is not authorized\n- v22 preserves current non-authorization boundaries\n- alignment review says catalog-only and non-authorizing\n- git status shows only the two new v22 batch files uncommitted\n```\n\nIgnore the stray `/review` text. It was just pasted into Codex accidentally; it is not part of the repository workflow."
+          ]
+        },
+        "create_time": 1783441171.102088,
+        "end_turn": true,
+        "id": "ed011e21-7807-4499-b217-4dc724974fc5",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "r1bc9a",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "9bc7c896-37a7-4d25-8298-64f499b538b1",
+          "request_id": "c0cc1275-e42a-426a-ae7d-875f90f9584a",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "thinking_effort": "standard",
+          "turn_exchange_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb",
+          "working_turn_id": "0ab440ce-3e24-4c94-9b45-d0985b520dbb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783441185.387594,
+        "weight": 1
+      },
+      "parent": "9bc7c896-37a7-4d25-8298-64f499b538b1"
+    },
+    "paginated-root:6a4c390b-ae00-83e8-af38-4931fc33f675": {
+      "children": [
+        "269b49f2-d17c-436e-80af-963e86334925"
+      ],
+      "id": "paginated-root:6a4c390b-ae00-83e8-af38-4931fc33f675",
+      "parent": ""
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": {
+    "avatar_url": "https://s.gravatar.com/avatar/1192f1ca9ef49f62a662cf3148660cba?s=480&r=pg&d=https%3A%2F%2Fcdn.auth0.com%2Favatars%2Fbl.png",
+    "name": "Blaine Smith",
+    "user_email": "blainesmith.33@gmail.com",
+    "user_id": "user-5Ah3Jq5MjieLw3Vp9tHTJRDj"
+  },
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [],
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "Chat Continuation Confirmation",
+  "update_time": 1783441272.912469,
+  "voice": null
+}

@@ -1,0 +1,2594 @@
+{
+  "__paginatedConversationPage": {
+    "blockedUrls": [],
+    "cursor": "ebb1be43-8562-4e74-aabb-26fa4e3b6052",
+    "messagesLeafToRoot": [
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Good. The **Codex Prompt Contract** is committed and pushed.\n\nCurrent checkpoint:\n\n- Latest commit: `d3770c857e6d94676dff789168aefbdbccc2053c`\n- Commit message: `Add Local AI Workstation Codex prompt contract`\n- Remote `origin/main`: `d3770c857e6d94676dff789168aefbdbccc2053c`\n- Branch: `main`\n- Working tree: clean\n\nHere is the hand-off for the next chat:\n\n:::writing{variant=\"document\" id=\"48291\"}\n# Professional Services Framework / Local AI Workstation blAIne Handoff\n\nWe are working in:\n\n`/run/media/deck/932/blAIne/professional-services-framework/`\n\nBranch:\n\n`main`\n\nLatest confirmed remote checkpoint:\n\n`d3770c857e6d94676dff789168aefbdbccc2053c Add Local AI Workstation Codex prompt contract`\n\nThe working tree was confirmed clean after this commit.\n\n## What We Accomplished\n\nWe moved the Local AI Workstation / blAIne service design from broad service readiness into structured six-build workstation architecture.\n\nThe formal blAIne build classes are:\n\n- `micro blAIne`: single RTX 3090\n- `mini blAIne`: dual RTX 3090\n- `prime blAIne`: single RTX 4090\n- `pro blAIne`: dual RTX 4090\n- `core blAIne`: single RTX 5090\n- `blAIne`: dual RTX 5090\n\nThe role-fit map is:\n\n- `micro blAIne`: focused backend / LoRA / RAG / support node\n- `mini blAIne`: main inference / multi-model local AI workstation\n- `prime blAIne`: premium single-GPU developer workstation\n- `pro blAIne`: high-performance dual-GPU AI workstation\n- `core blAIne`: high-end single-GPU command workstation\n- `blAIne`: flagship orchestration / infrastructure node\n\nWe clarified that every formal blAIne build is GPU-first, role-fit, and bounded-configurable. The line must not be framed as good / better / best, generic customizable PCs, or unrestricted custom builds.\n\n## Major Artifacts Completed\n\n### Planning Review / Public Copy Track\n\nThe Local AI Workstation Planning Review remains publication-active with boundary conditions. Approved LinkedIn Planning Review copy exists, but it is only for planning / fit-check positioning, not build sales.\n\nImportant status:\n\n- Planning Review can be publicly described under boundary conditions.\n- Limited inbound planning inquiry handling is active with boundary conditions.\n- Build Offering remains unauthorized.\n- Outreach, pricing, quotes, proposals, procurement, hardware sales, delivery, setup, support, warranty, and production deployment remain unauthorized.\n\n### Parts Requirement Matrix\n\nCreated and committed:\n\n`Record blAIne parts requirement matrix`\n\nThis related the owner’s already-purchased single-RTX-3090 baseline parts to requirement categories across all six formal blAIne classes. It did not select future exact parts.\n\n### Standard Parts Philosophy / Owner Prototype Separation\n\nCreated and committed:\n\n`Separate blAIne standard parts philosophy from owner prototype path`\n\nThis separated:\n\n1. The official blAIne standard parts philosophy, which must be requirement-driven.\n2. The owner-owned prototype path, which must not define the official standard line.\n\nThe official workstation line should use parts because they satisfy workstation requirements, not because they are already owned.\n\n### Owner-Owned micro blAIne Correction\n\nWe corrected the owner-owned micro blAIne path because the current owner inventory is incomplete. It does not include:\n\n- GPU\n- memory\n- storage\n\nCurrent accurate state:\n\n- It is a partial owner-owned micro blAIne baseline inventory.\n- It is not a complete workstation.\n- It is not a complete build.\n- It is not a completed prototype.\n- It is not ready for full validation.\n- It is not ready for sale-readiness review.\n\n### Completion Requirements\n\nCreated and committed:\n\n`Define micro blAIne completion requirements`\n\nThis defined what is needed before the owner-owned partial micro inventory can become a validation candidate. The owner-owned path is now documented enough and is parked.\n\n### Six-Build Architecture Requirements\n\nCreated and committed:\n\n`Define blAIne six-build standard architecture requirements`\n\nThis refocused design work on the six formal blAIne builds, not the owner-owned partial inventory.\n\nIt defined architecture requirement posture across:\n\n- GPU anchor\n- CPU posture\n- motherboard/platform posture\n- memory posture\n- storage posture\n- PSU posture\n- cooling posture\n- case/enclosure posture\n- airflow posture\n- networking posture\n- cabling/accessory posture\n- runtime posture\n- validation posture\n\n### Single-GPU Path Requirement Depth\n\nCreated and committed:\n\n`Define blAIne single-GPU path requirement depth`\n\nCovered:\n\n- `micro blAIne`\n- `prime blAIne`\n- `core blAIne`\n\nThis deepened the single-GPU path requirements without selecting exact parts.\n\n### Dual-GPU Path Requirement Depth\n\nCreated and committed:\n\n`Define blAIne dual-GPU path requirement depth`\n\nCovered:\n\n- `mini blAIne`\n- `pro blAIne`\n- `blAIne`\n\nThis deepened dual-GPU architecture requirements, including platform class, PCIe lane behavior, physical slot spacing, thermals, PSU/circuit posture, cabling, serviceability, and validation depth.\n\n### Candidate Parts Manifest Authorization\n\nCreated and committed:\n\n`b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting`\n\nThis authorized structured candidate parts manifest drafting as internal design work only.\n\nIt authorizes future exact candidate part research and candidate manifest drafting for the six formal blAIne builds.\n\nIt does not authorize:\n\n- final parts approval\n- pricing\n- purchase links\n- retailer selection\n- procurement\n- hardware purchasing\n- hardware sales\n- quotes\n- proposals\n- contracts\n- Build Offering activation\n- delivery\n- installation\n- setup\n- support\n- warranty\n- guarantees\n- production deployment\n\nFuture parts can be researched and proposed only as candidates.\n\n### Codex Prompt Contract\n\nCreated and committed:\n\n`d3770c857e6d94676dff789168aefbdbccc2053c Add Local AI Workstation Codex prompt contract`\n\nNew reusable contract:\n\n`docs/governance/local_ai_workstation_codex_prompt_contract_v1.md`\n\nFuture Codex prompts should reference this file instead of restating every process rule and non-authorization boundary.\n\nShort-form future prompt pattern:\n\n`Follow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md. Create exactly these files: [paths]. Purpose: [purpose]. Source docs: [sources]. Required sections: [sections]. Do not stage, commit, or push.`\n\n## Current Authorization State\n\nAuthorized:\n\n- Local AI Workstation Planning Review public description with boundary conditions.\n- Limited public inquiry handling with boundary conditions.\n- Candidate parts manifest drafting as internal design work for the six formal blAIne classes.\n\nNot authorized:\n\n- paid use\n- pricing\n- booking\n- quotes\n- proposals\n- contracts\n- procurement\n- hardware purchasing\n- hardware sales\n- Build Offering activation\n- delivery\n- installation\n- setup\n- software setup\n- driver setup\n- remote administration\n- managed IT\n- support obligations\n- warranty / repair responsibility\n- guarantees\n- testimonials / case studies / public proof\n- production deployment\n\n## Current Design State\n\nThe six-build architecture is defined and deepened.\n\nThe next work should move into exact candidate part research, but only as candidate manifest work.\n\nRecommended next step:\n\nCreate a **shared candidate-parts selection rubric** before naming actual parts.\n\nPurpose of the rubric:\n\n- Define how candidate parts will be judged.\n- Prevent arbitrary preference-driven selection.\n- Preserve GPU-first, role-fit, bounded-configurable logic.\n- Make “best” mean best for workstation requirements, not most expensive or flashiest.\n- Establish criteria for stability, Linux-first compatibility, thermals, serviceability, supply/channel posture, validation needs, and workload fit.\n\nSuggested next artifact batch:\n\n`blAIne Candidate Parts Selection Rubric v1`\n\nLikely files:\n\n- `docs/governance/local_ai_workstation_candidate_parts_selection_rubric_review_v1.md`\n- `docs/engagement/local_ai_workstation_blAIne_candidate_parts_selection_rubric_v1.md`\n- `docs/governance/local_ai_workstation_candidate_parts_selection_rubric_claim_boundary_v1.md`\n\nImportant: use the new Codex prompt contract in the next prompt.\n:::"
+          ]
+        },
+        "create_time": 1783644767.744548,
+        "end_turn": true,
+        "id": "ad1984a1-b46c-4790-be93-92c6b4351a92",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "notification_trigger_checkpoint": {
+            "notification_id": "6a50427b574c81919d4c57c6c7991d82",
+            "source": "responses",
+            "source_id": null,
+            "triggered_at": "2026-07-10T00:53:15.639808+00:00"
+          },
+          "parent_id": "3167e3fb-93d5-4f3d-95c8-baeaac367f67",
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783705343.868681,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for 5s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783644773.672738,
+        "end_turn": false,
+        "id": "3167e3fb-93d5-4f3d-95c8-baeaac367f67",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 5,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "723d71b6-ef93-40a5-afd6-6f008660966c",
+          "reasoning_end_time": 1783644773.6686728,
+          "reasoning_start_time": 1783644767.7589848,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "62475488-d04e-4df3-b6cd-a4668810148a",
+          "thoughts": []
+        },
+        "create_time": 1783644769.613227,
+        "end_turn": false,
+        "id": "723d71b6-ef93-40a5-afd6-6f008660966c",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "62475488-d04e-4df3-b6cd-a4668810148a",
+          "reasoning_start_time": 1783644767.7589848,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783644767.7952776,
+        "end_turn": true,
+        "id": "21677a38-17cd-4ca5-beaf-cd775c3c2031",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "096d9de2-db89-4718-bebc-202318d7b44a",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "stream_topic_id": "conversation-turn-d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll stage only the three prompt-contract files, commit them with the requested message, push main, and then report the remote ref and recent commits.\n\n✔ You approved codex to run cd /run/media/deck/932/blAIne/professional-services-framework/ ... this time\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ printf '\\n== Status before staging ==\\n'\n  │ … +22 lines\n  └\n    == Status after staging ==\n    … +29 lines (ctrl + t to view transcript)\n    9dbdc03 Align catalog with Local AI Workstation LinkedIn readiness\n    4e0e576 Approve LinkedIn Planning Review copy publication use\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Committed and pushed the three Codex prompt contract files.\n\n  Commit:\n\n  d3770c857e6d94676dff789168aefbdbccc2053c Add Local AI Workstation Codex prompt contract\n\n  Remote confirmation:\n\n  origin/main now points to d3770c857e6d94676dff789168aefbdbccc2053c.\n\n  Status after commit was clean on main.\n\n─ Worked for 4m 51s ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n "
+          ]
+        },
+        "create_time": 1783644766.174,
+        "end_turn": null,
+        "id": "096d9de2-db89-4718-bebc-202318d7b44a",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783644796.785222,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Good. The prompt contract batch exists, verified, and is uncommitted. Commit it now, then we should hand off.\n\nUse this full block:\n\n```text id=\"p4n8sz\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nprintf '\\n== Status before staging ==\\n'\ngit status --short --branch\n\ngit add \\\ndocs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md \\\ndocs/governance/local_ai_workstation_codex_prompt_contract_v1.md \\\ndocs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md\n\nprintf '\\n== Status after staging ==\\n'\ngit status --short --branch\n\ngit commit -m \"Add Local AI Workstation Codex prompt contract\"\n\nprintf '\\n== Status after commit ==\\n'\ngit status --short --branch\n\ngit push origin main\n\nprintf '\\n== Remote confirmation ==\\n'\ngit ls-remote origin refs/heads/main\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 12\n```\n\nAfter this lands, the hand-off should capture the new operating rule:\n\n```text id=\"x2v5ra\"\nFuture Codex prompts should reference:\n\ndocs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n\ninstead of restating all standing repo-state, exact-file, verification, non-authorization, and Local AI Workstation / blAIne boundary rules every time.\n```"
+          ]
+        },
+        "create_time": 1783643748.018031,
+        "end_turn": true,
+        "id": "1d04a5f6-6ed5-4b65-bac0-4f8853e93bad",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "pfjhpg",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "kz9zu8",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "68fe0204-aca6-4d68-855e-d855e423e0eb",
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-40531661-3143-47a3-be98-8b5581e017a5",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783644360.613489,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a few seconds",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783643751.272725,
+        "end_turn": false,
+        "id": "68fe0204-aca6-4d68-855e-d855e423e0eb",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 3,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "ad5da0df-78ad-4c5c-abf6-59a478a4903f",
+          "reasoning_end_time": 1783643751.267471,
+          "reasoning_start_time": 1783643748.032707,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-40531661-3143-47a3-be98-8b5581e017a5",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "ea24ffe6-7760-4bfc-9b95-e563107b5611",
+          "thoughts": []
+        },
+        "create_time": 1783643749.123644,
+        "end_turn": false,
+        "id": "ad5da0df-78ad-4c5c-abf6-59a478a4903f",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "ea24ffe6-7760-4bfc-9b95-e563107b5611",
+          "reasoning_start_time": 1783643748.032707,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-40531661-3143-47a3-be98-8b5581e017a5",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783643748.062748,
+        "end_turn": true,
+        "id": "195114f6-adfd-4cfa-adae-6d9116978cfb",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "9dda07de-3e21-4de1-9d05-dc6631e2ff32",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "stream_topic_id": "conversation-turn-40531661-3143-47a3-be98-8b5581e017a5",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll start by checking the repo exactly as requested and will stop before creating anything if the tree is dirty or the checkpoint commit is missing.\n  After that, I’ll create only the three new governance files and leave them uncommitted.\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ printf '\\n== Starting status ==\\n'\n  │ … +23 lines\n  └\n    == Starting status ==\n    … +20 lines (ctrl + t to view transcript)\n    Expected candidate-parts authorization commit:\n    b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The repo gate passed: main is clean and the candidate-parts authorization commit is present at HEAD. I’m reading the neighboring governance artifacts now\n  so the new batch matches the repository’s structure and wording boundaries.\n\n• Explored\n  └ Read local_ai_workstation_candidate_parts_manifest_authorization_review_v1.md, local_ai_workstation_candidate_parts_manifest_authorization_record_v1.md,\n         local_ai_workstation_candidate_parts_manifest_authorization_claim_boundary_v1.md\n    List governance\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The candidate-parts artifacts give the main boundary language and file style. I’m checking that the three requested target paths do not already exist\n  before I write anything, because the prompt explicitly requires stopping rather than overwriting.\n\n• Ran test ! -e docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md && echo 'PASS review target absent' || { echo 'EXISTS review\n  │ target'; ls -l docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md; exit 1; }\n  └ PASS review target absent\n\n• Ran git status --short --branch\n  └ ## main\n\n• Ran test ! -e docs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md && echo 'PASS boundary target absent' || { echo 'EXISTS\n  │ boundary target'; ls -l docs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md; exit 1; }\n  └ PASS boundary target absent\n\n• Ran test ! -e docs/governance/local_ai_workstation_codex_prompt_contract_v1.md && echo 'PASS contract target absent' || { echo 'EXISTS contract target';\n  │ ls -l docs/governance/local_ai_workstation_codex_prompt_contract_v1.md; exit 1; }\n  └ PASS contract target absent\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The target paths are absent and the tree is still clean, so this is a creation-only batch. I’m going to write the three requested files now, with the\n  contract carrying the reusable process rules and the two companion artifacts preserving the governance decision and claim boundary.\n\n\n✔ You approved codex to run cd /run/media/deck/932/blAIne/professional-services-framework/ ... this time\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │ python3 - <<'PY'\n  │ from pathlib import Path\n  │ … +632 lines\n  └ (no output)\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The three files have been created and no staging or commit has been performed. I’m running a compact verification now that checks the requested section\n  coverage, standing boundaries, and that git status contains only these three new files.\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ review='docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md'\n  │ … +65 lines\n  └ PASS media workload modifier rule is recorded\n    PASS standing non-authorization boundary is recorded\n    … +13 lines (ctrl + t to view transcript)\n    ?? docs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n    PASS git status shows only the three Codex prompt contract files uncommitted\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Created the Local AI Workstation Codex Prompt Contract v1 batch:\n\n  - /run/media/deck/932/blAIne/professional-services-framework/docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md\n  - /run/media/deck/932/blAIne/professional-services-framework/docs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n  - /run/media/deck/932/blAIne/professional-services-framework/docs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md\n\n  Verification passed. Starting status was clean, the expected candidate-parts authorization commit was present, all required process rules and standing\n  boundaries are recorded, and no new authorization was created for pricing, procurement, hardware sales, or Build Offering activation.\n\n  No files were staged, committed, or pushed. Current git status shows only the three new Codex prompt contract files uncommitted.\n\n─ Worked for 4m 35s ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n "
+          ]
+        },
+        "create_time": 1783643745.861,
+        "end_turn": null,
+        "id": "9dda07de-3e21-4de1-9d05-dc6631e2ff32",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643757.853101,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Use this full block as-is:\n\n```text id=\"z6r9kp\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nCreate the next coherent batch: Local AI Workstation Codex Prompt Contract v1.\n\nPurpose:\nCreate a reusable Codex prompt contract so future Local AI Workstation / blAIne repo prompts do not need to restate every boundary, process rule, and non-authorization condition every time.\n\nThis contract should let future prompts say:\n\"Follow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md and create only the requested files.\"\n\nFirst confirm repository state:\n\nprintf '\\n== Starting status ==\\n'\ngit status --short --branch\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 12\n\nprintf '\\n== Candidate-parts authorization checkpoint ==\\n'\ngit log --oneline --decorate -n 20 | grep -i \"Authorize blAIne candidate parts manifest drafting\" || true\n\nprintf '\\n== Expected checkpoint ==\\n'\necho \"Expected candidate-parts authorization commit:\"\necho \"b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\"\n\nif [ -n \"$(git status --porcelain)\" ]; then\n  echo \"STOP: working tree is not clean.\"\n  git status --short --branch\n  exit 1\nfi\n\nif ! git log --format='%H %s' -n 30 | grep -q \"b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\"; then\n  echo \"STOP: expected candidate-parts authorization commit was not found on local main.\"\n  git log --oneline --decorate -n 20\n  exit 1\nfi\n\nCreate exactly these three files:\n\n1. docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md\n2. docs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n3. docs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md\n\nDo not modify existing files.\nDo not create any other files.\nDo not stage, commit, or push.\n\nBase this on the current Local AI Workstation / blAIne governance pattern and current repository state.\n\nThe contract must capture reusable rules for future Codex tasks, including:\n\n- repo-state gate before creation\n- exact-file creation discipline\n- no extra files\n- no existing-file modification unless explicitly authorized\n- no staging, committing, or pushing unless explicitly requested\n- batch-level work rather than one-file-at-a-time work\n- source-context discipline\n- verification discipline\n- false-positive verifier handling\n- boundary preservation\n- non-authorization preservation\n- concise terminal summaries\n- future short-prompt usage\n\nFile 1 requirements:\ndocs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md\n\nInclude:\n1. Purpose\n2. Source context\n3. Review decision\n4. Why this contract is needed\n5. What this contract standardizes\n6. Relationship to future Local AI Workstation batches\n7. Relationship to candidate parts manifest work\n8. Relationship to Build Offering\n9. Non-authorization statement\n10. Next recommended work\n\nThe review decision must state:\n- the repository now needs a reusable Codex prompt contract to reduce repeated prompt length\n- future Local AI Workstation / blAIne artifact batches may reference this contract instead of restating all standing rules\n- this contract standardizes process and boundaries only\n- this contract does not create new service authorization\n- this contract does not authorize pricing, procurement, hardware sales, Build Offering activation, delivery, setup, support, warranty, guarantees, or production deployment\n\nFile 2 requirements:\ndocs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n\nInclude:\n1. Purpose\n2. How future prompts should reference this contract\n3. Required repository-state gate\n4. File-creation discipline\n5. Existing-file modification rule\n6. Batch execution rule\n7. Source-context rule\n8. Verification rule\n9. False-positive verifier handling rule\n10. Commit/push rule\n11. Summary-output rule\n12. Standing Local AI Workstation design principles\n13. Standing formal blAIne classes\n14. Standing role-fit map\n15. Standing runtime posture\n16. Standing media workload modifier rule\n17. Standing bounded configurability rule\n18. Standing non-authorization boundary\n19. Candidate parts manifest drafting boundary\n20. Build Offering boundary\n21. Future prompt short-form examples\n22. Contract update rule\n\nRequired repository-state gate:\nFuture Codex tasks must begin with:\n- git status --short --branch\n- stop if the tree is not clean unless the task explicitly continues known uncommitted work\n- report unexpected uncommitted changes\n- do not overwrite existing uncommitted work\n\nFile-creation discipline:\n- create exactly the requested files\n- do not create other files\n- do not modify existing files unless explicitly instructed\n- if an expected file already exists, stop and report unless the prompt explicitly authorizes amendment\n\nExisting-file modification rule:\n- existing files must not be edited unless the prompt explicitly authorizes modification\n- additive correction artifacts are preferred when correcting prior wording unless direct amendment is explicitly authorized\n- do not silently overwrite previous artifacts\n\nBatch execution rule:\n- create coherent batches as requested\n- do not drift into adjacent tasks\n- do not add extra artifacts because they seem useful\n- do not split a requested batch into one-file-at-a-time work unless explicitly instructed\n\nSource-context rule:\n- use the source documents named in the task\n- do not invent new authorization state\n- preserve the latest governing state from committed repository artifacts\n- if source documents conflict, report the conflict rather than resolving it silently\n\nVerification rule:\nFuture batches should verify:\n- expected files exist\n- required sections exist\n- required terms and boundaries exist\n- prohibited commercial or authorization language is absent as active offer language\n- git status contains only expected files\n- no existing files changed unless explicitly authorized\n\nFalse-positive verifier handling:\n- if a grep/check fails because prohibited terms appear only inside negative boundary language, report it\n- correct the verifier assumption if needed\n- do not edit content solely to satisfy a brittle exact phrase check when the semantic boundary is already correct\n- rerun a semantic check\n- explain clearly whether content changed or only the verifier changed\n\nCommit/push rule:\n- do not stage, commit, or push unless explicitly instructed\n- when instructed to commit, stage only specified files\n- show status before staging\n- show status after staging\n- show status after commit\n- push only when explicitly requested\n- show remote confirmation after push\n- show recent commits after push\n\nSummary-output rule:\n- summarize created files\n- summarize verification result\n- state whether files were modified, staged, committed, or pushed\n- state current git status\n- do not bury failures or verifier corrections\n\nStanding formal blAIne classes:\n- micro blAIne: single RTX 3090\n- mini blAIne: dual RTX 3090\n- prime blAIne: single RTX 4090\n- pro blAIne: dual RTX 4090\n- core blAIne: single RTX 5090\n- blAIne: dual RTX 5090\n\nStanding role-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nStanding Local AI Workstation design principles:\n- every formal blAIne build is GPU-first\n- GPU-first design is universal across the formal classes\n- use-case fit is class-specific\n- the GPU class anchors the build\n- supporting architecture is shaped around intended role\n- do not frame the line as good / better / best\n- do not frame the line as generic customizable PCs\n- do not frame the line as unrestricted custom builds\n- frame the line as GPU-first, role-fit local AI compute nodes with bounded configurability\n- standard parts should be selected because they satisfy workstation requirements, not because they are already owned\n\nStanding runtime posture:\n- Linux-first is default\n- Windows-compatible is a client-preference validation path\n- OS/runtime posture does not create separate Windows/Linux product classes\n- Windows compatibility is not identical runtime behavior\n\nStanding media workload modifier rule:\nImage, video, audio, creator, capture, streaming, 3D, Unreal, Blender, NAS/network-storage, and large media-library workflows are workload modifiers that may affect:\n- motherboard/platform selection\n- PCIe slot layout\n- PCIe lane behavior\n- M.2/NVMe count\n- storage topology\n- USB4/high-speed external I/O\n- Thunderbolt-class workflow needs, if later reviewed\n- capture card support\n- audio interface support\n- high-speed networking\n- acoustic posture\n- physical expansion clearance\n- Windows-dependent creator workflow needs\n\nMedia modifiers do not replace GPU-first design.\nMedia modifiers shape the supporting platform around the GPU-first class anchor and intended role-fit use case.\n\nStanding bounded configurability rule:\n- configurability applies to supporting architecture categories, not to replacing class identity\n- configurable support categories may include storage capacity/posture, storage layout, RAM posture, networking posture, enclosure/placement constraints, cooling/acoustic posture, OS/runtime posture, and validation depth if later authorized\n- not all requested configurations are necessarily available, compatible, validated, appropriate, or offerable\n\nStanding non-authorization boundary:\nUnless a future prompt explicitly authorizes a boundary change, preserve that:\n- Local AI Workstation Planning Review remains PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Planning Review remains LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Build Offering remains a separate candidate track\n- Build Offering remains unauthorized\n- paid use remains unauthorized\n- pricing remains unauthorized\n- booking remains unauthorized\n- quotes remain unauthorized\n- proposals remain unauthorized\n- contracts remain unauthorized\n- procurement remains unauthorized\n- hardware purchasing remains unauthorized\n- hardware sales remain unauthorized\n- delivery remains unauthorized\n- installation remains unauthorized\n- setup remains unauthorized\n- software setup remains unauthorized\n- driver setup remains unauthorized\n- remote administration remains unauthorized\n- managed IT remains unauthorized\n- support obligations remain unauthorized\n- warranty and repair responsibility remain unauthorized\n- guarantees remain unauthorized\n- public proof, testimonials, and case studies remain unauthorized\n- production deployment remains unauthorized\n\nCandidate parts manifest drafting boundary:\nCandidate-parts manifest drafting is authorized in current repo history by:\nb196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\n\nFuture exact parts may be researched and proposed only as:\n- candidates\n- internal design work\n- not final offers\n- not purchase recommendations\n- not pricing\n- not procurement\n- not sales language\n- not Build Offering activation\n\nBuild Offering boundary:\n- Build Offering remains unauthorized\n- Build Offering remains a separate candidate track\n- candidate parts manifest drafting does not activate the Build Offering\n- any future Build Offering activation requires separate explicit governance authorization\n\nFuture prompt short-form examples:\nInclude these examples:\n\nExample A:\nFollow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md.\nCreate exactly these three files:\n- [path 1]\n- [path 2]\n- [path 3]\nPurpose: [purpose].\nSource docs: [sources].\nRequired sections: [sections].\nDo not stage, commit, or push.\n\nExample B:\nFollow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md.\nVerify the existing batch at:\n- [path 1]\n- [path 2]\n- [path 3]\nIf verification passes, stage only those files, commit with message \"[message]\", push main, and confirm remote.\n\nExample C:\nFollow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md.\nCreate the [specific build] candidate parts manifest as candidate-only internal design work.\nNo pricing, no purchase links, no retailers, no procurement, no sales language, no Build Offering activation.\n\nExample D:\nFollow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md.\nCreate an additive correction artifact for [issue].\nDo not modify prior artifacts unless explicitly instructed.\nPreserve all standing non-authorization boundaries.\n\nContract update rule:\n- update this contract only through a separate explicit governance batch\n- do not silently amend the contract during unrelated tasks\n- if future workflow rules change, create a contract review/amendment artifact\n\nFile 3 requirements:\ndocs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md\n\nInclude claim boundaries:\n- Codex prompt contract is not service authorization\n- Codex prompt contract is not Build Offering authorization\n- Codex prompt contract is not candidate parts selection\n- Codex prompt contract is not final parts approval\n- Codex prompt contract is not pricing\n- Codex prompt contract is not a quote\n- Codex prompt contract is not a proposal\n- Codex prompt contract is not a contract\n- Codex prompt contract is not procurement\n- Codex prompt contract is not hardware purchasing authorization\n- Codex prompt contract is not hardware sales authorization\n- Codex prompt contract is not delivery authorization\n- Codex prompt contract is not installation authorization\n- Codex prompt contract is not setup authorization\n- Codex prompt contract is not software setup authorization\n- Codex prompt contract is not driver setup authorization\n- Codex prompt contract is not remote administration authorization\n- Codex prompt contract is not managed IT authorization\n- Codex prompt contract is not support authorization\n- Codex prompt contract is not warranty or repair commitment\n- Codex prompt contract is not performance guarantee\n- Codex prompt contract is not model compatibility guarantee\n- Codex prompt contract is not production deployment authorization\n- future prompts may reference the contract only for process and standing-boundary reuse\n- any authorization change requires a separate explicit governance artifact\n\nAt the end, run one compact verification showing:\n- starting status was clean before creating files\n- expected candidate-parts authorization commit was present\n- all three Codex prompt contract files exist\n- contract explains how future prompts should reference it\n- repository-state gate is recorded\n- exact-file creation discipline is recorded\n- no-existing-file-modification rule is recorded\n- batch execution rule is recorded\n- source-context rule is recorded\n- verification rule is recorded\n- false-positive verifier handling rule is recorded\n- commit/push rule is recorded\n- standing blAIne classes are recorded\n- standing role-fit map is recorded\n- GPU-first, role-fit, bounded-configurable design is preserved\n- Linux-first and Windows-compatible runtime distinction is preserved\n- media workload modifier rule is recorded\n- standing non-authorization boundary is recorded\n- candidate parts manifest drafting boundary is recorded\n- Build Offering boundary is recorded\n- future short-form prompt examples are included\n- no new service authorization is created\n- no pricing is authorized\n- no procurement is authorized\n- no hardware sales are authorized\n- no Build Offering activation is authorized\n- git status shows only the three Codex prompt contract files uncommitted\n```"
+          ]
+        },
+        "create_time": 1783643410.702419,
+        "end_turn": true,
+        "id": "0da9d23f-dc67-41e3-90ae-b9eded342b17",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "vf5h9r",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "conversation_context_citation_metadata": [
+            {
+              "citation": {
+                "alt": null,
+                "attribution": "Memory",
+                "citation_uuid": "f2aab7ad-116e-48e4-9f7f-cfe87f0ac453",
+                "conversation_context_type": "general_memory",
+                "end_idx": -1,
+                "index": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "reason": "The assistant’s response is tailored to the user’s established workflow preference for strict, explicit file-path/filename discipline when creating new files.",
+                "refs": [],
+                "snippet": "Requires explicit file paths and exact filenames for all new files; expects full-file replacements, not patches.",
+                "start_idx": -1,
+                "title": "The assistant’s response is tailored to the user’s established workflow preference for strict, explicit file-path/filename discipline when creating new files.",
+                "type": "conversation_context_citation",
+                "url": "#settings/Personalization"
+              },
+              "citation_uuid": "f2aab7ad-116e-48e4-9f7f-cfe87f0ac453",
+              "deleted": false,
+              "feedback": null
+            }
+          ],
+          "conversation_context_citation_metadata_status": "seeded",
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "e10f76cd-b87d-4672-82bb-f1874ab5ecbc",
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643455.501868,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for 6s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783643417.273513,
+        "end_turn": false,
+        "id": "e10f76cd-b87d-4672-82bb-f1874ab5ecbc",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 6,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "d9fa4f3e-6bb9-4f13-aa11-840c0a8c5fc0",
+          "reasoning_end_time": 1783643417.2695258,
+          "reasoning_start_time": 1783643410.7154346,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "07e61096-9e99-4043-967a-740a20cf6793",
+          "thoughts": [
+            {
+              "chunks": [
+                "The user needs a complete block for contract creation with the updated checkpoint (b196d).",
+                "I'll keep it crisp and avoid unnecessary apologies.",
+                "The block should include the final checkpoint but not mention staging or committing yet, as those come after running.",
+                "I'll ensure it’s all in one copyable block, with no \"if you want\" language."
+              ],
+              "content": "The user needs a complete block for contract creation with the updated checkpoint (b196d). I'll keep it crisp and avoid unnecessary apologies. The block should include the final checkpoint but not mention staging or committing yet, as those come after running. I'll ensure it’s all in one copyable block, with no \"if you want\" language.",
+              "finished": true,
+              "summary": "Providing a full code block response"
+            }
+          ]
+        },
+        "create_time": 1783643411.87691,
+        "end_turn": false,
+        "id": "d9fa4f3e-6bb9-4f13-aa11-840c0a8c5fc0",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "07e61096-9e99-4043-967a-740a20cf6793",
+          "reasoning_start_time": 1783643410.7154346,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783643410.7337933,
+        "end_turn": true,
+        "id": "aa0dd3fa-afef-49ee-a203-2d693bd2fedd",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "6e23c1bc-4f6b-4011-95db-d99a395587c1",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "stream_topic_id": "conversation-turn-471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "no, give me a full block there is no way I'm coping what is in there, pasting it somewhere else, copying what you want me to fucking update, and edit the original. fuck you, please print out a single block I can copy"
+          ]
+        },
+        "create_time": 1783643409.454,
+        "end_turn": null,
+        "id": "6e23c1bc-4f6b-4011-95db-d99a395587c1",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643445.391168,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Good. Candidate-parts authorization is resolved.\n\nConfirmed checkpoint:\n\n- Commit already exists: `b196d51 Authorize blAIne candidate parts manifest drafting`\n- Remote `origin/main` points to the same commit.\n- Working tree is clean.\n- Candidate parts manifest drafting is now authorized as **internal design work only**.\n- No pricing, procurement, hardware sales, or Build Offering activation is authorized.\n\nNext: run the **Codex Prompt Contract** batch now, then we hand off.\n\nUse the same Codex Prompt Contract prompt from above, but update the starting checkpoint expectation to this:\n\n```text\nThe expected candidate-parts authorization commit is:\n\nb196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\n\nIf the tree is clean and this commit is present on main, proceed with creating the three Codex prompt contract files.\n```\n\nAfter that batch is committed and pushed, we should create the hand-off immediately."
+          ]
+        },
+        "create_time": 1783643333.962928,
+        "end_turn": true,
+        "id": "d3475dda-1326-44cf-89fc-a86dcdb3f5c8",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "7k95wy",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "1e5495f6-205b-494f-857c-434eaf206225",
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643351.668987,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for 11s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783643346.083473,
+        "end_turn": false,
+        "id": "1e5495f6-205b-494f-857c-434eaf206225",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 11,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "eeae933f-7ee6-4b74-bf87-c861fe1958b7",
+          "reasoning_end_time": 1783643345.882306,
+          "reasoning_start_time": 1783643333.9750638,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "dd3afdc6-0eb7-4437-80a7-87537c4bd095",
+          "thoughts": [
+            {
+              "chunks": [
+                "Okay, we know the commit with authorization (b196d516) is in place.",
+                "The user likely expects an update on what's next.",
+                "Since they mentioned needing a handoff soon, I should suggest creating the Codex prompt contract now, unless they prefer a handoff immediately.",
+                "I'll confirm the candidate is authorized and propose the prompt contract next."
+              ],
+              "content": "Okay, we know the commit with authorization (b196d516) is in place. The user likely expects an update on what's next. Since they mentioned needing a handoff soon, I should suggest creating the Codex prompt contract now, unless they prefer a handoff immediately. I'll confirm the candidate is authorized and propose the prompt contract next.",
+              "finished": true,
+              "summary": "Preparing next steps and recommending handoff or prompt contract"
+            },
+            {
+              "chunks": [
+                "Since we've already discussed a long prompt, I could just suggest running the previous prompt contract again.",
+                "But the user likely needs it exact, so I should confirm that no changes are needed.",
+                "I'll mention that the commit b196d516 exists and that after running the contract, we can proceed with the handoff."
+              ],
+              "content": "Since we've already discussed a long prompt, I could just suggest running the previous prompt contract again. But the user likely needs it exact, so I should confirm that no changes are needed. I'll mention that the commit b196d516 exists and that after running the contract, we can proceed with the handoff.",
+              "finished": true,
+              "summary": "Clarifying next steps for prompt contract and handoff"
+            }
+          ]
+        },
+        "create_time": 1783643335.389634,
+        "end_turn": false,
+        "id": "eeae933f-7ee6-4b74-bf87-c861fe1958b7",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "dd3afdc6-0eb7-4437-80a7-87537c4bd095",
+          "reasoning_start_time": 1783643333.9750638,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repo_summary": null,
+          "repository": null,
+          "structured_context": null
+        },
+        "create_time": 1783643334.1767964,
+        "end_turn": null,
+        "id": "d1ee09ec-d42f-48be-906e-e7f9775c5069",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "c5510421-4f62-4f8c-b120-9df5a02d6941",
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783643334.0186594,
+        "end_turn": true,
+        "id": "c5510421-4f62-4f8c-b120-9df5a02d6941",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "9714216b-f2f3-4925-a07e-93717420c24c",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll run the verification first, then stage only the three named governance files, commit them, and push main. Because this repo is outside the writable\n  workspace and the push needs network access, I’m requesting elevated execution for the script.\n\n✔ You approved codex to run cd /run/media/deck/932/blAIne/professional-services-framework/ ... this time\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ review='docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_review_v1.md'\n  │ … +53 lines\n  └ ## main\n\n    … +46 lines (ctrl + t to view transcript)\n    da8b2c8 Record blAIne parts requirement matrix\n    9dbdc03 Align catalog with Local AI Workstation LinkedIn readiness\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Executed the verification, staging, commit, push, and confirmation script.\n\n  Result: no new commit was created because the working tree was already clean and main already had the commit:\n\n  b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\n\n  All content checks passed, git push origin main returned Everything up-to-date, and origin/main points to that same commit.\n\n───────────────────"
+          ]
+        },
+        "create_time": 1783643332.607,
+        "end_turn": null,
+        "id": "9714216b-f2f3-4925-a07e-93717420c24c",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643351.667857,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "That confirms it: the **candidate-parts authorization batch was created and verified, but not committed**.\n\nDo this first. Do **not** retry the Codex prompt contract yet.\n\n```text id=\"k9v4mz\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nreview='docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_review_v1.md'\nrecord='docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_record_v1.md'\nboundary='docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_claim_boundary_v1.md'\n\nprintf '\\n== Current status ==\\n'\ngit status --short --branch\n\nprintf '\\n== Verify expected uncommitted files exist ==\\n'\ntest -f \"$review\" && echo \"PASS review exists\"\ntest -f \"$record\" && echo \"PASS record exists\"\ntest -f \"$boundary\" && echo \"PASS boundary exists\"\n\nprintf '\\n== Verify authorization content ==\\n'\ngrep -qi \"structured candidate parts manifest drafting is authorized\" \"$record\" && echo \"PASS authorization status recorded\"\ngrep -qi \"internal design work\" \"$record\" && echo \"PASS internal-design-only boundary recorded\"\ngrep -qi \"micro blAIne\" \"$record\" && echo \"PASS micro covered\"\ngrep -qi \"mini blAIne\" \"$record\" && echo \"PASS mini covered\"\ngrep -qi \"prime blAIne\" \"$record\" && echo \"PASS prime covered\"\ngrep -qi \"pro blAIne\" \"$record\" && echo \"PASS pro covered\"\ngrep -qi \"core blAIne\" \"$record\" && echo \"PASS core covered\"\ngrep -qi \"blAIne\" \"$record\" && echo \"PASS blAIne covered\"\ngrep -qi \"PRIMARY CANDIDATE\" \"$record\" && echo \"PASS candidate status values recorded\"\ngrep -qi \"REQUIRES RESEARCH\" \"$record\" && echo \"PASS research status recorded\"\ngrep -qi \"not-final-offer statement\" \"$record\" && echo \"PASS not-final-offer field recorded\"\n\ngrep -RqiE \"pricing remains unauthorized|does not authorize pricing|not pricing\" \"$review\" \"$record\" \"$boundary\" && echo \"PASS pricing remains unauthorized\"\ngrep -RqiE \"procurement remains unauthorized|not procurement authorization|does not authorize procurement\" \"$review\" \"$record\" \"$boundary\" && echo \"PASS procurement remains unauthorized\"\ngrep -RqiE \"hardware sales remain unauthorized|not hardware sales authorization|does not authorize hardware sales\" \"$review\" \"$record\" \"$boundary\" && echo \"PASS hardware sales remain unauthorized\"\ngrep -RqiE \"Build Offering remains unauthorized|not Build Offering activation|does not authorize.*Build Offering\" \"$review\" \"$record\" \"$boundary\" && echo \"PASS Build Offering remains unauthorized\"\n\nprintf '\\n== Status before staging ==\\n'\ngit status --short --branch\n\ngit add \"$review\" \"$record\" \"$boundary\"\n\nprintf '\\n== Status after staging ==\\n'\ngit status --short --branch\n\ngit commit -m \"Authorize blAIne candidate parts manifest drafting\"\n\nprintf '\\n== Status after commit ==\\n'\ngit status --short --branch\n\ngit push origin main\n\nprintf '\\n== Remote confirmation ==\\n'\ngit ls-remote origin refs/heads/main\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 10\n```\n\nAfter that commit lands, the repo will be clean and we can do one of two things:\n\n1. create the Codex prompt contract, then hand off, or  \n2. hand off immediately and let the next chat create the prompt contract."
+          ]
+        },
+        "create_time": 1783636472.23791,
+        "end_turn": true,
+        "id": "f2dce7bb-e3ee-4e66-a711-227bde2775ad",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "ua8qw8",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "d45103e9-b3de-4ae5-9eda-02f958eb607e",
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643061.387017,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for 5s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783636477.800712,
+        "end_turn": false,
+        "id": "d45103e9-b3de-4ae5-9eda-02f958eb607e",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 5,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "4f3c20ee-089e-43cf-8e4a-97ea2ecea561",
+          "reasoning_end_time": 1783636477.7946787,
+          "reasoning_start_time": 1783636472.2514431,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "d603e941-da6d-45f8-b9ff-d28c0b0b77f1",
+          "thoughts": []
+        },
+        "create_time": 1783636473.389286,
+        "end_turn": false,
+        "id": "4f3c20ee-089e-43cf-8e4a-97ea2ecea561",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "d603e941-da6d-45f8-b9ff-d28c0b0b77f1",
+          "reasoning_start_time": 1783636472.2514431,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783636472.2731674,
+        "end_turn": true,
+        "id": "0c8b3905-9527-4d65-b0a6-47f3795addad",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "ebb1be43-8562-4e74-aabb-26fa4e3b6052",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "stream_topic_id": "conversation-turn-0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll run the requested starting gate first. If the repo is still carrying the prior untracked candidate-parts authorization files, I’ll stop there and\n  avoid creating the Codex prompt contract files.\n\n• Ran printf '\\n== Starting status ==\\n'\n  │ git status --short --branch\n  │\n  │ … +5 lines\n  └\n    == Starting status ==\n    … +18 lines (ctrl + t to view transcript)\n\n    == Candidate-parts authorization checkpoint ==\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Stopped at the repository-state gate.\n\n  Starting status is not clean. These prior candidate-parts authorization files are still untracked:\n\n  ?? docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_claim_boundary_v1.md\n  ?? docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_record_v1.md\n  ?? docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_review_v1.md\n\n  The expected commit message Authorize blAIne candidate parts manifest drafting was not found in the recent commit checkpoint, so the candidate-parts\n  authorization batch is still uncommitted.\n\n  Per your instructions, I did not create the Codex prompt contract files and did not modify, stage, commit, or push anything.\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n "
+          ]
+        },
+        "create_time": 1783636470.229,
+        "end_turn": null,
+        "id": "ebb1be43-8562-4e74-aabb-26fa4e3b6052",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783636488.955144,
+        "weight": 1
+      }
+    ],
+    "moderationResults": [],
+    "numTurns": 10,
+    "oldestMessageId": "ebb1be43-8562-4e74-aabb-26fa4e3b6052",
+    "safeUrls": [],
+    "serverCurrentLeafId": "ad1984a1-b46c-4790-be93-92c6b4351a92"
+  },
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": [],
+  "context_truncation_continuation": null,
+  "conversation_id": "6a4d27c8-3d40-83e8-8045-23067fb61516",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6a3d59b656e081919f082764f48f6651",
+  "create_time": 1783441387.31394,
+  "current_node": "ad1984a1-b46c-4790-be93-92c6b4351a92",
+  "default_model_slug": "gpt-5-5-thinking",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "096d9de2-db89-4718-bebc-202318d7b44a": {
+      "children": [
+        "21677a38-17cd-4ca5-beaf-cd775c3c2031"
+      ],
+      "id": "096d9de2-db89-4718-bebc-202318d7b44a",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll stage only the three prompt-contract files, commit them with the requested message, push main, and then report the remote ref and recent commits.\n\n✔ You approved codex to run cd /run/media/deck/932/blAIne/professional-services-framework/ ... this time\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ printf '\\n== Status before staging ==\\n'\n  │ … +22 lines\n  └\n    == Status after staging ==\n    … +29 lines (ctrl + t to view transcript)\n    9dbdc03 Align catalog with Local AI Workstation LinkedIn readiness\n    4e0e576 Approve LinkedIn Planning Review copy publication use\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Committed and pushed the three Codex prompt contract files.\n\n  Commit:\n\n  d3770c857e6d94676dff789168aefbdbccc2053c Add Local AI Workstation Codex prompt contract\n\n  Remote confirmation:\n\n  origin/main now points to d3770c857e6d94676dff789168aefbdbccc2053c.\n\n  Status after commit was clean on main.\n\n─ Worked for 4m 51s ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n "
+          ]
+        },
+        "create_time": 1783644766.174,
+        "end_turn": null,
+        "id": "096d9de2-db89-4718-bebc-202318d7b44a",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783644796.785222,
+        "weight": 1
+      },
+      "parent": "1d04a5f6-6ed5-4b65-bac0-4f8853e93bad"
+    },
+    "0c8b3905-9527-4d65-b0a6-47f3795addad": {
+      "children": [
+        "4f3c20ee-089e-43cf-8e4a-97ea2ecea561"
+      ],
+      "id": "0c8b3905-9527-4d65-b0a6-47f3795addad",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783636472.2731674,
+        "end_turn": true,
+        "id": "0c8b3905-9527-4d65-b0a6-47f3795addad",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "ebb1be43-8562-4e74-aabb-26fa4e3b6052",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "stream_topic_id": "conversation-turn-0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      "parent": "ebb1be43-8562-4e74-aabb-26fa4e3b6052"
+    },
+    "0da9d23f-dc67-41e3-90ae-b9eded342b17": {
+      "children": [
+        "9dda07de-3e21-4de1-9d05-dc6631e2ff32"
+      ],
+      "id": "0da9d23f-dc67-41e3-90ae-b9eded342b17",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Use this full block as-is:\n\n```text id=\"z6r9kp\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nCreate the next coherent batch: Local AI Workstation Codex Prompt Contract v1.\n\nPurpose:\nCreate a reusable Codex prompt contract so future Local AI Workstation / blAIne repo prompts do not need to restate every boundary, process rule, and non-authorization condition every time.\n\nThis contract should let future prompts say:\n\"Follow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md and create only the requested files.\"\n\nFirst confirm repository state:\n\nprintf '\\n== Starting status ==\\n'\ngit status --short --branch\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 12\n\nprintf '\\n== Candidate-parts authorization checkpoint ==\\n'\ngit log --oneline --decorate -n 20 | grep -i \"Authorize blAIne candidate parts manifest drafting\" || true\n\nprintf '\\n== Expected checkpoint ==\\n'\necho \"Expected candidate-parts authorization commit:\"\necho \"b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\"\n\nif [ -n \"$(git status --porcelain)\" ]; then\n  echo \"STOP: working tree is not clean.\"\n  git status --short --branch\n  exit 1\nfi\n\nif ! git log --format='%H %s' -n 30 | grep -q \"b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\"; then\n  echo \"STOP: expected candidate-parts authorization commit was not found on local main.\"\n  git log --oneline --decorate -n 20\n  exit 1\nfi\n\nCreate exactly these three files:\n\n1. docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md\n2. docs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n3. docs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md\n\nDo not modify existing files.\nDo not create any other files.\nDo not stage, commit, or push.\n\nBase this on the current Local AI Workstation / blAIne governance pattern and current repository state.\n\nThe contract must capture reusable rules for future Codex tasks, including:\n\n- repo-state gate before creation\n- exact-file creation discipline\n- no extra files\n- no existing-file modification unless explicitly authorized\n- no staging, committing, or pushing unless explicitly requested\n- batch-level work rather than one-file-at-a-time work\n- source-context discipline\n- verification discipline\n- false-positive verifier handling\n- boundary preservation\n- non-authorization preservation\n- concise terminal summaries\n- future short-prompt usage\n\nFile 1 requirements:\ndocs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md\n\nInclude:\n1. Purpose\n2. Source context\n3. Review decision\n4. Why this contract is needed\n5. What this contract standardizes\n6. Relationship to future Local AI Workstation batches\n7. Relationship to candidate parts manifest work\n8. Relationship to Build Offering\n9. Non-authorization statement\n10. Next recommended work\n\nThe review decision must state:\n- the repository now needs a reusable Codex prompt contract to reduce repeated prompt length\n- future Local AI Workstation / blAIne artifact batches may reference this contract instead of restating all standing rules\n- this contract standardizes process and boundaries only\n- this contract does not create new service authorization\n- this contract does not authorize pricing, procurement, hardware sales, Build Offering activation, delivery, setup, support, warranty, guarantees, or production deployment\n\nFile 2 requirements:\ndocs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n\nInclude:\n1. Purpose\n2. How future prompts should reference this contract\n3. Required repository-state gate\n4. File-creation discipline\n5. Existing-file modification rule\n6. Batch execution rule\n7. Source-context rule\n8. Verification rule\n9. False-positive verifier handling rule\n10. Commit/push rule\n11. Summary-output rule\n12. Standing Local AI Workstation design principles\n13. Standing formal blAIne classes\n14. Standing role-fit map\n15. Standing runtime posture\n16. Standing media workload modifier rule\n17. Standing bounded configurability rule\n18. Standing non-authorization boundary\n19. Candidate parts manifest drafting boundary\n20. Build Offering boundary\n21. Future prompt short-form examples\n22. Contract update rule\n\nRequired repository-state gate:\nFuture Codex tasks must begin with:\n- git status --short --branch\n- stop if the tree is not clean unless the task explicitly continues known uncommitted work\n- report unexpected uncommitted changes\n- do not overwrite existing uncommitted work\n\nFile-creation discipline:\n- create exactly the requested files\n- do not create other files\n- do not modify existing files unless explicitly instructed\n- if an expected file already exists, stop and report unless the prompt explicitly authorizes amendment\n\nExisting-file modification rule:\n- existing files must not be edited unless the prompt explicitly authorizes modification\n- additive correction artifacts are preferred when correcting prior wording unless direct amendment is explicitly authorized\n- do not silently overwrite previous artifacts\n\nBatch execution rule:\n- create coherent batches as requested\n- do not drift into adjacent tasks\n- do not add extra artifacts because they seem useful\n- do not split a requested batch into one-file-at-a-time work unless explicitly instructed\n\nSource-context rule:\n- use the source documents named in the task\n- do not invent new authorization state\n- preserve the latest governing state from committed repository artifacts\n- if source documents conflict, report the conflict rather than resolving it silently\n\nVerification rule:\nFuture batches should verify:\n- expected files exist\n- required sections exist\n- required terms and boundaries exist\n- prohibited commercial or authorization language is absent as active offer language\n- git status contains only expected files\n- no existing files changed unless explicitly authorized\n\nFalse-positive verifier handling:\n- if a grep/check fails because prohibited terms appear only inside negative boundary language, report it\n- correct the verifier assumption if needed\n- do not edit content solely to satisfy a brittle exact phrase check when the semantic boundary is already correct\n- rerun a semantic check\n- explain clearly whether content changed or only the verifier changed\n\nCommit/push rule:\n- do not stage, commit, or push unless explicitly instructed\n- when instructed to commit, stage only specified files\n- show status before staging\n- show status after staging\n- show status after commit\n- push only when explicitly requested\n- show remote confirmation after push\n- show recent commits after push\n\nSummary-output rule:\n- summarize created files\n- summarize verification result\n- state whether files were modified, staged, committed, or pushed\n- state current git status\n- do not bury failures or verifier corrections\n\nStanding formal blAIne classes:\n- micro blAIne: single RTX 3090\n- mini blAIne: dual RTX 3090\n- prime blAIne: single RTX 4090\n- pro blAIne: dual RTX 4090\n- core blAIne: single RTX 5090\n- blAIne: dual RTX 5090\n\nStanding role-fit map:\n- micro blAIne: focused backend / LoRA / RAG / support node\n- mini blAIne: main inference / multi-model local AI workstation\n- prime blAIne: premium single-GPU developer workstation\n- pro blAIne: high-performance dual-GPU AI workstation\n- core blAIne: high-end single-GPU command workstation\n- blAIne: flagship orchestration / infrastructure node\n\nStanding Local AI Workstation design principles:\n- every formal blAIne build is GPU-first\n- GPU-first design is universal across the formal classes\n- use-case fit is class-specific\n- the GPU class anchors the build\n- supporting architecture is shaped around intended role\n- do not frame the line as good / better / best\n- do not frame the line as generic customizable PCs\n- do not frame the line as unrestricted custom builds\n- frame the line as GPU-first, role-fit local AI compute nodes with bounded configurability\n- standard parts should be selected because they satisfy workstation requirements, not because they are already owned\n\nStanding runtime posture:\n- Linux-first is default\n- Windows-compatible is a client-preference validation path\n- OS/runtime posture does not create separate Windows/Linux product classes\n- Windows compatibility is not identical runtime behavior\n\nStanding media workload modifier rule:\nImage, video, audio, creator, capture, streaming, 3D, Unreal, Blender, NAS/network-storage, and large media-library workflows are workload modifiers that may affect:\n- motherboard/platform selection\n- PCIe slot layout\n- PCIe lane behavior\n- M.2/NVMe count\n- storage topology\n- USB4/high-speed external I/O\n- Thunderbolt-class workflow needs, if later reviewed\n- capture card support\n- audio interface support\n- high-speed networking\n- acoustic posture\n- physical expansion clearance\n- Windows-dependent creator workflow needs\n\nMedia modifiers do not replace GPU-first design.\nMedia modifiers shape the supporting platform around the GPU-first class anchor and intended role-fit use case.\n\nStanding bounded configurability rule:\n- configurability applies to supporting architecture categories, not to replacing class identity\n- configurable support categories may include storage capacity/posture, storage layout, RAM posture, networking posture, enclosure/placement constraints, cooling/acoustic posture, OS/runtime posture, and validation depth if later authorized\n- not all requested configurations are necessarily available, compatible, validated, appropriate, or offerable\n\nStanding non-authorization boundary:\nUnless a future prompt explicitly authorizes a boundary change, preserve that:\n- Local AI Workstation Planning Review remains PUBLICATION-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Planning Review remains LIMITED PUBLIC INQUIRY-ACTIVE WITH BOUNDARY CONDITIONS\n- Local AI Workstation Build Offering remains a separate candidate track\n- Build Offering remains unauthorized\n- paid use remains unauthorized\n- pricing remains unauthorized\n- booking remains unauthorized\n- quotes remain unauthorized\n- proposals remain unauthorized\n- contracts remain unauthorized\n- procurement remains unauthorized\n- hardware purchasing remains unauthorized\n- hardware sales remain unauthorized\n- delivery remains unauthorized\n- installation remains unauthorized\n- setup remains unauthorized\n- software setup remains unauthorized\n- driver setup remains unauthorized\n- remote administration remains unauthorized\n- managed IT remains unauthorized\n- support obligations remain unauthorized\n- warranty and repair responsibility remain unauthorized\n- guarantees remain unauthorized\n- public proof, testimonials, and case studies remain unauthorized\n- production deployment remains unauthorized\n\nCandidate parts manifest drafting boundary:\nCandidate-parts manifest drafting is authorized in current repo history by:\nb196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\n\nFuture exact parts may be researched and proposed only as:\n- candidates\n- internal design work\n- not final offers\n- not purchase recommendations\n- not pricing\n- not procurement\n- not sales language\n- not Build Offering activation\n\nBuild Offering boundary:\n- Build Offering remains unauthorized\n- Build Offering remains a separate candidate track\n- candidate parts manifest drafting does not activate the Build Offering\n- any future Build Offering activation requires separate explicit governance authorization\n\nFuture prompt short-form examples:\nInclude these examples:\n\nExample A:\nFollow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md.\nCreate exactly these three files:\n- [path 1]\n- [path 2]\n- [path 3]\nPurpose: [purpose].\nSource docs: [sources].\nRequired sections: [sections].\nDo not stage, commit, or push.\n\nExample B:\nFollow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md.\nVerify the existing batch at:\n- [path 1]\n- [path 2]\n- [path 3]\nIf verification passes, stage only those files, commit with message \"[message]\", push main, and confirm remote.\n\nExample C:\nFollow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md.\nCreate the [specific build] candidate parts manifest as candidate-only internal design work.\nNo pricing, no purchase links, no retailers, no procurement, no sales language, no Build Offering activation.\n\nExample D:\nFollow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md.\nCreate an additive correction artifact for [issue].\nDo not modify prior artifacts unless explicitly instructed.\nPreserve all standing non-authorization boundaries.\n\nContract update rule:\n- update this contract only through a separate explicit governance batch\n- do not silently amend the contract during unrelated tasks\n- if future workflow rules change, create a contract review/amendment artifact\n\nFile 3 requirements:\ndocs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md\n\nInclude claim boundaries:\n- Codex prompt contract is not service authorization\n- Codex prompt contract is not Build Offering authorization\n- Codex prompt contract is not candidate parts selection\n- Codex prompt contract is not final parts approval\n- Codex prompt contract is not pricing\n- Codex prompt contract is not a quote\n- Codex prompt contract is not a proposal\n- Codex prompt contract is not a contract\n- Codex prompt contract is not procurement\n- Codex prompt contract is not hardware purchasing authorization\n- Codex prompt contract is not hardware sales authorization\n- Codex prompt contract is not delivery authorization\n- Codex prompt contract is not installation authorization\n- Codex prompt contract is not setup authorization\n- Codex prompt contract is not software setup authorization\n- Codex prompt contract is not driver setup authorization\n- Codex prompt contract is not remote administration authorization\n- Codex prompt contract is not managed IT authorization\n- Codex prompt contract is not support authorization\n- Codex prompt contract is not warranty or repair commitment\n- Codex prompt contract is not performance guarantee\n- Codex prompt contract is not model compatibility guarantee\n- Codex prompt contract is not production deployment authorization\n- future prompts may reference the contract only for process and standing-boundary reuse\n- any authorization change requires a separate explicit governance artifact\n\nAt the end, run one compact verification showing:\n- starting status was clean before creating files\n- expected candidate-parts authorization commit was present\n- all three Codex prompt contract files exist\n- contract explains how future prompts should reference it\n- repository-state gate is recorded\n- exact-file creation discipline is recorded\n- no-existing-file-modification rule is recorded\n- batch execution rule is recorded\n- source-context rule is recorded\n- verification rule is recorded\n- false-positive verifier handling rule is recorded\n- commit/push rule is recorded\n- standing blAIne classes are recorded\n- standing role-fit map is recorded\n- GPU-first, role-fit, bounded-configurable design is preserved\n- Linux-first and Windows-compatible runtime distinction is preserved\n- media workload modifier rule is recorded\n- standing non-authorization boundary is recorded\n- candidate parts manifest drafting boundary is recorded\n- Build Offering boundary is recorded\n- future short-form prompt examples are included\n- no new service authorization is created\n- no pricing is authorized\n- no procurement is authorized\n- no hardware sales are authorized\n- no Build Offering activation is authorized\n- git status shows only the three Codex prompt contract files uncommitted\n```"
+          ]
+        },
+        "create_time": 1783643410.702419,
+        "end_turn": true,
+        "id": "0da9d23f-dc67-41e3-90ae-b9eded342b17",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "vf5h9r",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "conversation_context_citation_metadata": [
+            {
+              "citation": {
+                "alt": null,
+                "attribution": "Memory",
+                "citation_uuid": "f2aab7ad-116e-48e4-9f7f-cfe87f0ac453",
+                "conversation_context_type": "general_memory",
+                "end_idx": -1,
+                "index": 0,
+                "matched_text": "",
+                "prompt_text": null,
+                "reason": "The assistant’s response is tailored to the user’s established workflow preference for strict, explicit file-path/filename discipline when creating new files.",
+                "refs": [],
+                "snippet": "Requires explicit file paths and exact filenames for all new files; expects full-file replacements, not patches.",
+                "start_idx": -1,
+                "title": "The assistant’s response is tailored to the user’s established workflow preference for strict, explicit file-path/filename discipline when creating new files.",
+                "type": "conversation_context_citation",
+                "url": "#settings/Personalization"
+              },
+              "citation_uuid": "f2aab7ad-116e-48e4-9f7f-cfe87f0ac453",
+              "deleted": false,
+              "feedback": null
+            }
+          ],
+          "conversation_context_citation_metadata_status": "seeded",
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "e10f76cd-b87d-4672-82bb-f1874ab5ecbc",
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643455.501868,
+        "weight": 1
+      },
+      "parent": "e10f76cd-b87d-4672-82bb-f1874ab5ecbc"
+    },
+    "195114f6-adfd-4cfa-adae-6d9116978cfb": {
+      "children": [
+        "ad5da0df-78ad-4c5c-abf6-59a478a4903f"
+      ],
+      "id": "195114f6-adfd-4cfa-adae-6d9116978cfb",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783643748.062748,
+        "end_turn": true,
+        "id": "195114f6-adfd-4cfa-adae-6d9116978cfb",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "9dda07de-3e21-4de1-9d05-dc6631e2ff32",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "stream_topic_id": "conversation-turn-40531661-3143-47a3-be98-8b5581e017a5",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      "parent": "9dda07de-3e21-4de1-9d05-dc6631e2ff32"
+    },
+    "1d04a5f6-6ed5-4b65-bac0-4f8853e93bad": {
+      "children": [
+        "096d9de2-db89-4718-bebc-202318d7b44a"
+      ],
+      "id": "1d04a5f6-6ed5-4b65-bac0-4f8853e93bad",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Good. The prompt contract batch exists, verified, and is uncommitted. Commit it now, then we should hand off.\n\nUse this full block:\n\n```text id=\"p4n8sz\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nprintf '\\n== Status before staging ==\\n'\ngit status --short --branch\n\ngit add \\\ndocs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md \\\ndocs/governance/local_ai_workstation_codex_prompt_contract_v1.md \\\ndocs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md\n\nprintf '\\n== Status after staging ==\\n'\ngit status --short --branch\n\ngit commit -m \"Add Local AI Workstation Codex prompt contract\"\n\nprintf '\\n== Status after commit ==\\n'\ngit status --short --branch\n\ngit push origin main\n\nprintf '\\n== Remote confirmation ==\\n'\ngit ls-remote origin refs/heads/main\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 12\n```\n\nAfter this lands, the hand-off should capture the new operating rule:\n\n```text id=\"x2v5ra\"\nFuture Codex prompts should reference:\n\ndocs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n\ninstead of restating all standing repo-state, exact-file, verification, non-authorization, and Local AI Workstation / blAIne boundary rules every time.\n```"
+          ]
+        },
+        "create_time": 1783643748.018031,
+        "end_turn": true,
+        "id": "1d04a5f6-6ed5-4b65-bac0-4f8853e93bad",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "pfjhpg",
+              "preview_language": null,
+              "previewable": false
+            },
+            "1": {
+              "edited": false,
+              "id": "kz9zu8",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "68fe0204-aca6-4d68-855e-d855e423e0eb",
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-40531661-3143-47a3-be98-8b5581e017a5",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783644360.613489,
+        "weight": 1
+      },
+      "parent": "68fe0204-aca6-4d68-855e-d855e423e0eb"
+    },
+    "1e5495f6-205b-494f-857c-434eaf206225": {
+      "children": [
+        "d3475dda-1326-44cf-89fc-a86dcdb3f5c8"
+      ],
+      "id": "1e5495f6-205b-494f-857c-434eaf206225",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for 11s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783643346.083473,
+        "end_turn": false,
+        "id": "1e5495f6-205b-494f-857c-434eaf206225",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 11,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "eeae933f-7ee6-4b74-bf87-c861fe1958b7",
+          "reasoning_end_time": 1783643345.882306,
+          "reasoning_start_time": 1783643333.9750638,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "eeae933f-7ee6-4b74-bf87-c861fe1958b7"
+    },
+    "21677a38-17cd-4ca5-beaf-cd775c3c2031": {
+      "children": [
+        "723d71b6-ef93-40a5-afd6-6f008660966c"
+      ],
+      "id": "21677a38-17cd-4ca5-beaf-cd775c3c2031",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783644767.7952776,
+        "end_turn": true,
+        "id": "21677a38-17cd-4ca5-beaf-cd775c3c2031",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "096d9de2-db89-4718-bebc-202318d7b44a",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "stream_topic_id": "conversation-turn-d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      "parent": "096d9de2-db89-4718-bebc-202318d7b44a"
+    },
+    "3167e3fb-93d5-4f3d-95c8-baeaac367f67": {
+      "children": [
+        "ad1984a1-b46c-4790-be93-92c6b4351a92"
+      ],
+      "id": "3167e3fb-93d5-4f3d-95c8-baeaac367f67",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for 5s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783644773.672738,
+        "end_turn": false,
+        "id": "3167e3fb-93d5-4f3d-95c8-baeaac367f67",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 5,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "723d71b6-ef93-40a5-afd6-6f008660966c",
+          "reasoning_end_time": 1783644773.6686728,
+          "reasoning_start_time": 1783644767.7589848,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "723d71b6-ef93-40a5-afd6-6f008660966c"
+    },
+    "4f3c20ee-089e-43cf-8e4a-97ea2ecea561": {
+      "children": [
+        "d45103e9-b3de-4ae5-9eda-02f958eb607e"
+      ],
+      "id": "4f3c20ee-089e-43cf-8e4a-97ea2ecea561",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "d603e941-da6d-45f8-b9ff-d28c0b0b77f1",
+          "thoughts": []
+        },
+        "create_time": 1783636473.389286,
+        "end_turn": false,
+        "id": "4f3c20ee-089e-43cf-8e4a-97ea2ecea561",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "d603e941-da6d-45f8-b9ff-d28c0b0b77f1",
+          "reasoning_start_time": 1783636472.2514431,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "0c8b3905-9527-4d65-b0a6-47f3795addad"
+    },
+    "68fe0204-aca6-4d68-855e-d855e423e0eb": {
+      "children": [
+        "1d04a5f6-6ed5-4b65-bac0-4f8853e93bad"
+      ],
+      "id": "68fe0204-aca6-4d68-855e-d855e423e0eb",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for a few seconds",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783643751.272725,
+        "end_turn": false,
+        "id": "68fe0204-aca6-4d68-855e-d855e423e0eb",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 3,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "ad5da0df-78ad-4c5c-abf6-59a478a4903f",
+          "reasoning_end_time": 1783643751.267471,
+          "reasoning_start_time": 1783643748.032707,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-40531661-3143-47a3-be98-8b5581e017a5",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "ad5da0df-78ad-4c5c-abf6-59a478a4903f"
+    },
+    "6e23c1bc-4f6b-4011-95db-d99a395587c1": {
+      "children": [
+        "aa0dd3fa-afef-49ee-a203-2d693bd2fedd"
+      ],
+      "id": "6e23c1bc-4f6b-4011-95db-d99a395587c1",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "no, give me a full block there is no way I'm coping what is in there, pasting it somewhere else, copying what you want me to fucking update, and edit the original. fuck you, please print out a single block I can copy"
+          ]
+        },
+        "create_time": 1783643409.454,
+        "end_turn": null,
+        "id": "6e23c1bc-4f6b-4011-95db-d99a395587c1",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643445.391168,
+        "weight": 1
+      },
+      "parent": "d3475dda-1326-44cf-89fc-a86dcdb3f5c8"
+    },
+    "723d71b6-ef93-40a5-afd6-6f008660966c": {
+      "children": [
+        "3167e3fb-93d5-4f3d-95c8-baeaac367f67"
+      ],
+      "id": "723d71b6-ef93-40a5-afd6-6f008660966c",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "62475488-d04e-4df3-b6cd-a4668810148a",
+          "thoughts": []
+        },
+        "create_time": 1783644769.613227,
+        "end_turn": false,
+        "id": "723d71b6-ef93-40a5-afd6-6f008660966c",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "62475488-d04e-4df3-b6cd-a4668810148a",
+          "reasoning_start_time": 1783644767.7589848,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "21677a38-17cd-4ca5-beaf-cd775c3c2031"
+    },
+    "9714216b-f2f3-4925-a07e-93717420c24c": {
+      "children": [
+        "c5510421-4f62-4f8c-b120-9df5a02d6941"
+      ],
+      "id": "9714216b-f2f3-4925-a07e-93717420c24c",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll run the verification first, then stage only the three named governance files, commit them, and push main. Because this repo is outside the writable\n  workspace and the push needs network access, I’m requesting elevated execution for the script.\n\n✔ You approved codex to run cd /run/media/deck/932/blAIne/professional-services-framework/ ... this time\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ review='docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_review_v1.md'\n  │ … +53 lines\n  └ ## main\n\n    … +46 lines (ctrl + t to view transcript)\n    da8b2c8 Record blAIne parts requirement matrix\n    9dbdc03 Align catalog with Local AI Workstation LinkedIn readiness\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Executed the verification, staging, commit, push, and confirmation script.\n\n  Result: no new commit was created because the working tree was already clean and main already had the commit:\n\n  b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\n\n  All content checks passed, git push origin main returned Everything up-to-date, and origin/main points to that same commit.\n\n───────────────────"
+          ]
+        },
+        "create_time": 1783643332.607,
+        "end_turn": null,
+        "id": "9714216b-f2f3-4925-a07e-93717420c24c",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643351.667857,
+        "weight": 1
+      },
+      "parent": "f2dce7bb-e3ee-4e66-a711-227bde2775ad"
+    },
+    "9dda07de-3e21-4de1-9d05-dc6631e2ff32": {
+      "children": [
+        "195114f6-adfd-4cfa-adae-6d9116978cfb"
+      ],
+      "id": "9dda07de-3e21-4de1-9d05-dc6631e2ff32",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll start by checking the repo exactly as requested and will stop before creating anything if the tree is dirty or the checkpoint commit is missing.\n  After that, I’ll create only the three new governance files and leave them uncommitted.\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ printf '\\n== Starting status ==\\n'\n  │ … +23 lines\n  └\n    == Starting status ==\n    … +20 lines (ctrl + t to view transcript)\n    Expected candidate-parts authorization commit:\n    b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The repo gate passed: main is clean and the candidate-parts authorization commit is present at HEAD. I’m reading the neighboring governance artifacts now\n  so the new batch matches the repository’s structure and wording boundaries.\n\n• Explored\n  └ Read local_ai_workstation_candidate_parts_manifest_authorization_review_v1.md, local_ai_workstation_candidate_parts_manifest_authorization_record_v1.md,\n         local_ai_workstation_candidate_parts_manifest_authorization_claim_boundary_v1.md\n    List governance\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The candidate-parts artifacts give the main boundary language and file style. I’m checking that the three requested target paths do not already exist\n  before I write anything, because the prompt explicitly requires stopping rather than overwriting.\n\n• Ran test ! -e docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md && echo 'PASS review target absent' || { echo 'EXISTS review\n  │ target'; ls -l docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md; exit 1; }\n  └ PASS review target absent\n\n• Ran git status --short --branch\n  └ ## main\n\n• Ran test ! -e docs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md && echo 'PASS boundary target absent' || { echo 'EXISTS\n  │ boundary target'; ls -l docs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md; exit 1; }\n  └ PASS boundary target absent\n\n• Ran test ! -e docs/governance/local_ai_workstation_codex_prompt_contract_v1.md && echo 'PASS contract target absent' || { echo 'EXISTS contract target';\n  │ ls -l docs/governance/local_ai_workstation_codex_prompt_contract_v1.md; exit 1; }\n  └ PASS contract target absent\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The target paths are absent and the tree is still clean, so this is a creation-only batch. I’m going to write the three requested files now, with the\n  contract carrying the reusable process rules and the two companion artifacts preserving the governance decision and claim boundary.\n\n\n✔ You approved codex to run cd /run/media/deck/932/blAIne/professional-services-framework/ ... this time\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │ python3 - <<'PY'\n  │ from pathlib import Path\n  │ … +632 lines\n  └ (no output)\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• The three files have been created and no staging or commit has been performed. I’m running a compact verification now that checks the requested section\n  coverage, standing boundaries, and that git status contains only these three new files.\n\n• Ran cd /run/media/deck/932/blAIne/professional-services-framework/\n  │\n  │ review='docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md'\n  │ … +65 lines\n  └ PASS media workload modifier rule is recorded\n    PASS standing non-authorization boundary is recorded\n    … +13 lines (ctrl + t to view transcript)\n    ?? docs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n    PASS git status shows only the three Codex prompt contract files uncommitted\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Created the Local AI Workstation Codex Prompt Contract v1 batch:\n\n  - /run/media/deck/932/blAIne/professional-services-framework/docs/governance/local_ai_workstation_codex_prompt_contract_review_v1.md\n  - /run/media/deck/932/blAIne/professional-services-framework/docs/governance/local_ai_workstation_codex_prompt_contract_v1.md\n  - /run/media/deck/932/blAIne/professional-services-framework/docs/governance/local_ai_workstation_codex_prompt_contract_claim_boundary_v1.md\n\n  Verification passed. Starting status was clean, the expected candidate-parts authorization commit was present, all required process rules and standing\n  boundaries are recorded, and no new authorization was created for pricing, procurement, hardware sales, or Build Offering activation.\n\n  No files were staged, committed, or pushed. Current git status shows only the three new Codex prompt contract files uncommitted.\n\n─ Worked for 4m 35s ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n "
+          ]
+        },
+        "create_time": 1783643745.861,
+        "end_turn": null,
+        "id": "9dda07de-3e21-4de1-9d05-dc6631e2ff32",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643757.853101,
+        "weight": 1
+      },
+      "parent": "0da9d23f-dc67-41e3-90ae-b9eded342b17"
+    },
+    "aa0dd3fa-afef-49ee-a203-2d693bd2fedd": {
+      "children": [
+        "d9fa4f3e-6bb9-4f13-aa11-840c0a8c5fc0"
+      ],
+      "id": "aa0dd3fa-afef-49ee-a203-2d693bd2fedd",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783643410.7337933,
+        "end_turn": true,
+        "id": "aa0dd3fa-afef-49ee-a203-2d693bd2fedd",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "6e23c1bc-4f6b-4011-95db-d99a395587c1",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "stream_topic_id": "conversation-turn-471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      "parent": "6e23c1bc-4f6b-4011-95db-d99a395587c1"
+    },
+    "ad1984a1-b46c-4790-be93-92c6b4351a92": {
+      "children": [],
+      "id": "ad1984a1-b46c-4790-be93-92c6b4351a92",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Good. The **Codex Prompt Contract** is committed and pushed.\n\nCurrent checkpoint:\n\n- Latest commit: `d3770c857e6d94676dff789168aefbdbccc2053c`\n- Commit message: `Add Local AI Workstation Codex prompt contract`\n- Remote `origin/main`: `d3770c857e6d94676dff789168aefbdbccc2053c`\n- Branch: `main`\n- Working tree: clean\n\nHere is the hand-off for the next chat:\n\n:::writing{variant=\"document\" id=\"48291\"}\n# Professional Services Framework / Local AI Workstation blAIne Handoff\n\nWe are working in:\n\n`/run/media/deck/932/blAIne/professional-services-framework/`\n\nBranch:\n\n`main`\n\nLatest confirmed remote checkpoint:\n\n`d3770c857e6d94676dff789168aefbdbccc2053c Add Local AI Workstation Codex prompt contract`\n\nThe working tree was confirmed clean after this commit.\n\n## What We Accomplished\n\nWe moved the Local AI Workstation / blAIne service design from broad service readiness into structured six-build workstation architecture.\n\nThe formal blAIne build classes are:\n\n- `micro blAIne`: single RTX 3090\n- `mini blAIne`: dual RTX 3090\n- `prime blAIne`: single RTX 4090\n- `pro blAIne`: dual RTX 4090\n- `core blAIne`: single RTX 5090\n- `blAIne`: dual RTX 5090\n\nThe role-fit map is:\n\n- `micro blAIne`: focused backend / LoRA / RAG / support node\n- `mini blAIne`: main inference / multi-model local AI workstation\n- `prime blAIne`: premium single-GPU developer workstation\n- `pro blAIne`: high-performance dual-GPU AI workstation\n- `core blAIne`: high-end single-GPU command workstation\n- `blAIne`: flagship orchestration / infrastructure node\n\nWe clarified that every formal blAIne build is GPU-first, role-fit, and bounded-configurable. The line must not be framed as good / better / best, generic customizable PCs, or unrestricted custom builds.\n\n## Major Artifacts Completed\n\n### Planning Review / Public Copy Track\n\nThe Local AI Workstation Planning Review remains publication-active with boundary conditions. Approved LinkedIn Planning Review copy exists, but it is only for planning / fit-check positioning, not build sales.\n\nImportant status:\n\n- Planning Review can be publicly described under boundary conditions.\n- Limited inbound planning inquiry handling is active with boundary conditions.\n- Build Offering remains unauthorized.\n- Outreach, pricing, quotes, proposals, procurement, hardware sales, delivery, setup, support, warranty, and production deployment remain unauthorized.\n\n### Parts Requirement Matrix\n\nCreated and committed:\n\n`Record blAIne parts requirement matrix`\n\nThis related the owner’s already-purchased single-RTX-3090 baseline parts to requirement categories across all six formal blAIne classes. It did not select future exact parts.\n\n### Standard Parts Philosophy / Owner Prototype Separation\n\nCreated and committed:\n\n`Separate blAIne standard parts philosophy from owner prototype path`\n\nThis separated:\n\n1. The official blAIne standard parts philosophy, which must be requirement-driven.\n2. The owner-owned prototype path, which must not define the official standard line.\n\nThe official workstation line should use parts because they satisfy workstation requirements, not because they are already owned.\n\n### Owner-Owned micro blAIne Correction\n\nWe corrected the owner-owned micro blAIne path because the current owner inventory is incomplete. It does not include:\n\n- GPU\n- memory\n- storage\n\nCurrent accurate state:\n\n- It is a partial owner-owned micro blAIne baseline inventory.\n- It is not a complete workstation.\n- It is not a complete build.\n- It is not a completed prototype.\n- It is not ready for full validation.\n- It is not ready for sale-readiness review.\n\n### Completion Requirements\n\nCreated and committed:\n\n`Define micro blAIne completion requirements`\n\nThis defined what is needed before the owner-owned partial micro inventory can become a validation candidate. The owner-owned path is now documented enough and is parked.\n\n### Six-Build Architecture Requirements\n\nCreated and committed:\n\n`Define blAIne six-build standard architecture requirements`\n\nThis refocused design work on the six formal blAIne builds, not the owner-owned partial inventory.\n\nIt defined architecture requirement posture across:\n\n- GPU anchor\n- CPU posture\n- motherboard/platform posture\n- memory posture\n- storage posture\n- PSU posture\n- cooling posture\n- case/enclosure posture\n- airflow posture\n- networking posture\n- cabling/accessory posture\n- runtime posture\n- validation posture\n\n### Single-GPU Path Requirement Depth\n\nCreated and committed:\n\n`Define blAIne single-GPU path requirement depth`\n\nCovered:\n\n- `micro blAIne`\n- `prime blAIne`\n- `core blAIne`\n\nThis deepened the single-GPU path requirements without selecting exact parts.\n\n### Dual-GPU Path Requirement Depth\n\nCreated and committed:\n\n`Define blAIne dual-GPU path requirement depth`\n\nCovered:\n\n- `mini blAIne`\n- `pro blAIne`\n- `blAIne`\n\nThis deepened dual-GPU architecture requirements, including platform class, PCIe lane behavior, physical slot spacing, thermals, PSU/circuit posture, cabling, serviceability, and validation depth.\n\n### Candidate Parts Manifest Authorization\n\nCreated and committed:\n\n`b196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting`\n\nThis authorized structured candidate parts manifest drafting as internal design work only.\n\nIt authorizes future exact candidate part research and candidate manifest drafting for the six formal blAIne builds.\n\nIt does not authorize:\n\n- final parts approval\n- pricing\n- purchase links\n- retailer selection\n- procurement\n- hardware purchasing\n- hardware sales\n- quotes\n- proposals\n- contracts\n- Build Offering activation\n- delivery\n- installation\n- setup\n- support\n- warranty\n- guarantees\n- production deployment\n\nFuture parts can be researched and proposed only as candidates.\n\n### Codex Prompt Contract\n\nCreated and committed:\n\n`d3770c857e6d94676dff789168aefbdbccc2053c Add Local AI Workstation Codex prompt contract`\n\nNew reusable contract:\n\n`docs/governance/local_ai_workstation_codex_prompt_contract_v1.md`\n\nFuture Codex prompts should reference this file instead of restating every process rule and non-authorization boundary.\n\nShort-form future prompt pattern:\n\n`Follow docs/governance/local_ai_workstation_codex_prompt_contract_v1.md. Create exactly these files: [paths]. Purpose: [purpose]. Source docs: [sources]. Required sections: [sections]. Do not stage, commit, or push.`\n\n## Current Authorization State\n\nAuthorized:\n\n- Local AI Workstation Planning Review public description with boundary conditions.\n- Limited public inquiry handling with boundary conditions.\n- Candidate parts manifest drafting as internal design work for the six formal blAIne classes.\n\nNot authorized:\n\n- paid use\n- pricing\n- booking\n- quotes\n- proposals\n- contracts\n- procurement\n- hardware purchasing\n- hardware sales\n- Build Offering activation\n- delivery\n- installation\n- setup\n- software setup\n- driver setup\n- remote administration\n- managed IT\n- support obligations\n- warranty / repair responsibility\n- guarantees\n- testimonials / case studies / public proof\n- production deployment\n\n## Current Design State\n\nThe six-build architecture is defined and deepened.\n\nThe next work should move into exact candidate part research, but only as candidate manifest work.\n\nRecommended next step:\n\nCreate a **shared candidate-parts selection rubric** before naming actual parts.\n\nPurpose of the rubric:\n\n- Define how candidate parts will be judged.\n- Prevent arbitrary preference-driven selection.\n- Preserve GPU-first, role-fit, bounded-configurable logic.\n- Make “best” mean best for workstation requirements, not most expensive or flashiest.\n- Establish criteria for stability, Linux-first compatibility, thermals, serviceability, supply/channel posture, validation needs, and workload fit.\n\nSuggested next artifact batch:\n\n`blAIne Candidate Parts Selection Rubric v1`\n\nLikely files:\n\n- `docs/governance/local_ai_workstation_candidate_parts_selection_rubric_review_v1.md`\n- `docs/engagement/local_ai_workstation_blAIne_candidate_parts_selection_rubric_v1.md`\n- `docs/governance/local_ai_workstation_candidate_parts_selection_rubric_claim_boundary_v1.md`\n\nImportant: use the new Codex prompt contract in the next prompt.\n:::"
+          ]
+        },
+        "create_time": 1783644767.744548,
+        "end_turn": true,
+        "id": "ad1984a1-b46c-4790-be93-92c6b4351a92",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-63e2f910-e2af-4c3f-b162-c256aa86f93f:US",
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "notification_trigger_checkpoint": {
+            "notification_id": "6a50427b574c81919d4c57c6c7991d82",
+            "source": "responses",
+            "source_id": null,
+            "triggered_at": "2026-07-10T00:53:15.639808+00:00"
+          },
+          "parent_id": "3167e3fb-93d5-4f3d-95c8-baeaac367f67",
+          "request_id": "wfr_019f49833fe4775480c4574af180c206",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c",
+          "working_turn_id": "d3911d3d-e679-4cfd-abf9-b16f3a09e28c"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783705343.868681,
+        "weight": 1
+      },
+      "parent": "3167e3fb-93d5-4f3d-95c8-baeaac367f67"
+    },
+    "ad5da0df-78ad-4c5c-abf6-59a478a4903f": {
+      "children": [
+        "68fe0204-aca6-4d68-855e-d855e423e0eb"
+      ],
+      "id": "ad5da0df-78ad-4c5c-abf6-59a478a4903f",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "ea24ffe6-7760-4bfc-9b95-e563107b5611",
+          "thoughts": []
+        },
+        "create_time": 1783643749.123644,
+        "end_turn": false,
+        "id": "ad5da0df-78ad-4c5c-abf6-59a478a4903f",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-ace3d05c-a2e9-48ab-8217-a20c1aae4e7b:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "ea24ffe6-7760-4bfc-9b95-e563107b5611",
+          "reasoning_start_time": 1783643748.032707,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f4973b0627a2ab8c4179082ffe1dd",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-40531661-3143-47a3-be98-8b5581e017a5",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "40531661-3143-47a3-be98-8b5581e017a5",
+          "working_turn_id": "40531661-3143-47a3-be98-8b5581e017a5"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "195114f6-adfd-4cfa-adae-6d9116978cfb"
+    },
+    "c5510421-4f62-4f8c-b120-9df5a02d6941": {
+      "children": [
+        "d1ee09ec-d42f-48be-906e-e7f9775c5069"
+      ],
+      "id": "c5510421-4f62-4f8c-b120-9df5a02d6941",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "system"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1783643334.0186594,
+        "end_turn": true,
+        "id": "c5510421-4f62-4f8c-b120-9df5a02d6941",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "is_visually_hidden_from_conversation": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "parent_id": "9714216b-f2f3-4925-a07e-93717420c24c",
+          "rebase_developer_message": true,
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 0
+      },
+      "parent": "9714216b-f2f3-4925-a07e-93717420c24c"
+    },
+    "d1ee09ec-d42f-48be-906e-e7f9775c5069": {
+      "children": [
+        "eeae933f-7ee6-4b74-bf87-c861fe1958b7"
+      ],
+      "id": "d1ee09ec-d42f-48be-906e-e7f9775c5069",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "model_editable_context",
+          "model_set_context": "",
+          "repo_summary": null,
+          "repository": null,
+          "structured_context": null
+        },
+        "create_time": 1783643334.1767964,
+        "end_turn": null,
+        "id": "d1ee09ec-d42f-48be-906e-e7f9775c5069",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "chime_version": 1,
+          "default_model_slug": "gpt-5-5-thinking",
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "c5510421-4f62-4f8c-b120-9df5a02d6941",
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "c5510421-4f62-4f8c-b120-9df5a02d6941"
+    },
+    "d3475dda-1326-44cf-89fc-a86dcdb3f5c8": {
+      "children": [
+        "6e23c1bc-4f6b-4011-95db-d99a395587c1"
+      ],
+      "id": "d3475dda-1326-44cf-89fc-a86dcdb3f5c8",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Good. Candidate-parts authorization is resolved.\n\nConfirmed checkpoint:\n\n- Commit already exists: `b196d51 Authorize blAIne candidate parts manifest drafting`\n- Remote `origin/main` points to the same commit.\n- Working tree is clean.\n- Candidate parts manifest drafting is now authorized as **internal design work only**.\n- No pricing, procurement, hardware sales, or Build Offering activation is authorized.\n\nNext: run the **Codex Prompt Contract** batch now, then we hand off.\n\nUse the same Codex Prompt Contract prompt from above, but update the starting checkpoint expectation to this:\n\n```text\nThe expected candidate-parts authorization commit is:\n\nb196d5166437ed2e2c92570bacf48d8b4e88ea55 Authorize blAIne candidate parts manifest drafting\n\nIf the tree is clean and this commit is present on main, proceed with creating the three Codex prompt contract files.\n```\n\nAfter that batch is committed and pushed, we should create the hand-off immediately."
+          ]
+        },
+        "create_time": 1783643333.962928,
+        "end_turn": true,
+        "id": "d3475dda-1326-44cf-89fc-a86dcdb3f5c8",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "7k95wy",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "1e5495f6-205b-494f-857c-434eaf206225",
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643351.668987,
+        "weight": 1
+      },
+      "parent": "1e5495f6-205b-494f-857c-434eaf206225"
+    },
+    "d45103e9-b3de-4ae5-9eda-02f958eb607e": {
+      "children": [
+        "f2dce7bb-e3ee-4e66-a711-227bde2775ad"
+      ],
+      "id": "d45103e9-b3de-4ae5-9eda-02f958eb607e",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for 5s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783636477.800712,
+        "end_turn": false,
+        "id": "d45103e9-b3de-4ae5-9eda-02f958eb607e",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 5,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "4f3c20ee-089e-43cf-8e4a-97ea2ecea561",
+          "reasoning_end_time": 1783636477.7946787,
+          "reasoning_start_time": 1783636472.2514431,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "4f3c20ee-089e-43cf-8e4a-97ea2ecea561"
+    },
+    "d9fa4f3e-6bb9-4f13-aa11-840c0a8c5fc0": {
+      "children": [
+        "e10f76cd-b87d-4672-82bb-f1874ab5ecbc"
+      ],
+      "id": "d9fa4f3e-6bb9-4f13-aa11-840c0a8c5fc0",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "07e61096-9e99-4043-967a-740a20cf6793",
+          "thoughts": [
+            {
+              "chunks": [
+                "The user needs a complete block for contract creation with the updated checkpoint (b196d).",
+                "I'll keep it crisp and avoid unnecessary apologies.",
+                "The block should include the final checkpoint but not mention staging or committing yet, as those come after running.",
+                "I'll ensure it’s all in one copyable block, with no \"if you want\" language."
+              ],
+              "content": "The user needs a complete block for contract creation with the updated checkpoint (b196d). I'll keep it crisp and avoid unnecessary apologies. The block should include the final checkpoint but not mention staging or committing yet, as those come after running. I'll ensure it’s all in one copyable block, with no \"if you want\" language.",
+              "finished": true,
+              "summary": "Providing a full code block response"
+            }
+          ]
+        },
+        "create_time": 1783643411.87691,
+        "end_turn": false,
+        "id": "d9fa4f3e-6bb9-4f13-aa11-840c0a8c5fc0",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "07e61096-9e99-4043-967a-740a20cf6793",
+          "reasoning_start_time": 1783643410.7154346,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "aa0dd3fa-afef-49ee-a203-2d693bd2fedd"
+    },
+    "e10f76cd-b87d-4672-82bb-f1874ab5ecbc": {
+      "children": [
+        "0da9d23f-dc67-41e3-90ae-b9eded342b17"
+      ],
+      "id": "e10f76cd-b87d-4672-82bb-f1874ab5ecbc",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for 6s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1783643417.273513,
+        "end_turn": false,
+        "id": "e10f76cd-b87d-4672-82bb-f1874ab5ecbc",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-b247b5b5-7507-4761-beb6-2a1d1c7f824d:US",
+          "can_save": false,
+          "default_model_slug": "gpt-5-5-thinking",
+          "finished_duration_sec": 6,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "d9fa4f3e-6bb9-4f13-aa11-840c0a8c5fc0",
+          "reasoning_end_time": 1783643417.2695258,
+          "reasoning_start_time": 1783643410.7154346,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "wfr_019f496de304747ea2e91714ea33ba34",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "stream_topic_id": "conversation-turn-471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba",
+          "working_turn_id": "471b6ea9-00d1-48f1-b9a2-14f36c9cccba"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "d9fa4f3e-6bb9-4f13-aa11-840c0a8c5fc0"
+    },
+    "ebb1be43-8562-4e74-aabb-26fa4e3b6052": {
+      "children": [
+        "0c8b3905-9527-4d65-b0a6-47f3795addad"
+      ],
+      "id": "ebb1be43-8562-4e74-aabb-26fa4e3b6052",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "• I’ll run the requested starting gate first. If the repo is still carrying the prior untracked candidate-parts authorization files, I’ll stop there and\n  avoid creating the Codex prompt contract files.\n\n• Ran printf '\\n== Starting status ==\\n'\n  │ git status --short --branch\n  │\n  │ … +5 lines\n  └\n    == Starting status ==\n    … +18 lines (ctrl + t to view transcript)\n\n    == Candidate-parts authorization checkpoint ==\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n• Stopped at the repository-state gate.\n\n  Starting status is not clean. These prior candidate-parts authorization files are still untracked:\n\n  ?? docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_claim_boundary_v1.md\n  ?? docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_record_v1.md\n  ?? docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_review_v1.md\n\n  The expected commit message Authorize blAIne candidate parts manifest drafting was not found in the recent commit checkpoint, so the candidate-parts\n  authorization batch is still uncommitted.\n\n  Per your instructions, I did not create the Codex prompt contract files and did not modify, stage, commit, or push anything.\n\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n "
+          ]
+        },
+        "create_time": 1783636470.229,
+        "end_turn": null,
+        "id": "ebb1be43-8562-4e74-aabb-26fa4e3b6052",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": false,
+          "message_source": null,
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "stream_topic_id": "conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783636488.955144,
+        "weight": 1
+      },
+      "parent": "paginated-root:6a4d27c8-3d40-83e8-8045-23067fb61516"
+    },
+    "eeae933f-7ee6-4b74-bf87-c861fe1958b7": {
+      "children": [
+        "1e5495f6-205b-494f-857c-434eaf206225"
+      ],
+      "id": "eeae933f-7ee6-4b74-bf87-c861fe1958b7",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "dd3afdc6-0eb7-4437-80a7-87537c4bd095",
+          "thoughts": [
+            {
+              "chunks": [
+                "Okay, we know the commit with authorization (b196d516) is in place.",
+                "The user likely expects an update on what's next.",
+                "Since they mentioned needing a handoff soon, I should suggest creating the Codex prompt contract now, unless they prefer a handoff immediately.",
+                "I'll confirm the candidate is authorized and propose the prompt contract next."
+              ],
+              "content": "Okay, we know the commit with authorization (b196d516) is in place. The user likely expects an update on what's next. Since they mentioned needing a handoff soon, I should suggest creating the Codex prompt contract now, unless they prefer a handoff immediately. I'll confirm the candidate is authorized and propose the prompt contract next.",
+              "finished": true,
+              "summary": "Preparing next steps and recommending handoff or prompt contract"
+            },
+            {
+              "chunks": [
+                "Since we've already discussed a long prompt, I could just suggest running the previous prompt contract again.",
+                "But the user likely needs it exact, so I should confirm that no changes are needed.",
+                "I'll mention that the commit b196d516 exists and that after running the contract, we can proceed with the handoff."
+              ],
+              "content": "Since we've already discussed a long prompt, I could just suggest running the previous prompt contract again. But the user likely needs it exact, so I should confirm that no changes are needed. I'll mention that the commit b196d516 exists and that after running the contract, we can proceed with the handoff.",
+              "finished": true,
+              "summary": "Clarifying next steps for prompt contract and handoff"
+            }
+          ]
+        },
+        "create_time": 1783643335.389634,
+        "end_turn": false,
+        "id": "eeae933f-7ee6-4b74-bf87-c861fe1958b7",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-e936ba57-0b02-4f0d-a80d-7704c96149b2:US",
+          "can_save": false,
+          "chime_version": 1,
+          "citations": [],
+          "classifier_response": "default",
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "hide_inline_actions": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "dd3afdc6-0eb7-4437-80a7-87537c4bd095",
+          "reasoning_start_time": 1783643333.9750638,
+          "reasoning_status": "is_reasoning",
+          "request_id": "wfr_019f496d5caa781bb973009afa5f9055",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "skip_reasoning_title": "Skip",
+          "stream_topic_id": "conversation-turn-5b882c42-db25-4606-9ac7-f09f849161fb",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "5b882c42-db25-4606-9ac7-f09f849161fb",
+          "working_turn_id": "5b882c42-db25-4606-9ac7-f09f849161fb"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "d1ee09ec-d42f-48be-906e-e7f9775c5069"
+    },
+    "f2dce7bb-e3ee-4e66-a711-227bde2775ad": {
+      "children": [
+        "9714216b-f2f3-4925-a07e-93717420c24c"
+      ],
+      "id": "f2dce7bb-e3ee-4e66-a711-227bde2775ad",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "That confirms it: the **candidate-parts authorization batch was created and verified, but not committed**.\n\nDo this first. Do **not** retry the Codex prompt contract yet.\n\n```text id=\"k9v4mz\"\ncd /run/media/deck/932/blAIne/professional-services-framework/\n\nreview='docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_review_v1.md'\nrecord='docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_record_v1.md'\nboundary='docs/governance/local_ai_workstation_candidate_parts_manifest_authorization_claim_boundary_v1.md'\n\nprintf '\\n== Current status ==\\n'\ngit status --short --branch\n\nprintf '\\n== Verify expected uncommitted files exist ==\\n'\ntest -f \"$review\" && echo \"PASS review exists\"\ntest -f \"$record\" && echo \"PASS record exists\"\ntest -f \"$boundary\" && echo \"PASS boundary exists\"\n\nprintf '\\n== Verify authorization content ==\\n'\ngrep -qi \"structured candidate parts manifest drafting is authorized\" \"$record\" && echo \"PASS authorization status recorded\"\ngrep -qi \"internal design work\" \"$record\" && echo \"PASS internal-design-only boundary recorded\"\ngrep -qi \"micro blAIne\" \"$record\" && echo \"PASS micro covered\"\ngrep -qi \"mini blAIne\" \"$record\" && echo \"PASS mini covered\"\ngrep -qi \"prime blAIne\" \"$record\" && echo \"PASS prime covered\"\ngrep -qi \"pro blAIne\" \"$record\" && echo \"PASS pro covered\"\ngrep -qi \"core blAIne\" \"$record\" && echo \"PASS core covered\"\ngrep -qi \"blAIne\" \"$record\" && echo \"PASS blAIne covered\"\ngrep -qi \"PRIMARY CANDIDATE\" \"$record\" && echo \"PASS candidate status values recorded\"\ngrep -qi \"REQUIRES RESEARCH\" \"$record\" && echo \"PASS research status recorded\"\ngrep -qi \"not-final-offer statement\" \"$record\" && echo \"PASS not-final-offer field recorded\"\n\ngrep -RqiE \"pricing remains unauthorized|does not authorize pricing|not pricing\" \"$review\" \"$record\" \"$boundary\" && echo \"PASS pricing remains unauthorized\"\ngrep -RqiE \"procurement remains unauthorized|not procurement authorization|does not authorize procurement\" \"$review\" \"$record\" \"$boundary\" && echo \"PASS procurement remains unauthorized\"\ngrep -RqiE \"hardware sales remain unauthorized|not hardware sales authorization|does not authorize hardware sales\" \"$review\" \"$record\" \"$boundary\" && echo \"PASS hardware sales remain unauthorized\"\ngrep -RqiE \"Build Offering remains unauthorized|not Build Offering activation|does not authorize.*Build Offering\" \"$review\" \"$record\" \"$boundary\" && echo \"PASS Build Offering remains unauthorized\"\n\nprintf '\\n== Status before staging ==\\n'\ngit status --short --branch\n\ngit add \"$review\" \"$record\" \"$boundary\"\n\nprintf '\\n== Status after staging ==\\n'\ngit status --short --branch\n\ngit commit -m \"Authorize blAIne candidate parts manifest drafting\"\n\nprintf '\\n== Status after commit ==\\n'\ngit status --short --branch\n\ngit push origin main\n\nprintf '\\n== Remote confirmation ==\\n'\ngit ls-remote origin refs/heads/main\n\nprintf '\\n== Recent commits ==\\n'\ngit log --oneline --decorate -n 10\n```\n\nAfter that commit lands, the repo will be clean and we can do one of two things:\n\n1. create the Codex prompt contract, then hand off, or  \n2. hand off immediately and let the next chat create the prompt contract."
+          ]
+        },
+        "create_time": 1783636472.23791,
+        "end_turn": true,
+        "id": "f2dce7bb-e3ee-4e66-a711-227bde2775ad",
+        "metadata": {
+          "async_source": "saserver-westus3-prod.fck9d:conversation-turn-1e4c2b7b-3954-443f-bdf5-ecda6237dc5a:US",
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "ua8qw8",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [],
+          "default_model_slug": "gpt-5-5-thinking",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6a3d59b656e081919f082764f48f6651",
+          "is_complete": true,
+          "is_temporal_turn": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-5-thinking",
+          "model_switcher_deny": [],
+          "parent_id": "d45103e9-b3de-4ae5-9eda-02f958eb607e",
+          "request_id": "wfr_019f4904aad07bcbb49acd32c689e7c7",
+          "resolved_model_slug": "gpt-5-5-thinking",
+          "search_result_groups": [],
+          "story_events": [],
+          "stream_topic_id": "conversation-turn-0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "thinking_effort": "extended",
+          "turn_exchange_id": "0be00ab0-3136-46bc-b867-35d70c31fb48",
+          "working_turn_id": "0be00ab0-3136-46bc-b867-35d70c31fb48"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1783643061.387017,
+        "weight": 1
+      },
+      "parent": "d45103e9-b3de-4ae5-9eda-02f958eb607e"
+    },
+    "paginated-root:6a4d27c8-3d40-83e8-8045-23067fb61516": {
+      "children": [
+        "ebb1be43-8562-4e74-aabb-26fa4e3b6052"
+      ],
+      "id": "paginated-root:6a4d27c8-3d40-83e8-8045-23067fb61516",
+      "parent": ""
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": {
+    "avatar_url": "https://s.gravatar.com/avatar/1192f1ca9ef49f62a662cf3148660cba?s=480&r=pg&d=https%3A%2F%2Fcdn.auth0.com%2Favatars%2Fbl.png",
+    "name": "Blaine Smith",
+    "user_email": "blainesmith.33@gmail.com",
+    "user_id": "user-5Ah3Jq5MjieLw3Vp9tHTJRDj"
+  },
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [],
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "Next Steps Clarity",
+  "update_time": 1783705343.870963,
+  "voice": null
+}
